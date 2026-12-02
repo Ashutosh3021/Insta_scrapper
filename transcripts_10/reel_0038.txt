@@ -1,0 +1,16 @@
+# model: ggml-large-v3
+========================================================================
+[38] https://www.instagram.com/reel/DdEp79wKzdD/
+STATUS: OK
+DURATION: 0:07   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] I like to have a baby
+[0:02 - 0:05] Walking like a rockstar
+[0:05 - 0:06] I can call up
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:03 - 0:04] aia
+[0:03 - 0:06] Justiskinny fat. |
+[0:04] है) 1१

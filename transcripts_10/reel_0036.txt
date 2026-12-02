@@ -1,0 +1,193 @@
+# model: ggml-large-v3
+========================================================================
+[36] https://www.instagram.com/reel/DdJxzBPi10s/
+STATUS: OK
+DURATION: 1:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] If you're skinny fat, here's three mistakes you could be making, coming from someone who used to be skinny fat himself.
+[0:04 - 0:08] Mistake number one, you're either not training consistently enough or hard enough.
+[0:08 - 0:13] For example, you're either not going to the gym regularly, and by that I mean at least three to four times a week.
+[0:13 - 0:16] And when you do go to the gym, you're not pushing yourself hard enough.
+[0:16 - 0:20] For example, to the point where you're making like this kind of face right here.
+[0:20 - 0:25] And building muscle is painful, you're literally destroying it so that it can rebuild stronger.
+[0:25 - 0:27] Mistake number two, you're not eating enough protein.
+[0:27 - 0:33] Training is just one side of the equation, but if you're not eating enough protein, the training is essentially useless.
+[0:33 - 0:40] Personally, I try to get between 150 to 200 grams of protein, but a good rule of thumb is around one gram of protein per pound of body weight.
+[0:40 - 0:43] Mistake number three, you're going on crazy crouch diets.
+[0:43 - 0:50] So for example, you feel like you either need to lose the fat first, so you go on this crazy restrictive diet, you're barely getting enough calories in.
+[0:50 - 0:56] And because of that, you feel terrible, and you just end up quitting it after a couple days and binge eating a ton of calories.
+[0:56 - 0:57] Or on the other side, you feel like you're not eating enough protein.
+[0:58 - 1:00] You feel like you need to build muscle first, so you go on a crazy bulk.
+[1:00 - 1:07] And because of that, you gain a lot of excess body fat, and you look worse in the mirror, and therefore you decide to quit that as well.
+[1:07 - 1:12] Anyways, the point is, you're not going one direction or the other, you're kind of just going in the middle back and forth.
+[1:12 - 1:15] And because of that, you're not making any real progress at the time.
+[1:15 - 1:16] I used to be there, trust me.
+[1:16 - 1:21] So if you're at that stage right now and you need help getting out of it, send me a DM. I'll help you out.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] If you'r inny fat
+[0:01] mer
+[0:02] oe ae
+[0:05] Badmiraining) "2.
+[0:05] ms 1h
+[0:05] Mistake Not
+[0:05] Fog
+[0:06] Training se
+[0:06] i bs
+[0:06] you're
+[0:07] irai
+[0:07] ing) eee
+[0:07] ren
+[0:07] or har:
+[0:08] For €:
+[0:08] imal
+[0:09] rel =
+[0:09] _ you're eithi
+[0:09] 0109
+[0:10] the
+[0:10] बा 2:
+[0:11] ind by
+[0:12] =a atiLEAST t
+[0:12] | sil
+[0:13] aL “1 7
+[0:13] ime:
+[0:14] लि किक
+[0:14] Ant
+[0:14] you A
+[0:15] shing yourself
+[0:16] ote
+[0:16] rb? A
+[0:17] की व
+[0:17] ral
+[0:19] FE ih!
+[0:19] this:kind.o}
+[0:20] dof!
+[0:20] here
+[0:21] And ie ss in 5 muscle)
+[0:22] कै a Ul
+[0:22] है... ally
+[0:24] so that it
+[0:24] build
+[0:25] = ‘Ren
+[0:25] jer
+[0:25] alee
+[0:26] No 9.
+[0:26] my Fo
+[0:26] ‘his
+[0:27] No}Prot
+[0:27] » enou
+[0:28] = a ee one side
+[0:29] (Sis
+[0:30] ber
+[0:30] ting ०26
+[0:30] sti
+[0:31] हित"
+[0:31] igs
+[0:31] _lhClUW
+[0:32] श्षा
+[0:32] als |
+[0:32] i दि
+[0:32] esse! 1
+[0:32] eless
+[0:33] 1 Hie
+[0:33] pel
+[0:33] nally
+[0:33] igh
+[0:34] Lvs
+[0:34] Wem
+[0:34] Istry.to किन हे tween
+[0:35] cht
+[0:35] . i; Ele
+[0:35] 150, to is grams)
+[0:36] nad
+[0:36] A; 9 1७
+[0:36] of pl
+[0:36] aie
+[0:37] oe SE
+[0:37] ला jood rule.
+[0:38] og SE
+[0:38] = ieee ani} 5 omy elas
+[0:39] i, ii
+[0:40] Ni 1 A
+[0:40 - 0:43] iets:
+[0:41] Tt Al
+[0:41] Mista
+[0:41 - 0:43] i. Extreme)
+[0:42] mee i
+[0:42 - 0:43] Diets @=
+[0:42 - 0:43] =crazy, Ls
+[0:43] ug Se
+[0:43] par 8
+[0:44] Sof
+[0:45] anit
+[0:45] eithe
+[0:46] aml)
+[0:46] Vie
+[0:47] A Fi
+[0:47] शाह
+[0:47] ~ ocrazyr
+[0:47 - 0:48] rictive diet
+[0:48] Lal og
+[0:48] apf
+[0:48] Wy a)
+[0:48] crazy 1
+[0:49] you're barely getting
+[0:50] ७ है| ti, |
+[0:50] जिन
+[0:50] AMS
+[0:51] and because ofithat
+[0:52] e's juste
+[0:53] mate (
+[0:53] ter,
+[0:54] and. bi
+[0:54] ४1 i
+[0:54] | ating,
+[0:55] | = of. cet
+[0:55] oes
+[0:55] Bese
+[0:56] | sattonvof, eee.
+[0:56] Soe
+[0:57] rf dS fu
+[0:57] vik.
+[0:57] all
+[0:58] aff —
+[0:58] to buil
+[0:58] luscle first
+[0:58] हिला
+[0:59] बाप
+[0:59] हित.
+[1:00] के a ie
+[1:01] «७. _91010€८३४३७/० that
+[1:03] excess body fat ys
+[1:04] yr ou Jook wi se
+[1:05] — the mirror
+[1:06] HL ial
+[1:06] and therefo!
+[1:06] decide
+[1:07] 7 ee
+[1:08] Any
+[1:08] ‘K. is
+[1:08] ome
+[1:09] करे
+[1:09] vB JE"
+[1:09] you! है
+[1:09] 01101 बट
+[1:11] हु, 2
+[1:11] going
+[1:11] कै, तिल
+[1:12] bacl
+[1:12] forth
+[1:12] ail
+[1:13] है शीला -
+[1:15] ude ce be’ ther
+[1:16] । बात
+[1:17] “डंडे
+[1:19] ad i"
+[1:19] aad
+[1:20] lea DM
+[1:21] Vie
+[1:21] aie il
+[1:21] (OU 50७1 :)
+[1:21] wae \|

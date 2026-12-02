@@ -1,0 +1,95 @@
+# model: ggml-large-v3
+========================================================================
+[10] https://www.instagram.com/reel/Df7kKaEC-Xu/
+STATUS: OK
+DURATION: 1:12   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] I'm a fitness coach who's 5'7", and I'm completely changing my workout split that's given me some of
+[0:05 - 0:10] my best gains. Here's why. So for the last five months or so, I've been following the same five
+[0:10 - 0:16] days a week push-pull legs AB split, and to be honest, I've been making some really good gains
+[0:16 - 0:21] with it. But looking at my physique recently, I've noticed that my legs are already pretty
+[0:21 - 0:27] well developed. Meanwhile, my arms are what I really need to prioritize and focus on. Plus,
+[0:27 - 0:31] my workouts were getting pretty long already, and I wanted some extra time to recover between
+[0:31 - 0:37] sessions. So that's why I'm now switching to a four days a week program, which is push-pull
+[0:37 - 0:44] legs and a dedicated arms day. As a fitness coach, I'm a super strong believer that every three
+[0:44 - 0:48] months or so, you should be assessing your physique, seeing what's progressing, what's
+[0:48 - 0:53] lagging behind, and then reassessing the plan and readjusting based on your current needs.
+[0:53 - 0:56] And that doesn't mean just changing your workout routine for the sake of it.
+[0:57 - 1:01] Obviously, if something's working well, then you keep at it. But if you notice something lagging
+[1:01 - 1:06] behind, that's a perfect time to make a change. And if you want my exact four days a week workout
+[1:06 - 1:11] plan that I'm following now, comment the word plan, and I'll send it over to you for free.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Fitness Coach
+[0:01] HOS led
+[0:01] See
+[0:03] han
+[0:05] some
+[0:06] gains
+[0:08] 5 days/week
+[0:08] PPL
+[0:09] i] ne
+[0:09] Geni
+[0:09] a Ss
+[0:10 - 0:13] 5 गा आए
+[0:11] 5 ane
+[0:11] wee
+[0:14] +] inv
+[0:15] +] nays आय
+[0:16] i] a ieee
+[0:17] NYA
+[0:17 - 0:19] +) गा आए
+[0:18] 3 ave
+[0:19] ३ id
+[0:20] कण - 33
+[0:20] are
+[0:21] developed
+[0:22] Tes
+[0:22] 2 while
+[0:24] really
+[0:25] prioritize
+[0:27] क्र
+[0:27] H its =
+[0:27 - 0:31] LEGS 8 - 2026
+[0:27 - 0:31] Saturday, Oct 31
+[0:27 - 0:31] ©2h27m
+[0:27 - 0:31] 1& 15018 kg
+[0:27 - 0:31] ३10 PRs
+[0:28] ८ ly
+[0:28] Gon
+[0:28] sa 9,
+[0:28 - 0:29] ‘crane
+[0:29] Gen)
+[0:29] as 5
+[0:30] HBO
+[0:30] Rene
+[0:31] between oe
+[0:32 - 0:37] 4 days/week
+[0:32 - 0:37] PPL+ Arms
+[0:33] a Se
+[0:33] Seq
+[0:34] Gen
+[0:38] 4 days ; a
+[0:39] 4 हि :
+[0:39] Sel
+[0:40] 4 lays/week
+[0:41 - 0:53] Old Plan >-New Pian
+[0:43] AAP Gene
+[0:43] Hat
+[0:51] adjusting -
+[0:54] foe
+[0:55] q it
+[0:57] MG ३
+[0:58] faa
+[1:04] want
+[1:04] ७ 62. “शत
+[1:05] exai
+[1:05] aie “ar
+[1:07] following
+[1:09] pee
+[1:10] alam
+[1:10] and,
+[1:11] celal
+[1:11] “iene

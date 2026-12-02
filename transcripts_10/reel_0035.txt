@@ -1,0 +1,69 @@
+# model: ggml-large-v3
+========================================================================
+[35] https://www.instagram.com/reel/DdMakzAiL7q/
+STATUS: OK
+DURATION: 0:43   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] If you're a guy who's 18 and just started college,
+[0:01 - 0:04] whatever you do, don't make this mistake.
+[0:04 - 0:07] And that's thinking you can just build muscle later.
+[0:07 - 0:11] From my experience, college is absolutely the best time
+[0:11 - 0:12] to start building an aesthetic,
+[0:12 - 0:14] attractive physique as a young man.
+[0:14 - 0:16] It's the most social period of your life.
+[0:16 - 0:18] You're meeting tons of new people.
+[0:18 - 0:20] You're going to parties and events.
+[0:20 - 0:23] And it leaves an awesome first impression
+[0:23 - 0:24] for the people who meet you.
+[0:24 - 0:25] And having a nice aesthetic physique
+[0:25 - 0:27] shows that you're a disciplined person
+[0:27 - 0:28] who's able to work hard
+[0:28 - 0:30] and accomplish something really fucking hard.
+[0:30 - 0:32] And it will get you more respect from guys
+[0:32 - 0:34] and attraction from girls.
+[0:34 - 0:35] The time is going to pass by regardless,
+[0:35 - 0:38] so may as well start building that aesthetic physique
+[0:38 - 0:40] when it matters the most.
+[0:40 - 0:41] Share this video with someone
+[0:41 - 0:42] who needs to lock in this school year.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] ollege
+[0:07] experience
+[0:08] rae colle
+[0:08] je is absolutely
+[0:10] ST time
+[0:11] the BEST time
+[0:12] an aesthetic
+[0:12] acd
+[0:13] cti
+[0:13] physique
+[0:14] as a young man
+[0:18] ४००६५
+[0:18] errr
+[0:19 - 0:20] parties and events.
+[0:20] Wn 5
+[0:21] ate
+[0:21] dit leaves
+[0:23] pression
+[0:23] S27
+[0:27] फेक कि.
+[0:27] disciplined person
+[0:28] work hard a
+[0:29] and accomplish som
+[0:30] really f*cking hard
+[0:32] more respect
+[0:34] ie t
+[0:34] "5 gonna
+[0:35] ass by “regardless
+[0:36] _ 50 may as well
+[0:37] fle!
+[0:37] all
+[0:37] कक Wullding ot
+[0:38] a As
+[0:39] when it matters
+[0:40] Share this video
+[0:41] with : jemeone who
+[0:42] this i year

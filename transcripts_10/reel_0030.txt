@@ -1,0 +1,70 @@
+# model: ggml-large-v3
+========================================================================
+[30] https://www.instagram.com/reel/Ddb9ZphsVDW/
+STATUS: OK
+DURATION: 0:52   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] I'm 5'7", which means that most guys in my country are taller than me.
+[0:03 - 0:06] And I'll be honest, growing up, that was my biggest insecurity.
+[0:06 - 0:10] But do you think I'm really going to spend the rest of my life sitting around being upset about that?
+[0:10 - 0:12] Fuck that.
+[0:12 - 0:16] Because being pissed off about it won't just magically make me 6'3", unfortunately.
+[0:16 - 0:21] So many of us spend our lives hating shit about ourselves that we didn't even get to choose.
+[0:21 - 0:24] Our height, our race, our genetics.
+[0:24 - 0:30] And we spend so much energy wishing those things were different that we don't even consider the things that we can change.
+[0:30 - 0:36] You can't choose your height, but you can choose to build your shoulders, your chest, your arms.
+[0:36 - 0:41] You can sculpt yourself into your literal dream physique, and all it takes is work from you.
+[0:41 - 0:46] And that's what's amazing about it, because you're in charge of the results.
+[0:46 - 0:48] I'm still going to be 5'7", either way.
+[0:48 - 0:51] So I may as well build a physique that I'm fucking proud of.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] I'm 5 foot 7
+[0:01] which means that
+[0:02] most guys in my country
+[0:03] And I'll be honest
+[0:03] की आओ
+[0:04] wine
+[0:05] 18 ४०
+[0:06] biggest insecurity
+[0:07] I'm really
+[0:08] a) rest of my life
+[0:09] ins
+[0:09] ound
+[0:11] yaw,
+[0:12] ८६१
+[0:13] fe t
+[0:14] won't just magically
+[0:15] 6 foot 3
+[0:16] (unfortunately)
+[0:18] spend our lives
+[0:19] ily
+[0:19] about ourselves
+[0:19] हल CO
+[0:21] even get to choose
+[0:23] ith
+[0:23] gle
+[0:24] our genetics
+[0:25] Jer
+[0:29] ai i
+[0:29] we CAN 3
+[0:30] we CAN change
+[0:31] choose your height
+[0:32] But you CAN
+[0:33] i hould
+[0:34] sl 1
+[0:35] Y Ja
+[0:35 - 0:36] your arms,
+[0:36] O jx
+[0:39] DRI
+[0:40] allit takes
+[0:41] 5 WO
+[0:41] from
+[0:42] andithats what's
+[0:43] amazing about it
+[0:44] Because YOU'RE
+[0:46] the results i |
+[0:47] ae foot
+[0:48] either way

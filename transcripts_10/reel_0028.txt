@@ -1,0 +1,41 @@
+# model: ggml-large-v3
+========================================================================
+[28] https://www.instagram.com/reel/DdhDa1jibwN/
+STATUS: OK
+DURATION: 0:14   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:14] Thanks for watching!
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] an and here’s 6 ways |
+[0:00] over
+[0:00] je my-height insecurity
+[0:01 - 0:03] rity
+[0:02] I'm 5'7 and here’:
+[0:02 - 0:03] overcame my —
+[0:03] ny he
+[0:03] Any
+[0:03] ren
+[0:03 - 0:14] Full list in the caption B®
+[0:04 - 0:05] __ I'm 5'7 and here’s 6 ways |
+[0:04 - 0:05] a ill my height insecurity
+[0:05] in the
+[0:06] है शीट
+[0:06] ys 1
+[0:06] 9 के
+[0:07 - 0:08] overcame my height 1156,
+[0:07 - 0:13] I’m 5'7 and here’s 6 ways |
+[0:08] gall
+[0:08] Pm 5'7 an
+[0:08] > ways |
+[0:08] security —
+[0:08] Aan
+[0:09 - 0:13] overcame my height insecurity
+[0:10] ?m 5'7 and here’s 6 ways |
+[0:10] * ३०७
+[0:12] I'm 5'7 and 9 6 Wi
+[0:12] overcame my height i
+[0:14] 1m 5'7-and here's 6 ways |
+[0:14] ih aa my height insecuri

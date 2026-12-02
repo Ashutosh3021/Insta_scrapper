@@ -1,0 +1,98 @@
+# model: ggml-large-v3
+========================================================================
+[19] https://www.instagram.com/reel/DfKtXgKCnCC/
+STATUS: OK
+DURATION: 0:34   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] Bro to bro, if you're going to a Halloween party tonight and you're not jacked with a six-pack,
+[0:05 - 0:09] you are seriously fucked in life. I swear to God. How are you going to tell me that you've been
+[0:09 - 0:14] mistreating yourself, taking the easy way out every single time, cheating on your diet,
+[0:14 - 0:19] and now, oh, it's Halloween, so I deserve to have fun and drink alcohol? No, motherfucker,
+[0:19 - 0:24] you've taken the easy way out every single time. Now is the year to fucking lock in. There's 60
+[0:24 - 0:30] days left. Make it count. Make it count. No Halloween party this year. Build your physique
+[0:30 - 0:34] first. Then, and only then, you do deserve to have fun. Lock in.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Grown me!
+[0:00] Going)
+[0:00] loween’ partie
+[0:00] 9 हब
+[0:00] Bro to bro
+[0:03] ral
+[0:03] evVveen parle
+[0:03] "9 you're not Jaci
+[0:04] है. W
+[0:04] 01320 3413) (०
+[0:04] | 1 3981165
+[0:04] 4 a six
+[0:05] , हि: रह
+[0:06] / -या्न g
+[0:06] ¢€ life
+[0:06 - 0:09] " न parties e
+[0:07] हि; हरा g
+[0:07 - 0:08] a God
+[0:08] ae g |
+[0:08] , 803
+[0:10] elo
+[0:10] Ing
+[0:10] reating yourself
+[0:10 - 0:12] 0७१
+[0:10 - 0:14] Oween parti
+[0:11] Gro
+[0:11] men, going}
+[0:11] dj “EN
+[0:11] yourself
+[0:11] fnistree! UNS)
+[0:11] ० के
+[0:12] OW men 0७
+[0:12] takil
+[0:12] sy Way out
+[0:12 - 0:14] ria
+[0:13] le o
+[0:13] Venyasin
+[0:14] Grown men Going) to!
+[0:14] inks) ©
+[0:14] your diet
+[0:15] 1953
+[0:15] o हा
+[0:16] a > Halloween
+[0:17] Chee . 2
+[0:17 - 0:18] i _— drink alcohol
+[0:18] हि men going to
+[0:18 - 0:23] parties #
+[0:19] aa meng
+[0:20] & men
+[0:20] शिया 25
+[0:20] e out
+[0:21] ae men ५०
+[0:21] टू. time
+[0:22] 12 लिन 11611:
+[0:23] १ “मिल 1161 ७0
+[0:24] aa days left
+[0:25] ‘ men
+[0:25 - 0:26] Ee it count
+[0:26] ‘he men goin
+[0:26] SS . 7
+[0:27] wn mentgoins to
+[0:27] & sbarties . 2
+[0:27] “qq 4
+[0:27] oS COUNT
+[0:28] ae men go)
+[0:28] parties @
+[0:28] jalloween party
+[0:29] | menigoi
+[0:29] oe parties oe
+[0:30] IGFown Men, JOINGRO
+[0:30] Buildiyour physique firs}
+[0:30 - 0:31] eoween parties) #
+[0:31] Cire
+[0:31] gito!
+[0:31] hos
+[0:31] Then and
+[0:31 - 0:32] nmen-go
+[0:32 - 0:34] parties ७.
+[0:33] fe men ७0
+[0:33] ¢g you deserve
+[0:34] Lock in

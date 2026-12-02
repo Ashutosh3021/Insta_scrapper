@@ -1,0 +1,13 @@
+# model: ggml-large-v3
+========================================================================
+[13] https://www.instagram.com/reel/DfaAkWdCNAo/
+STATUS: OK
+DURATION: 0:09   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:08] I don't know what to do
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:05] । re | hard on yourself
+[0:00 - 0:05] ho are you trying to impress?"

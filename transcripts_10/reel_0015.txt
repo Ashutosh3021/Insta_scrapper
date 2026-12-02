@@ -1,0 +1,21 @@
+# model: ggml-large-v3
+========================================================================
+[15] https://www.instagram.com/reel/DfU9GjyiLDQ/
+STATUS: OK
+DURATION: 0:09   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] That's what I love.
+[0:02 - 0:04] Mess me quench.
+[0:04 - 0:08] I never meant to call you.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:02] "Nah id, it didnit ७
+[0:00 - 0:02] affect me at all
+[0:03] — melatall
+[0:03] 1 हे
+[0:04 - 0:08] TOTAL
+[0:04 - 0:08] 76,284 steps
+[0:04 - 0:08] Oct 5, 2026
+[0:05 - 0:08] 100,

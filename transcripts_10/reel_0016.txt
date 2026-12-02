@@ -1,0 +1,27 @@
+# model: ggml-large-v3
+========================================================================
+[16] https://www.instagram.com/reel/DfSd_ZGCQlG/
+STATUS: OK
+DURATION: 0:14   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:14] I'll see you next time.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:04] 6५1"
+[0:00 - 0:14] Tall Guys
+[0:00 - 0:14] _ Won't Like This ही.
+[0:00 - 0:14] 3 yrs lifting
+[0:01] jaz
+[0:04] st J
+[0:05] This
+[0:05] fee
+[0:05] WNW
+[0:06 - 0:07] 19 lifting
+[0:07 - 0:12] 6५1"
+[0:09] ॥0 a Fy
+[0:10] jas
+[0:10] hii
+[0:11] all
+[0:13] द्रव

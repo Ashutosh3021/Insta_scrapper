@@ -1,0 +1,49 @@
+# model: ggml-large-v3
+========================================================================
+[23] https://www.instagram.com/reel/Dee6u_lCl5r/
+STATUS: OK
+DURATION: 0:18   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Every day, every week, every month.
+[0:04 - 0:09] Every day, every week, every month.
+[0:09 - 0:14] Every day, every week, every month.
+[0:14 - 0:17] Follow for more tips on how to glow up as a short guy.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:06] ‘Every Day
+[0:00 - 0:15] Under 6ft?,
+[0:00 - 0:15] Glow Up Like This”
+[0:02] SS AN
+[0:02 - 0:07] Every ne.
+[0:03] why:
+[0:03 - 0:05] Day
+[0:04] SINS
+[0:04] 3 wen
+[0:07] Every Week
+[0:08] Bey Day
+[0:08] va Week
+[0:09] Me "ei Week
+[0:09] Ver
+[0:09] bar
+[0:09] हल्का
+[0:09 - 0:15] Every Day y
+[0:10] i Every Wi 1
+[0:10] Vi shy
+[0:11] । वार
+[0:11] Page's
+[0:13] aes"
+[0:13] poe
+[0:13 - 0:14] हे Every wher
+[0:14] Glow (००
+[0:14] Like
+[0:14] Lal
+[0:14] yep
+[0:14] 5:७४
+[0:15] Zz aN
+[0:15] है Every am"
+[0:15] Hea EN
+[0:16] =a Follow for more tips
+[0:17] as a
+[0:17] rt guy,

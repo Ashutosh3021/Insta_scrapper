@@ -1,0 +1,162 @@
+# model: ggml-large-v3
+========================================================================
+[20] https://www.instagram.com/reel/DfGAEckCWgD/
+STATUS: OK
+DURATION: 1:24   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] My friend just challenged me to try High Rocks for the first time.
+[0:02 - 0:04] Let's see if it's as difficult as everyone says it is.
+[0:30 - 0:59] Let's see if it's as difficult as everyone says it is.
+[1:00 - 1:24] Let's see if it's as difficult as everyone says it is.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] My friend a7
+[0:01] ies
+[0:01] CENT
+[0:01] eet
+[0:01] CEN a
+[0:02] bel?
+[0:02] for th
+[0:02] ० है
+[0:04] as everyone says it is
+[0:05] at es
+[0:05] 5:53 है
+[0:05] 1g around
+[0:06 - 0:08] f*cking
+[0:07] Kel
+[0:07] ry 1
+[0:07] irae
+[0:08] mead
+[0:08] ‘eee!
+[0:09] Kare
+[0:09] 7:11pm
+[0:09 - 0:14] )-warm up
+[0:10] 2:12
+[0:11] 230
+[0:11] i धव्
+[0:12] 71 a
+[0:12] ‘ous
+[0:12] uae
+[0:13] Ail S)
+[0:14] 7:18!5m
+[0:15] aa aa
+[0:15] = (छू 28 BO \ ay
+[0:16] रूछ हि ae
+[0:17] ~7330.pm
+[0:17] €ycle
+[0:18] kr 4.
+[0:18] है (४
+[0:18] Bee
+[0:19] 7:32 pm
+[0:19] बे ae
+[0:19 - 0:22] kettlebell swin:
+[0:20] fia
+[0:20] alk
+[0:20] गौ ing
+[0:21] Are
+[0:21] 22 7:32
+[0:21] nee
+[0:22] Fou
+[0:22] 7:32 छा"
+[0:23] 7:32 pm)
+[0:23] Pak,
+[0:23 - 0:25] kettlebell switlgs
+[0:24] ‘ettlebell wee
+[0:25] क्र.
+[0:26] km ruA {
+[0:26 - 0:28] ० ना 7:33pm
+[0:27] Le 2 7:33 om
+[0:28] (जय का
+[0:29] 1km run ma
+[0:30] 7:37 pm
+[0:30] tk run’ —_
+[0:31] O'pm
+[0:31] 22००
+[0:31] atches_
+[0:32] ant’
+[0:32] iss
+[0:32] 7:40 pm -
+[0:32] *dum|
+[0:32] है shi
+[0:34] प्र
+[0:34] Sit
+[0:34] jumbI
+[0:34] fixe
+[0:34] see:
+[0:35] Foy 030
+[0:35] 2106 IM
+[0:35] sins
+[0:36] re oe
+[0:36] ef i na
+[0:37] Prd
+[0:37] snatches
+[0:38] Fes
+[0:38] i है
+[0:39] AES
+[0:39] ८२1 पी
+[0:39] ed lunge
+[0:41] fel
+[0:41] inges
+[0:41 - 0:44] weighted lunge:
+[0:42] ted
+[0:42] jes
+[0:42 - 0:44] 44 pm 4
+[0:43] coco
+[0:43] हक 44 pm,
+[0:46] lll.
+[0:46] 6१5
+[0:46] 7:49 pm& \
+[0:48] 04 bed
+[0:48] oes.
+[0:48] 700m,
+[0:49] नर हि
+[0:49] wel
+[0:49] Cx pm 7
+[0:49] a के
+[0:50 - 0:54] 7:52 pm
+[0:50 - 0:56] \OX step, ups-&-push ups
+[0:51] p ups & nf
+[0:51] awl
+[0:52] oOo
+[0:55] 7:55 9
+[0:55] box step ups &
+[0:56] श्र
+[0:57] कक श्र
+[0:57] 101)
+[0:57] UE LEH)
+[0:58] :56' 100
+[0:58] - | fin
+[0:58 - 0:59] final stretch
+[0:59] wal
+[0:59] 7:56 pm>
+[0:59] हैँ
+[1:00] aie
+[1:00] pow
+[1:00] etch
+[1:02 - 1:03] 1km run |
+[1:02 - 1:04] 8:13 pm
+[1:04] fei
+[1:05] 1 Aki
+[1:05] 8:13
+[1:05] हि २.
+[1:06] all ball:
+[1:09] last rep
+[1:10] 4a My
+[1:11] 8:16 pi
+[1:11] a3 7g
+[1:13] ay W
+[1:14] 8:17
+[1:14] we d a =
+[1:15] 8:17 pm
+[1:15] alldone
+[1:19] year *
+[1:20] f x 5 HARD >
+[1:21] & it's HARD
+[1:22] total time
+[1:22] oe ae
+[1:22 - 1:23] min
+[1:23] fe tal time
+[1:23] jn है |
+[1:23] बाज

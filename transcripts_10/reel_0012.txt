@@ -1,0 +1,15 @@
+# model: ggml-large-v3
+========================================================================
+[12] https://www.instagram.com/reel/DfczveTi_h2/
+STATUS: OK
+DURATION: 0:10   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[no speech detected - music or sound only]
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:10] We will see in 2 months how
+[0:00 - 0:10] badly you wanted it bro.
+[0:03] all
+[0:10] wah!

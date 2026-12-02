@@ -1,0 +1,184 @@
+# model: ggml-large-v3
+========================================================================
+[31] https://www.instagram.com/reel/DdZLcvcK292/
+STATUS: OK
+DURATION: 1:19   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] If you're a young guy watching this, please just hear me out.
+[0:02 - 0:05] Because everything in your life will change when you understand what I'm about to say right now.
+[0:05 - 0:10] You need to understand that if you're a guy who's skinny fat, people automatically respect you less.
+[0:10 - 0:14] A lot of people will say that that's shallow, it's judgmental, it's unfair.
+[0:14 - 0:16] But I completely disagree with all of that.
+[0:16 - 0:20] When I was skinny fat at 18, it wasn't because of a slow metabolism or genetics.
+[0:20 - 0:21] That's complete cope.
+[0:21 - 0:24] The reason why is because I was stuffing my face with junk every day
+[0:24 - 0:28] and I was spending my time sitting down at home leveling up in video games
+[0:28 - 0:32] rather than actually leveling up in the real world and actually doing shit.
+[0:32 - 0:36] I wasn't eating clean, I wasn't tracking my calories, and I wasn't even working out.
+[0:36 - 0:38] So it's no wonder why I looked like that.
+[0:38 - 0:42] And there's no one else to blame but myself because I was in control of all the inputs.
+[0:42 - 0:46] So when people see a guy who's fit, aesthetic, and has a six-pack,
+[0:46 - 0:48] they won't just respect him more because he has abs.
+[0:48 - 0:51] It's because of what the abs actually represent.
+[0:51 - 0:54] They're literally proof that he's disciplined and in control of himself
+[0:54 - 0:56] and actually respects himself and his body.
+[0:56 - 0:58] And of course, when someone has respect for themselves,
+[0:58 - 1:01] other people automatically have respect for them too.
+[1:01 - 1:04] Your body is the first thing that people learn about you when they see you.
+[1:04 - 1:08] Before your personality, before your studies, before your back story.
+[1:08 - 1:10] And that's just the way the world works.
+[1:10 - 1:12] So, you can either demand that the world look past your body,
+[1:12 - 1:16] or you can build one that they can't ignore.
+[1:16 - 1:18] Share this video with someone who needs to hear this message.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] bbe’
+[0:00] Bae
+[0:00] ou're a young
+[0:00 - 0:22] People respect you less
+[0:00 - 0:22] when you're skinny fat.
+[0:02] when you'
+[0:02] skinny fat.
+[0:02] hil
+[0:02] ibs
+[0:02] 4°: Ol
+[0:03] ite
+[0:03] Lit
+[0:03] ana
+[0:04] iil
+[0:04] f fF
+[0:05] ॥ मे हे
+[0:05] right n
+[0:05 - 0:07] ‘lilt
+[0:06] ill
+[0:06] unde:
+[0:06] ‘Ste
+[0:06] sti
+[0:06] tnat
+[0:07] Wha
+[0:07] u're
+[0:07] uy who
+[0:08] abel
+[0:08 - 0:09] 1111
+[0:09] Mi ladt
+[0:09] le AUTOMA
+[0:11] nite
+[0:12] ial
+[0:12] lll
+[0:12] that
+[0:12] shallow
+[0:13] eal
+[0:13] udgmental
+[0:13 - 0:16] | है है
+[0:14] it's Unfair
+[0:15] 158 ‘Sige
+[0:16] ple
+[0:16] hialllof that
+[0:17] श्र
+[0:18] low metaboii:
+[0:19] bili
+[0:19] a slow met
+[0:20] shill
+[0:20] ALT
+[0:21] audi
+[0:21] rein
+[0:21] ‘s complet
+[0:21] ope
+[0:22] Vil
+[0:22] aaa
+[0:23] कुक :
+[0:24] “4 junk everyday
+[0:25] People respect you less
+[0:25] en you're skinny fat.
+[0:26] pas
+[0:26] Sitting down at home
+[0:27] of eine ae IE
+[0:27] alingup. &--०-
+[0:27] i ee
+[0:27] pas ts
+[0:28] fae
+[0:28] _ in video games
+[0:28] Se ee
+[0:28] Saas — = 2
+[0:29] People respect you less
+[0:29] when you're skinny fat.
+[0:29] wae
+[0:29] Illy
+[0:30] leveling up in
+[0:31] andyactually]
+[0:31] lon
+[0:32] ‘and,actWallysdoing}sh
+[0:33] 19 clean
+[0:33 - 0:43] People respect you less
+[0:33 - 0:43] when you're skinny fat.
+[0:34] sn't tracking
+[0:35] even
+[0:35 - 0:36] TTT
+[0:36] Mid
+[0:38] iil
+[0:38] mint
+[0:40 - 0:42] bail
+[0:41] ull
+[0:41] | the 4
+[0:42] all tl
+[0:42] Input
+[0:43] mT a
+[0:43] wae
+[0:43] 's fit
+[0:44] Bite el
+[0:44] ay |! Md
+[0:45] te eh
+[0:45] ini
+[0:45] lass!
+[0:46] 7:01am
+[0:47] nih
+[0:47] weed
+[0:47 - 0:50] People respect you less
+[0:47 - 0:50] when you're skinny fat.
+[0:48] wud:
+[0:48] eeu
+[0:48] ecé
+[0:48] abs
+[0:49] sll
+[0:49] wend
+[0:49] tthe
+[0:50] ENT
+[0:51] a literally proof
+[0:52] that}
+[0:52] disciplined
+[0:53 - 0:54] in control of himself
+[0:54] 7:12am
+[0:55] 720m
+[0:55] and;
+[0:55] Eleitallly raspacis
+[0:56] self anit
+[0:56] body]
+[0:57 - 0:59] People fespant you less
+[0:57 - 0:59] when you're skinny fat.
+[0:58 - 0:59] Ives
+[0:59] resp
+[1:00] ert
+[1:00] vig
+[1:00] automatically have respect
+[1:02] wyheryyou'ts skinny fat.
+[1:02 - 1:10] People respect you less
+[1:03] per
+[1:03] you
+[1:03 - 1:10] when, you're skinny fat.
+[1:04] थे skinny fat.
+[1:05] ore your pet
+[1:05] lity
+[1:07] Pes
+[1:07] your, bacl
+[1:08] before your be
+[1:09] orks
+[1:11] demand thatithe world
+[1:12 - 1:13] look past your
+[1:12 - 1:13] body
+[1:15] lat
+[1:15] 11४12
+[1:15] lore
+[1:16 - 1:18] People respect you less
+[1:16 - 1:18] wench you're skinny fat.

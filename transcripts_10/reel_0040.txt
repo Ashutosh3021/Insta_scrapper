@@ -1,0 +1,109 @@
+# model: ggml-large-v3
+========================================================================
+[40] https://www.instagram.com/reel/Dc_eLDpKDnP/
+STATUS: OK
+DURATION: 1:20   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] You don't know me yet, but this was me at 18.
+[0:04 - 0:06] I know, pretty bad.
+[0:06 - 0:09] I was skinny fat, insecure about how I looked,
+[0:09 - 0:11] and I knew I had to start training
+[0:11 - 0:12] and taking the gym seriously.
+[0:12 - 0:14] So that's what I did.
+[0:14 - 0:17] But remember, this was four years ago.
+[0:17 - 0:20] So at the time, I didn't know anything about the gym.
+[0:20 - 0:23] I just knew that I wanted to look more attractive
+[0:23 - 0:26] and the gym would be the way that I could do that.
+[0:26 - 0:28] I'd get super motivated at 3 a.m.,
+[0:28 - 0:30] want to start training and locking in,
+[0:30 - 0:34] and it would work for a few days or weeks.
+[0:34 - 0:36] And then I'd fall off again,
+[0:36 - 0:39] and this time for a few weeks or months.
+[0:39 - 0:41] And I swear to God, when I say this,
+[0:41 - 0:44] I literally wasted years in that cycle.
+[0:44 - 0:47] But eventually, I finally got my shit together
+[0:47 - 0:49] and got consistent in training,
+[0:49 - 0:51] and here's what I look like now.
+[0:51 - 0:53] Obviously, I have a super long way to go,
+[0:53 - 0:56] but I'm proud of where I've gotten so far.
+[0:56 - 0:58] And this page is specifically
+[0:58 - 0:58] for people who are in the gym.
+[0:58 - 1:01] For that younger, skinny, fat version of me
+[1:01 - 1:03] who knew he wanted to make a change,
+[1:03 - 1:05] but just couldn't stick to it or didn't know how to.
+[1:05 - 1:07] So I'm going to be using this page
+[1:07 - 1:10] to document everything I wish I knew then
+[1:10 - 1:12] to get me to where I am now.
+[1:12 - 1:15] And also documenting what I'm currently learning
+[1:15 - 1:17] and doing in bodybuilding.
+[1:17 - 1:19] So that sounds like you.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:07] . चऔं
+[0:08] a है
+[0:11 - 0:12] egy
+[0:11 - 0:12] and taking tl
+[0:11 - 0:12] Seriously)
+[0:13] Sojthat's what | did
+[0:15] but rem:
+[0:16] ype |
+[0:16] this was foi i=
+[0:19] Waidht knowsanything
+[0:20] bout the gym
+[0:22] ljwanted to look
+[0:23] more attractive
+[0:24] langithe gym would be
+[0:25] rand 't
+[0:25] gym would be
+[0:27] jper motivate:
+[0:28] St 3811७ RGia;"
+[0:28] ell |
+[0:28 - 0:29] ype
+[0:29] Cio;
+[0:29] wanna Starttraining)*. =
+[0:30] 4 eral locking,in Sia;
+[0:31] a would work
+[0:31 - 0:33] wey -
+[0:32] ranautiwould work
+[0:33] a ew days
+[0:34] (Or weeks
+[0:36] din
+[0:36] ital oft agail off agai
+[0:37] and_this time’
+[0:40] lana |/swear to God
+[0:41] 91003
+[0:44] at cycle
+[0:45] eventu
+[0:48] wey
+[0:48] ७9131
+[0:51] न्न्च्त्या
+[0:51] ५४७४७॥
+[0:52] obviously?
+[0:52] ave a super lo;
+[0:53] Fase) r
+[0:53] 4“4 to go
+[0:54] gry
+[0:54] 4°A4 iim, proud of
+[0:55] but
+[0:55] mM proud of
+[0:56] yey कमा
+[0:56] 4“4 We gotten so fi
+[0:57] fan this page
+[0:58] sey ad
+[0:58] IS!Specifically for
+[1:03 - 1:04] but just could!
+[1:05] elie
+[1:05] 't know how to,
+[1:06] ja be
+[1:07] 4! Ument every
+[1:08] 4" ume 4
+[1:13] - also
+[1:14] enting Y A iH
+[1:15] y v4
+[1:16] 4a%4
+[1:17] Ing
+[1:18] jauthr
+[1:18] that sounds
+[1:20] Stick around

@@ -1,0 +1,78 @@
+# model: ggml-large-v3
+========================================================================
+[14] https://www.instagram.com/reel/DfXio0ciXLr/
+STATUS: OK
+DURATION: 0:58   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] I'm 5'7", which means that most guys in my country are taller than me.
+[0:03 - 0:06] And I'll be honest, growing up, that was my biggest insecurity.
+[0:06 - 0:10] But do you think I'm really going to spend the rest of my life sitting around being upset about that?
+[0:10 - 0:12] Fuck that.
+[0:12 - 0:16] Because being pissed off about it won't just magically make me 6'3", unfortunately.
+[0:16 - 0:21] So many of us spend our lives hating shit about ourselves that we didn't even get to choose.
+[0:21 - 0:24] Our height, our race, our genetics.
+[0:24 - 0:30] And we spend so much energy wishing those things were different that we don't even consider the things that we can change.
+[0:30 - 0:36] You can't choose your height, but you can choose to build your shoulders, your chest, your arms.
+[0:36 - 0:41] You can sculpt yourself into your literal dream physique, and all it takes is work from you.
+[0:41 - 0:46] And that's what's amazing about it, because you're in charge of the results.
+[0:46 - 0:48] I'm still going to be 5'7", either way.
+[0:48 - 0:51] So I may as well build a physique that I'm fucking proud of.
+[0:54 - 0:58] Thanks for watching!
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ott
+[0:01] which means that
+[0:02] ay i
+[0:02] most guys in my country
+[0:03] And I'll be honest
+[0:06] biggest insecurity
+[0:07] I'm really
+[0:07] pend!
+[0:08] ut rest of
+[0:08] life
+[0:12] ham
+[0:13] pi t
+[0:14] won't just magically
+[0:15] 6 foot 3
+[0:16] Hit
+[0:18] spend our lives
+[0:19] about ourselves
+[0:21] even get to choose
+[0:23] aes
+[0:24] our genetics
+[0:26] hing) og ings
+[0:29] the things = we,
+[0:30] CAN
+[0:30] CHANGE
+[0:31] choose your height
+[0:32] But you can
+[0:32] कक Y
+[0:33] yourgshoulders}
+[0:34] 1297-42:
+[0:34] ठ11510110615|
+[0:35 - 0:36] yyourarms
+[0:36] Ape
+[0:39] hie
+[0:39] PuYSIUUE
+[0:40] Hil
+[0:41] is work from you
+[0:42] and ithats What's
+[0:43] amazing about it
+[0:44] Because you're
+[0:45] owe’
+[0:45] In cnal
+[0:46] the results
+[0:46] बर्थ
+[0:47] 0:14 1
+[0:48] either way
+[0:49] so | may
+[0:49] ell
+[0:50] build)
+[0:50] deel
+[0:51] ८14 01210 1061
+[0:52 - 0:54] YOUR
+[0:55] ISN'T
+[0:56] FOLLOW
+[0:58] YOURS

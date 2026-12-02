@@ -1,0 +1,82 @@
+# model: ggml-large-v3
+========================================================================
+[18] https://www.instagram.com/reel/DfNMCkCCs8e/
+STATUS: OK
+DURATION: 0:40   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] I'm going to be honest, today was one of the shittiest days in a long time.
+[0:02 - 0:05] I woke up super sleep deprived because I was working late last night
+[0:05 - 0:09] and I knew I was supposed to do a brutal leg workout with my friend.
+[0:09 - 0:15] And honestly, every fiber in my being was telling me to stay at home, sleep in, skip it, etc, etc.
+[0:15 - 0:16] But you know what I did anyways?
+[0:16 - 0:19] I fucking showed up regardless of how I felt.
+[0:19 - 0:22] That's the difference between motivation and discipline.
+[0:22 - 0:23] You're not always going to be motivated.
+[0:23 - 0:27] You have to rely on discipline to actually get you through these tough periods
+[0:27 - 0:29] when you don't want to do the thing that you said you were going to do.
+[0:30 - 0:34] And because it's so hard, that's why the result is so exceptional.
+[0:34 - 0:35] If it was easy, everyone would do it.
+[0:35 - 0:38] So if it feels hard and painful, that's good.
+[0:38 - 0:39] It means you're on the right track.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] \i of
+[0:00] oar
+[0:00] I'm gonna be honest
+[0:01] hittiest days
+[0:02] in along time
+[0:06] og Lkne
+[0:07] PY was
+[0:07] 05९6 3. do
+[0:08] We brutal
+[0:08] 4० | है
+[0:09] Brel honestly
+[0:10] प्र
+[0:10] and honestly
+[0:11] wll |
+[0:11] jas
+[0:11] in my being
+[0:12] to stay at home
+[0:13] Bae
+[0:13] sleep in
+[0:14] “skip it
+[0:15] Dey
+[0:15] etc etc
+[0:16] १७०
+[0:16] whee | did anyways
+[0:17] स्वाहा
+[0:17] ही fucking showed up |
+[0:18] Pe ail
+[0:18] rgardlessvor
+[0:19] 3-७७
+[0:19] how I felt)
+[0:20] r J Pt
+[0:21] reat
+[0:21] अली
+[0:22] and =
+[0:23] jee
+[0:23] gonna be motivated
+[0:24] You have to rely on
+[0:25] to actualy get &
+[0:25 - 0:27] ॥४१७८
+[0:26] through 46%
+[0:26] ४११4
+[0:27] tough periods
+[0:28] wanna do the thing
+[0:29] you ete gonna Y”’
+[0:30] And
+[0:31 - 0:32] because it's so ha 7
+[0:34] VRS oe
+[0:34] if it was easy
+[0:35] everyone would do it
+[0:36] टी af
+[0:36] So if it feels hard
+[0:37] “i रू
+[0:37] ; and painful
+[0:38] tae
+[0:38] “That's good
+[0:39] A\ 2 आओ
+[0:39] ye seg
+[0:40] Keep going

@@ -1,0 +1,27 @@
+# model: ggml-large-v3
+========================================================================
+[27] https://www.instagram.com/reel/DdjilgdCMxj/
+STATUS: OK
+DURATION: 0:10   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:09] Thank you.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:01] हमे ४४ [38 your
+[0:00 - 0:01] you
+[0:00 - 0:01] 19 years old
+[0:02] eight define you
+[0:02 - 0:04] PON you didn't let your.
+[0:02 - 0:04] ars old
+[0:03 - 0:04] lefine you
+[0:05 - 0:06] “ss yourcionitletyour
+[0:05 - 0:06] 193 ४७0
+[0:05 - 0:06] 2) years 0100
+[0:07 - 0:09] POV: you didnitilet
+[0:07 - 0:09] your,
+[0:07 - 0:09] VOU
+[0:07 - 0:09] eid
+[0:07 - 0:09] lefine
+[0:07 - 0:09] 5० 22 years old

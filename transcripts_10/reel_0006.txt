@@ -1,0 +1,115 @@
+# model: ggml-large-v3
+========================================================================
+[6] https://www.instagram.com/reel/DgOQhXTCT_E/
+STATUS: OK
+DURATION: 0:47   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Getting jacked can actually make you less attractive as a short guy.
+[0:03 - 0:05] And yes, I said less attractive.
+[0:05 - 0:06] If your goal is to become more attractive,
+[0:06 - 0:10] you need to be prioritizing these three things in the gym.
+[0:10 - 0:12] Number one, exaggerate your V taper.
+[0:12 - 0:14] Prioritize your lateral delts and lats
+[0:14 - 0:18] to make your upper body look much wider relative to your waist.
+[0:18 - 0:21] Number two, be selfish with your training volume.
+[0:21 - 0:24] If you've got massive legs, but your arms barely fill out a t-shirt,
+[0:24 - 0:27] why the hell are you training legs twice a week?
+[0:27 - 0:29] I personally included a dedicated arm day
+[0:29 - 0:31] because my legs were already well-developed.
+[0:31 - 0:34] And number three, leave your ego out of your bulk.
+[0:34 - 0:37] Nobody gives a shit how much you weigh when you take your shirt off.
+[0:37 - 0:39] Keep your calorie surplus under control
+[0:39 - 0:41] and stop sacrificing your aesthetics
+[0:41 - 0:44] just so you can tell people you weigh 180 pounds.
+[0:44 - 0:47] Send this to your short gym bro who needs to hear this.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Guys
+[0:00] Gettin:
+[0:00] ked
+[0:00 - 0:04] (Can) Make!
+[0:01] can hi, yeu
+[0:01 - 0:03] Guys LESS)
+[0:02 - 0:04] less attractive
+[0:03] Getting (Ean) Make)
+[0:03] ७०५
+[0:04] Guys’
+[0:05] If your Wy is
+[0:05 - 0:08] reer -
+[0:05 - 0:10] 3 Rules for Getting HOMER’
+[0:06] 3)Rules for
+[0:06] more attractive)
+[0:08] be priori
+[0:08] ing
+[0:09] SF ५
+[0:09] these th
+[0:09] hings}
+[0:10] ral
+[0:10] in the gym
+[0:11] Exaggerate your
+[0:11 - 0:17] 1) Fake Your|Frame
+[0:12] V taper
+[0:13] 1. Fake)
+[0:13] Your Frame)
+[0:13] Prioriti eyyour
+[0:14] lateral gels
+[0:15] upper body’
+[0:16 - 0:17] look much wider
+[0:18] Frame.
+[0:18] 1), Fake Your,
+[0:18] yo wais'
+[0:19 - 0:21] 2. Train Selfishly,
+[0:20] r Li
+[0:20] Be selfish! with)
+[0:21] r Ls
+[0:21] your training vol
+[0:22] ४४४)
+[0:22] massive! le
+[0:23] sm de
+[0:23] but NY arms}
+[0:24] one TT
+[0:24] by) Baa
+[0:24] sn d=
+[0:24 - 0:27] 2 Train)
+[0:25] Ze है
+[0:25] ae Vie
+[0:25] mm लक
+[0:25] why) the hell
+[0:26] Fai 27:
+[0:26] are you training legs;
+[0:27] 6 ee
+[0:27] wy we
+[0:27] || प्र
+[0:28] Incl
+[0:28 - 0:30] 2 Train Selfishly,
+[0:29] ye. i
+[0:30] because myilegs}
+[0:31] 2 Train)
+[0:31] et bat
+[0:31] Ww) ow
+[0:31] well Vy er
+[0:32] And Rumpey
+[0:32 - 0:39] 3, Don't Ego Bulk
+[0:33] ba जा
+[0:33] Leave your ego)
+[0:34] og tal
+[0:34] out ofiyour bulk
+[0:35] & Bonk Ego Bulk:
+[0:35] a shit
+[0:36] ene es
+[0:37] your shigt ~~,
+[0:38] calorie surpl
+[0:39] under control
+[0:40] satrificing
+[0:40 - 0:42] & peut Ego Bulk:
+[0:41] your aest Heti
+[0:41 - 0:44] ean
+[0:42] Just 50
+[0:43] ॥ श्र
+[0:43] wel
+[0:43 - 0:44] Ss Bont Ego Bulk:
+[0:44] sk et
+[0:44] 180 pound
+[0:46] ६23

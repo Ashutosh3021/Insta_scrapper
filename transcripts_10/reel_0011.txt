@@ -1,0 +1,75 @@
+# model: ggml-large-v3
+========================================================================
+[11] https://www.instagram.com/reel/DfnFwIRRYNP/
+STATUS: OK
+DURATION: 1:06   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] This is honestly really embarrassing to admit as a fitness coach, but I feel like I need to be honest with you guys.
+[0:04 - 0:08] Yesterday, I skipped my workout, and I didn't track my macros.
+[0:08 - 0:09] At all.
+[0:09 - 0:15] I went out this weekend, I had a great time with my friends, and to be honest, the next day I felt like absolute shit.
+[0:15 - 0:17] And the last thing that I wanted to do was train.
+[0:17 - 0:19] And that's exactly where most people mess up.
+[0:19 - 0:24] They miss one workout, they eat like shit for a day, and then they think,
+[0:24 - 0:28] Oh, okay, well, I've already fucked up, so might as well start on Monday at this point.
+[0:28 - 0:32] And there's actually one rule from the book Atomic Habits, which I personally follow,
+[0:32 - 0:38] and I teach my coaching clients about all the time, and it's never miss twice.
+[0:38 - 0:41] Because missing one day is human, like it happens to all of us,
+[0:41 - 0:47] but missing more than one, that's where that one mistake turns into a pattern of bad behavior,
+[0:47 - 0:49] and you really fuck up your progress long term.
+[0:49 - 0:51] So, what am I doing to fix this?
+[0:51 - 0:57] Well, today I'm getting back into the gym, tracking my food again, and going back to my regular routine.
+[0:57 - 0:58] Because consistently...
+[0:58 - 1:00] Consistency isn't about being perfect 24/7.
+[1:00 - 1:01] No one is.
+[1:01 - 1:04] It's about how quickly you get back up after you fuck up.
+[1:04 - 1:06] Share this video with someone who needs to get back on track.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 3 कै
+[0:00] honestly
+[0:04] A. fi
+[0:09] all
+[0:11] a py
+[0:11] x Se
+[0:11] vie छ३
+[0:11] awe
+[0:11] aoe. §
+[0:11] oe ३५४
+[0:11] “ore:
+[0:12] sie
+[0:12] sot :
+[0:12] pee
+[0:13] a 18
+[0:14] il sae
+[0:16] last
+[0:17] was
+[0:21] workout
+[0:22] nS d
+[0:23] then
+[0:25] already
+[0:31] rij
+[0:31] personally
+[0:32] and
+[0:34] about:
+[0:35] and
+[0:37] Miss\,
+[0:42] missin
+[0:43] न्न्ज् जा
+[0:43] 016
+[0:46] =a अछ
+[0:46] bad
+[0:46] हैः
+[0:47] and
+[0:49] term
+[0:50] ट्ः
+[0:53] Lal
+[0:53] gym
+[0:55] ally
+[0:56] cde}
+[0:57] ci i
+[0:57] LA ७५56
+[0:58] consistency
+[1:01] it's

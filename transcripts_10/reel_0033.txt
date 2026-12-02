@@ -1,0 +1,22 @@
+# model: ggml-large-v3
+========================================================================
+[33] https://www.instagram.com/reel/DdRiCvKqtIL/
+STATUS: OK
+DURATION: 0:18   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] Nobody believes in you.
+[0:01 - 0:03] You've lost again and again and again.
+[0:03 - 0:08] The lights are cut off, but you're still looking at your dream, reviewing it every day and
+[0:08 - 0:12] say to yourself, it's not over until I win.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01 - 0:02] This was mes
+[0:05 - 0:06] If | can do it...
+[0:06] xs N
+[0:09] elf pelo it...
+[0:09] ~ wed}
+[0:12] So can YOU
+[0:14] हा give up
+[0:16] हज ER =
