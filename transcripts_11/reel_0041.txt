@@ -1,0 +1,30 @@
+# model: ggml-large-v3
+========================================================================
+[41] https://www.instagram.com/reel/DbGuhU0Mcnk/
+STATUS: OK
+DURATION: 0:12   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] You cannot reason with a tiger when your head is in its mouth!
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] है 1011 ॥8110 lose weight \
+[0:00 - 0:04] VIllose all of my muscle” -
+[0:01 - 0:02] ॥ 10171 want to lose weight as
+[0:03] Slidon’twant to lose weight a
+[0:04] Fok Ton
+[0:04] १1011 want to lose 1 ES
+[0:05] ने क्र
+[0:05] wee
+[0:06] रह क्र
+[0:06] yi L
+[0:06] woe
+[0:08] Pea
+[0:08] 00 #४ el
+[0:09] Eat
+[0:10] yen
+[0:10] RAT YOU
+[0:11] FIGHT FORT
+[0:11] 'YOU-BEtigvE It
+[0:12] wma 100 88115

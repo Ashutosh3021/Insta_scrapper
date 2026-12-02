@@ -1,0 +1,16 @@
+# model: ggml-large-v3
+========================================================================
+[26] https://www.instagram.com/reel/Dd4qmNzNbc7/
+STATUS: OK
+DURATION: 0:20   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] this is why not everyone is jacked it's just because the jack people actually know how to
+[0:03 - 0:07] work out and this is the thing like so many i mean actually i think it's only like one percent
+[0:07 - 0:11] of the population or some shit have a gym membership but even less of them actually
+[0:11 - 0:14] know how to work out and how to actually stimulate muscle growth and how to cause
+[0:14 - 0:19] and force your muscles and your body into adaptation to build and recover muscle so
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:19] THE HARSH REALITY

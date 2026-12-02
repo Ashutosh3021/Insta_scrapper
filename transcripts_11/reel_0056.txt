@@ -1,0 +1,28 @@
+# model: ggml-large-v3
+========================================================================
+[56] https://www.instagram.com/reel/DapvCuONdqO/
+STATUS: OK
+DURATION: 0:42   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] i have found the most perfect post-workout meal in summer and this is literally the most perfect
+[0:06 - 0:11] post-workout meal because it provides that quick insulin spike what you need post-workout because
+[0:11 - 0:16] your muscles are so so sensitive to insulin and this is the most important time throughout the
+[0:16 - 0:20] entire day to get your carbs in because it kick-starts that post-workout recovery to make
+[0:20 - 0:25] this lob some frozen fruit in with some yogurt as well some cream of rice lemon cheesecake whey
+[0:25 - 0:31] protein as well absolute game changer from effective and then just lob that in to a blender
+[0:31 - 0:35] if you need to be a bit more runny to keep lobbing a little bit of water in till it gets to a decent
+[0:35 - 0:41] consistency lob it in a bowl and happy days this breakfast is the key to building muscle and staying
+[0:41 - 0:42] lean this summer
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] z uN
+[0:05] 2225
+[0:14] ५०१
+[0:15] किट
+[0:32] है है
+[0:33] a= IN
+[0:34] है कक
+[0:40] a ae
+[0:41] Gee ५

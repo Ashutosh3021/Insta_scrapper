@@ -1,0 +1,40 @@
+# model: ggml-large-v3
+========================================================================
+[23] https://www.instagram.com/reel/DeCQJ0vt_fP/
+STATUS: OK
+DURATION: 1:02   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:08] If you want to build a top-level physique naturally, you have to be doing the things that people with top-level physiques do.
+[0:08 - 0:11] So you have to be very optimal with your nutrition timing.
+[0:11 - 0:16] You need to be having very quick-acting carbs pre-workout, very quick-acting carbs and proteins post-workout.
+[0:16 - 0:20] You need to make sure that all your supplements and your omegas and everything like that are top-notch.
+[0:20 - 0:24] You also need to make sure that your workouts are very optimized.
+[0:24 - 0:29] You know, have as much frequency throughout the week as you possibly can, but also no overlapping exercises.
+[0:30 - 0:32] So you're not introducing fatigue from workout to workout.
+[0:32 - 0:36] You need to make sure that you're progressing as much and as frequently as possible.
+[0:36 - 0:39] And this obviously just comes down to your programming inside the workouts.
+[0:39 - 0:45] So if you're in that weird level right now where you kind of hit a plateau, you feel like you haven't made progress for a while,
+[0:45 - 0:47] it's just a sign that you need to improve something.
+[0:47 - 0:48] You need to optimize something.
+[0:48 - 0:49] You need to learn something.
+[0:49 - 0:53] You need to, you know, just get better at programming, better at nutrition.
+[0:53 - 0:54] This is all it takes.
+[0:54 - 0:57] So look, take inspiration from people ahead of you.
+[0:57 - 0:58] Understand what they're doing.
+[0:58 - 0:59] Implement it into your own work.
+[1:00 - 1:01] because there's a reason
+[1:01 - 1:01] that they've got the physique
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 1:02] WHAT IT REALLY TAKES
+[0:03] alt
+[0:14] cag
+[0:25] oe i
+[0:27] ial
+[0:28] अति
+[0:33] be ea
+[0:43] == Wil
+[0:45] agi
+[1:00] bs 9

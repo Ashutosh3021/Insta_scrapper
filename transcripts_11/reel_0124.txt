@@ -1,0 +1,85 @@
+# model: ggml-large-v3
+========================================================================
+[124] https://www.instagram.com/reel/DYG9XAZNxM7/
+STATUS: OK
+DURATION: 1:12   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] I've already hit my gym session today.
+[0:01 - 0:02] My mate's invited me for a quick run.
+[0:02 - 0:04] Well, actually not a quick run.
+[0:04 - 0:06] We're going to be doing a bit of interval work around the track.
+[0:06 - 0:10] So most important thing here for me, I'm not going to have a big meal before.
+[0:10 - 0:13] I'm not going to have my chicken and rice, what would normally be my lunch.
+[0:13 - 0:15] I'm just going to carb the fuck up.
+[0:15 - 0:19] So I've got a whole banana here, four rice cakes with some cinnamon and some salt.
+[0:19 - 0:24] Mostly I'm going to have some electrolytes as well during my run, just so making sure
+[0:24 - 0:29] that my electrolyte balance is going to be there where it needs to be for the entire
+[0:29 - 0:31] workout, because I'm going to be sweating a lot.
+[0:31 - 0:31] It's quite nice weather.
+[0:31 - 0:36] So yeah, most important thing, no fats before you fucking run.
+[0:36 - 0:38] Don't slow down your digestion.
+[0:38 - 0:39] Don't give yourself a stitch.
+[0:39 - 0:44] Just make sure you're having some quick carbs and making sure you're fueling.
+[0:44 - 0:45] I'm in a cut right now.
+[0:45 - 0:48] I could obviously go with the mindset that, yeah, I'm going to lose more calories, but
+[0:48 - 0:49] that's not the way you should be doing it.
+[0:49 - 0:54] So carving the fuck up and also carb after, and then I'll have my chicken and rice post
+[0:54 - 0:54] run.
+[0:59 - 1:02] Fucking, that's a good thing about running and doing fitness, man.
+[1:02 - 1:04] You can just eat fucking way more food.
+[1:04 - 1:07] Mm.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] APPROACH YF
+[0:03] PRON
+[0:07] ID TRAI
+[0:07] “ar ८
+[0:08] \j él
+[0:09] /70 APPROACH HYBRID TRAIN
+[0:12] tie
+[0:13 - 0:16] de OAPPHOACH HYBRID TRAINING
+[0:14] “HO rR 1 1
+[0:14] LEED,
+[0:14] sok
+[0:17] रा wie
+[0:18] \PPROACH AND TRANG
+[0:19] ar. (CH HYBRID TRAIN
+[0:20] ral
+[0:21] |APPROAC
+[0:22] RID TRAIN!
+[0:22] CCR
+[0:24] Neil)
+[0:27] pil
+[0:29] |OACH HYBRI
+[0:30] PROACH HYBRID TRA
+[0:30] | ral
+[0:32] PROACH
+[0:38] 10 APPR
+[0:40] 1W TO APPROACK
+[0:43 - 0:49] \CH HYBRID TRAINING
+[0:45] IOACH HYBRID TR/
+[0:45] 7 al
+[0:48] des
+[0:48] HYBRIOTR)
+[0:48] 1 72
+[0:49] J di
+[0:49] 4८८.
+[0:51] IVBRID TRI
+[0:52] ARID TRA
+[0:52] Uae
+[0:56] {7 Ck
+[0:56] ee. MA
+[1:00] 129 ७.
+[1:01] IW TO APPR
+[1:02 - 1:04] HOW TOAPPI
+[1:03] Ni ‘a
+[1:03] iat
+[1:04] “aly
+[1:05] HOWTO neue
+[1:06] HOWTO APPROACH
+[1:07] JACH HYBRID TRAINING
+[1:08] ifs
+[1:08 - 1:11] न! HOWTO APPROACH HYBRID TRAINING
+[1:11] tel

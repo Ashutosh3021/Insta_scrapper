@@ -1,0 +1,36 @@
+# model: ggml-large-v3
+========================================================================
+[95] https://www.instagram.com/reel/DZsWK5ztbwG/
+STATUS: OK
+DURATION: 0:23   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] - How to work out your triceps in 30 seconds.
+[0:02 - 0:04] You need two movements.
+[0:04 - 0:05] You need an extension,
+[0:05 - 0:07] what will target your long head of your tricep.
+[0:07 - 0:08] And then you need a press,
+[0:08 - 0:10] what will do your medial and your lateral head
+[0:10 - 0:11] of your tricep.
+[0:11 - 0:14] So single arm extension, V bar extension,
+[0:14 - 0:16] overhead extension is for your long head.
+[0:16 - 0:18] Then JM press and V bar push down
+[0:18 - 0:20] is going to be for your lateral/medial head.
+[0:20 - 0:21] Do both of these
+[0:21 - 0:23] and you're going to be building big triceps.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] HOW nO)
+[0:01] BUILDTRICEPS)
+[0:02] Lege
+[0:02 - 0:23] BUILD)
+[0:08] an) e]
+[0:13] ७ oe
+[0:16] | aul
+[0:16] २२२०७
+[0:17] Pie
+[0:17] ce a
+[0:20 - 0:22] BUD
+[0:21] नब्णि
+[0:23] विजन

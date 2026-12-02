@@ -1,0 +1,130 @@
+# model: ggml-large-v3
+========================================================================
+[65] https://www.instagram.com/reel/Daf15ARtqoA/
+STATUS: OK
+DURATION: 1:03   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] pre-workout carbs is not there to top up your muscle glycogen it's there for your liver glycogen
+[0:04 - 0:08] this is very important when it comes to morning workouts when you start to work out your brain
+[0:08 - 0:13] your cns your muscles are all at the same time going to start to draw glucose from your blood
+[0:13 - 0:17] stream and if you do not have enough there to top it back up after this is where your performance
+[0:17 - 0:21] is going to start to suffer the second effect is actually going to be the limitation that your brain
+[0:21 - 0:25] kind of puts on your body your brain notices that there's not enough glucose within your blood to
+[0:25 - 0:30] actually fuel your entire session so what does your brain do your brain will down tick your cns
+[0:30 - 0:35] so it basically means that your signals go into your muscles are not going to be as strong so
+[0:35 - 0:39] it's basically going to be telling you that you cannot push as hard in the gym your muscles are
+[0:39 - 0:42] going to start to fatigue before the muscle actually starts to fatigue if that makes sense
+[0:42 - 0:47] a good way to think about it is your brain is limiting your body through the use of obviously
+[0:47 - 0:52] your cns of its maximum capacity within the gym so you're basically going to be running on like
+[0:52 - 0:55] an empty tank or like 60 performance even though that your
+[0:55 - 0:55] body is limiting your cns of its maximum capacity within the gym so you're basically going to be
+[0:55 - 0:59] still trying to put out the same amount of output this is why it's that much harder
+[0:59 - 1:03] to actually create this muscle stimulus when doing fasted workouts
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] (26 हैं;
+[0:00] १245
+[0:00] WHY YOU'N
+[0:01] raf
+[0:01] me 3
+[0:01] (228
+[0:01] Cag
+[0:01] WYN
+[0:01] aig
+[0:02] ean
+[0:02] 2:५4,
+[0:02] wae
+[0:02] ore
+[0:03] pis
+[0:04] Wee
+[0:04] १५०८
+[0:04] 272. 0४
+[0:04] igs
+[0:04] ime
+[0:05] ‘boss
+[0:05] 32. 2
+[0:05] pike
+[0:05] /CARBI
+[0:05] te i
+[0:05] ere
+[0:06] ihe
+[0:06] Ors,
+[0:06] Pap
+[0:07] a et
+[0:07] wal:
+[0:07] 42४:
+[0:07] pao
+[0:07] rar
+[0:08] yao
+[0:08] 7८७
+[0:09] ६:22
+[0:09] YOU
+[0:10] WHY YOULN
+[0:10] CARB
+[0:11] ry 2
+[0:11] wii”
+[0:11 - 0:15] WHY-YOU NEED,T(
+[0:12] (Se She
+[0:13] (0७ aay
+[0:13] 2212
+[0:13] Restos
+[0:13] ape
+[0:13 - 0:18] RB|UP.
+[0:14] bre
+[0:14] x 4 4
+[0:14] 807५
+[0:15] KBs
+[0:16] iva
+[0:16] 1३४24
+[0:16] Fie
+[0:16] WHYYO
+[0:16] bet
+[0:17] oer
+[0:17] eat
+[0:17] 1 Re
+[0:19] css
+[0:20] WHYAVOU NEED) 10 CARB
+[0:21] हर्ट
+[0:21] WEN, vou NEED TO. CARE
+[0:22] WHYAYOU|NEED TO CAR
+[0:23] B UP.
+[0:23] ५.४६
+[0:23] 221
+[0:23 - 0:28] WHY; YOUINEE!
+[0:25] WHY VOU
+[0:25] CARB
+[0:26] हु Jaa
+[0:27] CARI
+[0:28] CARB
+[0:29] 1118 TO. CARB
+[0:30] WAYNOU NEED TO.CARB U
+[0:31] eta
+[0:31] ॥॥0 01६६
+[0:31 - 0:32] CARB UP:
+[0:33] WHY, You HEED.
+[0:33] Lee
+[0:34] WHY; /01 0॥ (६
+[0:35] WHY" von}
+[0:35 - 0:37] CARB'UP.
+[0:36] WHYAYOUNEED:
+[0:36] ens
+[0:37] “a है
+[0:37 - 0:38] WHYVOUINEED I
+[0:38] AW a
+[0:38] CARB
+[0:39] WaYYOU NEED cand
+[0:40] Are
+[0:40 - 0:42] WHY; YOUNEEI
+[0:41] WHY;VOUNE!
+[0:42] ies
+[0:42] RB U
+[0:42] Peo!
+[0:44] pars
+[0:44 - 0:46] WHY YOU NEED TO CARB UP.
+[0:45] Pies
+[0:51] WHY YOU
+[0:51] TOCARBUP
+[0:52 - 1:02] WHY YOU NEED TO CARB UP.
+[1:02] Parag

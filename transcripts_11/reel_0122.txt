@@ -1,0 +1,29 @@
+# model: ggml-large-v3
+========================================================================
+[122] https://www.instagram.com/reel/DY2OqKBNbWp/
+STATUS: OK
+DURATION: 0:54   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] okay how to work out your back and build a big back like this you need three exercises you need
+[0:06 - 0:11] a vertical pull down this can be a vertical pull down a pull up or neutral grip pull down
+[0:11 - 0:15] pretty much the exact same then you need an upper back row so something like a t-bar row
+[0:15 - 0:20] or a inclined dumbbell row something like that just where your elbows are flared out to hit your
+[0:20 - 0:26] rear delts upper back and your traps then you need a close grip row something like this what's keeping
+[0:26 - 0:30] your elbows nice and tucked in so there's so many different types of horizontal rows you can do you
+[0:30 - 0:35] can do barbell dumbbell machine they're all literally the same if you covered them free
+[0:35 - 0:39] then you're going to be way ahead of most people doing their back and pull workouts however how i
+[0:39 - 0:43] like to then personally train is adding an additional fourth exercise in this is either going to be a
+[0:43 - 0:48] keltow shrug for the additional scapular attraction to build out your rhomboids and your mid back
+[0:48 - 0:54] or a cable pullover to isolate your lats that little bit more just you know it depends on the workout depends how i'm feeling
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:02] GROW MOURIBACK
+[0:03] HOWTO! YOUREUNG
+[0:04 - 0:22] HOW TOIGROWNOURIBAGK
+[0:10 - 0:12] FOWIOIGROWNOURIBACK
+[0:15] des
+[0:19] drs
+[0:21 - 0:27] How TOGROUINOURIBHCK
+[0:26 - 0:53] HOW IOIGROWNOURIBACK

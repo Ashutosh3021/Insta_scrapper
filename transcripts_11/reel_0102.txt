@@ -1,0 +1,77 @@
+# model: ggml-large-v3
+========================================================================
+[102] https://www.instagram.com/reel/DZhaCURtXaQ/
+STATUS: OK
+DURATION: 0:55   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] the perfect post-workout nutrition this is probably the most perfect post-workout meal in my eyes
+[0:05 - 0:11] it's cream of rice oats whey protein with a bit of honey and a bit of salt all this is is protein
+[0:11 - 0:17] and carbs it's got your quick acting carbs for the insulin spike what is perfect for post-workout
+[0:17 - 0:23] recovery and perfect for starting that post-workout muscle recovery process then you've also got the
+[0:23 - 0:29] protein as well what's obviously needed for muscle repair and growth what is whey protein so it's
+[0:29 - 0:33] quick acting and quick digesting not too heavy on your stomach and then the salt and honey is just
+[0:33 - 0:40] you know but honestly this is about 500 calories and it is absolutely amazing so what should you
+[0:40 - 0:44] be looking for in your post-workout you want high proteins and high carbs you do not want any fats
+[0:44 - 0:49] again because it just slows down the process of your digestion and it's not needed try and keep
+[0:49 - 0:53] fats away from your post-workout and pre-workout meals but apart from that just get your protein
+[0:53 - 0:55] and carbs in and you'll be absolutely fine
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:02] जा जग,
+[0:01] POST
+[0:01] WORKOUTMEALS
+[0:02] “Lal
+[0:04] RERRECT POST)
+[0:04] WORKOUTMEAS
+[0:05] जा जग
+[0:05] a आय
+[0:06 - 0:11] PERGECHROSTIWORKOUN MEALS
+[0:09] जा जग
+[0:09] anf,
+[0:11] a aA
+[0:12] वा निवेश ROSTIWORKOUIMEALS
+[0:12] हैँ
+[0:13] —_ तय fh
+[0:13 - 0:14] जा जग,
+[0:15] PERFECT
+[0:15] POST
+[0:15] WORKOUTMEAIS
+[0:16 - 0:18] PERFECTiPOST ORK OUIENT
+[0:17] 1 OST ORK OUIENE
+[0:18] ail
+[0:19] PERFECT POSTIMORKOUN MEAL
+[0:19] om} i ¢
+[0:20] PERF Een OSTIWORKOUNIEN
+[0:20] rae
+[0:20] y te
+[0:21] PERFECIOST ORK गत,
+[0:23] PERFECHROSTIWORKOUT MEALS
+[0:24] जा जग
+[0:25 - 0:26] PERReCTieosT ORK OUIMENT
+[0:26] जल. ला
+[0:27 - 0:29] PERGECHROSTIWORKOUN MEALS
+[0:30] — -"--जुन्ल्‍र्करों
+[0:30 - 0:39] PERFECT ROSTIWORKOUIMEALS
+[0:32] खुल 7
+[0:33] जा जग
+[0:38] जा जग
+[0:39] ' ७. aa
+[0:40] जा गज गा
+[0:40] rat
+[0:41] PERFECT ROSTIWORKOUN MEALS
+[0:42 - 0:43] PERFECTIPOSTINORKOUNINENE
+[0:44] ial
+[0:44 - 0:51] PERFECT ROSTIWORKOUT MEALS
+[0:45] aan
+[0:45] 1 हि
+[0:46] ््ख्छ
+[0:46] tot
+[0:47] Ney
+[0:48] eS Ss
+[0:49] PERFECTIPOSTINORKOUNIMEN
+[0:51] Py. Wa
+[0:52 - 0:54] PERFECTIPOSTNORKOUNIMENT
+[0:54] a सके
+[0:55] POST WORKOUT MEALS

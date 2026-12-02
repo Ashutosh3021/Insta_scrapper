@@ -1,0 +1,31 @@
+# model: ggml-large-v3
+========================================================================
+[31] https://www.instagram.com/reel/DcTNgOJN-X1/
+STATUS: OK
+DURATION: 0:32   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] The simple explanation of why hitting a muscle group more frequently throughout the week is
+[0:04 - 0:08] going to get you better results. There's a thing called MPS and this is basically when your body
+[0:08 - 0:13] is in a hypertrophy state, i.e. building muscle. This happens after you create the stimulus in
+[0:13 - 0:20] that muscle group for that workout every 24 to 48 hours. So this is why doing things like full
+[0:20 - 0:24] body every other day or upper lower rest, upper lower rest on repeat is the most beneficial because
+[0:24 - 0:29] you're keeping your body and that muscle group constantly in that hypertrophy state rather than
+[0:29 - 0:32] letting it move into atrophy state, which is breaking down.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:32] THE BEST WORKOUT SPLITS :
+[0:03] 5 12
+[0:05] cae
+[0:05] Bes
+[0:07] all
+[0:11] THE BEST WORKOUT 8018
+[0:13] माता
+[0:14] aoa
+[0:14] स्का
+[0:20] सनक
+[0:22] firs |
+[0:25] Dy fa
+[0:28] ral
+[0:32] 492

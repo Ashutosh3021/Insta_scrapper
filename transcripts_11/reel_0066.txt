@@ -1,0 +1,21 @@
+# model: ggml-large-v3
+========================================================================
+[66] https://www.instagram.com/reel/DaddxXlh8rI/
+STATUS: OK
+DURATION: 0:20   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] I get a lot of comments on my abs
+[0:01 - 0:04] because you know, I've only got five of them.
+[0:04 - 0:05] Why? I don't fucking know.
+[0:05 - 0:06] It's genetics.
+[0:06 - 0:08] Like, I don't really train abs a lot.
+[0:08 - 0:10] So maybe it might come if I actually start
+[0:10 - 0:11] training them a lot.
+[0:11 - 0:15] But yeah, look, I've got this little weird section here.
+[0:15 - 0:17] Always had five abs, never had six.
+[0:17 - 0:20] That's genetics for you, you know?
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:11] Bae

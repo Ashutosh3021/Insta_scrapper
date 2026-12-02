@@ -1,0 +1,97 @@
+# model: ggml-large-v3
+========================================================================
+[34] https://www.instagram.com/reel/DbdovODtJ3R/
+STATUS: OK
+DURATION: 0:55   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] these are the things that i learned to lose fat and build muscle at the exact same time
+[0:03 - 0:08] the first thing is prioritizing carbs over proteins at the end of the day your workout
+[0:08 - 0:12] is fueled by carbs so keeping your carbs high will allow you to keep progressively overloading
+[0:12 - 0:17] your muscle what is the most important thing the next is utilizing potatoes high volume low
+[0:17 - 0:22] calories nothing else needs to be said number three is pre-workout carbs yes again carbs are
+[0:22 - 0:26] important you need them for your liver glycogen you need them to fuel your workouts so you can
+[0:26 - 0:32] keep pushing prs and retain that muscle number four is 10k steps boring as it is 10k steps is
+[0:32 - 0:36] like four to five hundred calories so keeping this there allows you to eat more food if you're
+[0:36 - 0:42] 10k steps hit 15k steps simple as the final thing is finding meals that actually fit your macros
+[0:42 - 0:46] that you enjoy to this day i'm now in a boat but i'm still having the same dinner every single day
+[0:46 - 0:51] because it's so good and this allowed me to stick to my diet without needing refeeds cheap meals
+[0:51 - 0:55] anything like that and that's how you build sustainable long-term fat loss
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] HOW TOLOSE FATi+ m
+[0:00 - 0:03] bj BuILDIMUSCLE
+[0:01] HOW TO'LOS!
+[0:01] BUILD.MUSE
+[0:02] iow 1॥ हक
+[0:03] HOW TOMOSE FAT +,
+[0:03] Woe ce
+[0:04] OWS FAT +)
+[0:04] BULL
+[0:06] BUIDIMU:
+[0:07] 30५
+[0:07] OW: a LOSE FAT +
+[0:07] BUND;
+[0:07] USCLE
+[0:08] eno,
+[0:08] BULL
+[0:10] GUILD
+[0:11] टर्
+[0:13] हि 3.
+[0:13 - 0:15] GUILD i)
+[0:16] HOW TOLOSE
+[0:16 - 0:20] MUSCLE
+[0:18] HOWTO
+[0:18] LOSE
+[0:18] FAL
+[0:19] GUILD
+[0:20] LOSE TALS
+[0:22] BUILD
+[0:26] HOW TOLOSE
+[0:26] MUSCLE
+[0:27 - 0:30] BUILD
+[0:29] HOW TOLOSE
+[0:29] MUSCLE
+[0:30] fey
+[0:30] श्र
+[0:32] GUILO MUSCLE
+[0:32] Gey
+[0:34 - 0:37] BUILD
+[0:37] TOLOSE FAIS
+[0:37] cry
+[0:37] ही ५9
+[0:37] ila
+[0:38] के १५३
+[0:38] HOWTO
+[0:38] LOSE FAL
+[0:38] MUSCLE
+[0:38] pty
+[0:38] ial
+[0:40] San
+[0:40] MO WMONOSE EAT +
+[0:40] 0000१
+[0:41] iwuscue <
+[0:41] hy i
+[0:41 - 0:42] HOWTO
+[0:41 - 0:42] LOSE RAS
+[0:42 - 0:46] MUSCLE
+[0:43 - 0:54] BUILD
+[0:44] Stig
+[0:44] LOSE FAS
+[0:44] हि Ds
+[0:45] NOS eteAe
+[0:45] है| y
+[0:46] LOS
+[0:46] Lol
+[0:48] Rit
+[0:49] Wir
+[0:50] GAT
+[0:50] eee
+[0:50 - 0:54] TOLOSE
+[0:52] Rie
+[0:53] Bay
+[0:55] HOWTO.
+[0:55] MUSCLE
+[0:55] LOSE RAS ५३
+[0:55] 17३

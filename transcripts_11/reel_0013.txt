@@ -1,0 +1,89 @@
+# model: ggml-large-v3
+========================================================================
+[13] https://www.instagram.com/reel/DfUfZd9Nmfg/
+STATUS: OK
+DURATION: 0:53   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] you have a neglected muscle group the way to fix this is not by doing a new exercise or adding more
+[0:04 - 0:09] volume it's by doing and executing the volume that you're doing in the first place correctly
+[0:09 - 0:13] i think the problem with the way that most people train their arms is that they're training with
+[0:13 - 0:18] too much volume they think if i add this exercise if i add this exercise if i add this amount of
+[0:18 - 0:22] sets it's going to grow my arms but that is not the way to build your arms you should be increasing
+[0:22 - 0:26] the amount of frequency that you're actually training your arms and then reducing the volume
+[0:26 - 0:30] just so that you can maintain or at least progressively overload that muscle throughout
+[0:30 - 0:34] the week so one of the splits i recommend you doing for growing your arms is doing upper lower
+[0:34 - 0:39] rest upper lower arms that gives you free opportunities to grow your arms and obviously
+[0:39 - 0:43] apply more mechanical tension throughout the week every single week that's free opportunities
+[0:43 - 0:47] if you're not able to progress with that muscle group by training it three times a week
+[0:47 - 0:50] then there's not much more that i can help just make sure you're not doing too much
+[0:50 - 0:53] volume in them sessions or it's going to impede you from session to session
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] if youhhave
+[0:00] / आला
+[0:00 - 0:34] IMBALANCES)
+[0:01] if youlhave a neglect
+[0:01] muscle
+[0:01] ee Y
+[0:03] thisis not by
+[0:04] exercise
+[0:05] volume
+[0:06] It'siby doing
+[0:08] olume that ५०५४६
+[0:08] joing in the first
+[0:09] EAL
+[0:10] ithink the prol
+[0:11] iway that most,
+[0:12] their arms
+[0:13] trainit
+[0:15] IMBAWAN'
+[0:15] व, think if
+[0:16] They think if add this
+[0:16 - 0:17] lexercise, i
+[0:18] of sets,
+[0:19] lf sets, it's going to
+[0:19] grow,
+[0:22] joushould be /
+[0:23 - 0:24] amount of frequency thai
+[0:24] jou're’actualli
+[0:27 - 0:28] can
+[0:28] maintain of at
+[0:30] iscle throughout
+[0:31] so one of the
+[0:31] Sos
+[0:32 - 0:33] iecommend youd
+[0:33] growing your:
+[0:34] doing
+[0:34] upper,
+[0:35] MUSCHEIMBAWANCES:
+[0:36] that
+[0:36 - 0:38] IMBAWAN
+[0:36 - 0:38] CES:
+[0:37] hat gives you thre
+[0:37] है ies
+[0:38] arms,
+[0:38] Boe!
+[0:38] any
+[0:39] your
+[0:39] farms and obvious!
+[0:39 - 0:51] IMBALANCES)
+[0:40] 11016 mechanical t
+[0:41] imore mecha
+[0:41] 5101
+[0:41] throughout the
+[0:42] every
+[0:43] IMUSCIEIMBALANCE
+[0:43] क्र
+[0:43] That's thre
+[0:43] pportuniti
+[0:44] ifyou'renot
+[0:45] pach that
+[0:46] trainingit
+[0:47] week,
+[0:50 - 0:51] Ising too much
+[0:51] lume)
+[0:51] them View”
+[0:52] IMBAWAN'
+[0:52] to Ww

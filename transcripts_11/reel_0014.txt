@@ -1,0 +1,95 @@
+# model: ggml-large-v3
+========================================================================
+[14] https://www.instagram.com/reel/DfSPPsSNYJr/
+STATUS: OK
+DURATION: 0:56   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] you're not getting the results that you want to in the gym it's not an effort issue it is a volume
+[0:04 - 0:09] issue and this concept took me so long to actually understand let me put this into an example my
+[0:09 - 0:14] chest was heavily neglected and i could just never grow it and the reason why was because i thought i
+[0:14 - 0:18] needed to do more volume i thought i needed to put more effort into working out my chest but what i
+[0:18 - 0:23] didn't realize is there's only so much amount of volume that you can actually recover from as a
+[0:23 - 0:28] natural lifter and i think recovery is probably the biggest limiting factor that natural lifters
+[0:28 - 0:33] actually have the thing that made my chest grow was reducing the volume this meant that i was
+[0:33 - 0:37] carrying less fatigue into the next session and could actually progressively overload my muscle
+[0:37 - 0:42] progressively overloading the muscle and applying more mechanical tension over time is what builds
+[0:42 - 0:45] muscle so if you're doing too much volume on that set muscle group
+[0:45 - 0:49] and you're applying too much fatigue you're not going to be able to recover for the next session
+[0:49 - 0:53] and that's going to impede your growth on the next session and ultimately hold you back
+[0:53 - 0:55] so again it's not an effort problem it's probably a volume problem
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] If vi not:
+[0:00] fam
+[0:01] fresults that you want
+[0:02] thelgym, |
+[0:03] DOUESSNGROWINORE
+[0:04] issue/itis a volume
+[0:04] issue
+[0:05] Fad
+[0:05] And thisiconcept
+[0:05 - 0:13] DOUESS, CON MORE
+[0:06] long to
+[0:07] DOUESS, CHO MORTE
+[0:08] let me put this into
+[0:10] DOWESSSGROWIMORE
+[0:10] neglected
+[0:10] My chest was heavily,
+[0:13] jecause
+[0:13] why w.
+[0:14] needed
+[0:16] ३ है
+[0:17] fore effort into working)
+[0:19] Bye didn’
+[0:20] Phere's only 45 7]
+[0:20 - 0:21] DOLESS, CRONNIORE
+[0:21] Vii
+[0:22] DOMES, GRONNIORE
+[0:22] volume that
+[0:22] \)\ recovel
+[0:22] Ni a
+[0:23] DOWESSHGROWINORE
+[0:24 - 0:29] DOMESS, GRONNIORE
+[0:25] 1001 think recovery,
+[0:26] DOWESSSGROWIMORE
+[0:26] And | think recoveryjis
+[0:26] yy Ti he
+[0:28] lifters actully
+[0:30 - 0:31] the thing that madeimy)
+[0:31] DOWESSSGROWIMORE
+[0:31] chest Ww asreducing
+[0:33] MORE
+[0:33] This meant, a twas)
+[0:33] carrying
+[0:34 - 0:35] inte
+[0:35] aie
+[0:35 - 0:40] DOUESS, CON MORE
+[0:37] dymusel
+[0:37] व्यय
+[0:39] e ¢ je and applyi
+[0:41] rs q
+[0:41] wer time is » irae
+[0:42] MORE
+[0:42] wee
+[0:42] overtime is what builds
+[0:43 - 0:46] DOMESS, CON MOR
+[0:44] जब ३
+[0:44] uch volume on that
+[0:44] शिक्षा
+[0:45] MORE
+[0:45] much volume 01
+[0:45] jset
+[0:45] rou
+[0:46] ply’ 7
+[0:48] ito) Bacovsy
+[0:48 - 0:52] MORE
+[0:49] tojrecover for theinext
+[0:50] DOUESS CONNORS
+[0:50] impede
+[0:51] next se;
+[0:51] the
+[0:52] ultimately है.
+[0:53 - 0:54] DOMESS, CONNOR
+[0:55] Foblem, it's pro

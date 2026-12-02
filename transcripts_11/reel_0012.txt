@@ -1,0 +1,161 @@
+# model: ggml-large-v3
+========================================================================
+[12] https://www.instagram.com/reel/DfXp_EoJJrH/
+STATUS: OK
+DURATION: 0:51   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] Are you progressing on your lifts
+[0:01 - 0:03] or are you just getting tired?
+[0:03 - 0:05] That is the most important factor
+[0:05 - 0:07] that you should be thinking about when going to the gym.
+[0:07 - 0:10] Your main and sole purpose and your aim
+[0:10 - 0:11] every single session should be trying
+[0:11 - 0:13] to increase the amount of reps or weight
+[0:13 - 0:15] that you lifted compared to last week.
+[0:15 - 0:18] That is how you drive muscle growth.
+[0:18 - 0:20] It's all about progressively overloading that muscle
+[0:20 - 0:22] and applying more mechanical tension from time to time.
+[0:22 - 0:25] If you're just doing the exact same amount of reps
+[0:25 - 0:27] and weight that you did two weeks ago or four weeks ago,
+[0:28 - 0:30] you're not giving your body a reason to adapt.
+[0:30 - 0:32] Your body does not want to grow muscle.
+[0:32 - 0:34] You need to force your body into that adaptation.
+[0:34 - 0:36] And the way that you do this
+[0:36 - 0:37] is by increasing the mechanical tension
+[0:37 - 0:38] on that muscle group.
+[0:38 - 0:41] So increase the amount of reps that you're doing
+[0:41 - 0:43] or increase the weight that you're doing over time.
+[0:43 - 0:44] So please stop going into the gym,
+[0:44 - 0:47] count three by 12 and stop in there.
+[0:47 - 0:49] You need to be applying more mechanical tension
+[0:49 - 0:51] from session to session.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] iniieelsintne gj?
+[0:00] 19165 you)
+[0:00 - 0:04] हैः
+[0:01] Areyoul
+[0:01] Hig:
+[0:02] lifts or are you: Pe
+[0:03] iniieelsin tne aim?
+[0:04] 101 1111 2010
+[0:04] hat
+[0:05] factor that you
+[0:06] iwheelslinthelgym?)
+[0:06] inking about
+[0:06 - 0:08] Spinning)the)
+[0:08] ir main
+[0:08 - 0:15] gym?)
+[0:09 - 0:10] spinni
+[0:10] ith
+[0:10] your am even
+[0:11] in should |) ०
+[0:11 - 0:16] Spinningythey
+[0:12] ase
+[0:13] Spinni
+[0:13] iwireelsiimthe)
+[0:14] eight th:
+[0:14] art
+[0:15] Ss tola:
+[0:16] atis
+[0:16 - 0:18] iwlieelsiinithey
+[0:17] ithe
+[0:17] Soa
+[0:17] Thatis hoyfy jou di
+[0:17] See
+[0:17 - 0:18] Spi
+[0:19] It's Whi
+[0:19] 10916:
+[0:19] ively
+[0:19 - 0:21] Spinning)
+[0:19 - 0:23] gym?)
+[0:21] nical!
+[0:21] fg mayer
+[0:22] moye mechanical
+[0:22] in from:
+[0:22 - 0:23] Spi
+[0:22 - 0:24] ithe]
+[0:23] ifyourre
+[0:24] mee
+[0:24 - 0:25] iwheelsiin)
+[0:24 - 0:27] Arelyour
+[0:25] क्र
+[0:25] je amount 01६
+[0:26] jour
+[0:26] did
+[0:26 - 0:28] wheelsimithe gym:
+[0:27] iwlieelsiinithey
+[0:28] Spinning}
+[0:28] ago gr,four weeks
+[0:28] not
+[0:29] Spi
+[0:29] the
+[0:29] ५917
+[0:30] Arelyour
+[0:30] wheelsiini
+[0:30] pred
+[0:31] ithelgy
+[0:31] Wel
+[0:31] ur, body do¢sin
+[0:32] Val
+[0:32] Wgrow rh
+[0:33] iwieelsjimthe)
+[0:33] ou need to force
+[0:33] me ot
+[0:33 - 0:36] Wyoulspini
+[0:34] iwheelsinthey
+[0:34] hat
+[0:35] Spi
+[0:35] itheigym
+[0:36] wheelsiint
+[0:36] helgym?,
+[0:36] hat you
+[0:37] increasin
+[0:37] Hat
+[0:37] all
+[0:37 - 0:38] (गाल
+[0:37 - 0:42] ithe)
+[0:38] tension on th
+[0:39] Spi
+[0:40] Arelyour
+[0:40] thelgy
+[0:40] Nie
+[0:40] reas
+[0:40] हि moun:
+[0:41] gym
+[0:42] (गाल
+[0:42] it that}
+[0:43] Arelyour
+[0:43] ingjthe
+[0:43] wheelsinithegy
+[0:44] 91295
+[0:44] top
+[0:44] Sal
+[0:45] UIs]
+[0:45] injthe gym?:
+[0:45] thelgym, count
+[0:46] गाल
+[0:46] 11 1116
+[0:46] 11 2117
+[0:46] and
+[0:47] ingithe)
+[0:47] iwitee!sin
+[0:48] Spi
+[0:48] jthe
+[0:48] iwheelsiin)
+[0:48] ah 5
+[0:48] need ७०
+[0:48] plyi
+[0:49] you
+[0:49] wheelsjinthelgym:
+[0:49] eed to beia|
+[0:49] ing)
+[0:50] ithe
+[0:50] mit
+[0:50] hey
+[0:50] ~ from)
+[0:51] ingithe:
+[0:51] wheel
+[0:51] Tule

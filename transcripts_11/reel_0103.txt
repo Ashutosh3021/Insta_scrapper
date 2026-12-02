@@ -1,0 +1,40 @@
+# model: ggml-large-v3
+========================================================================
+[103] https://www.instagram.com/reel/DZfgAYhtJ8F/
+STATUS: OK
+DURATION: 0:33   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] How to grow your triceps in 30 seconds. If you have small triceps you're going to have small arms
+[0:04 - 0:08] and to target the two main parts of your triceps you need to be doing two different movements.
+[0:08 - 0:11] The first movement is going to be anything that your elbow is fixed in place and you're simply
+[0:11 - 0:16] extending your arm. This is going to mainly be training your long head with your tricep. I like
+[0:16 - 0:20] to do this through a single arm tricep extension or V-bar tricep extension like that. And the second
+[0:20 - 0:24] movement is going to be targeting your lateral and medial head or your tricep and this is going
+[0:24 - 0:28] to be anything that you're doing a push-in movement. So this is going to be a tricep push
+[0:28 - 0:33] down or a jm press if you do both of these movements you're going to build your triceps nice and big
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 77575.
+[0:02 - 0:03] BIG TRIGERSINGOSECONDS
+[0:03] at of
+[0:05] BIGTRICE!
+[0:05] PSIINISO)
+[0:05] SECONDS
+[0:07] ted
+[0:08] BIG)IR
+[0:08] oe Fe
+[0:09] a, कक
+[0:20] > on है.
+[0:21 - 0:22] BIG)TRICEPS IN 30 SECOND:
+[0:22] SECONDS
+[0:25] BIG/TRICERS IN 30|SECONDS:
+[0:25] rs Y
+[0:26] lie
+[0:30] BIG
+[0:30] ICEPS IN SO'SECONDS,
+[0:31] bile
+[0:31] TRICEPS IN'30)
+[0:31] SECONDS
+[0:32] eed

@@ -1,0 +1,97 @@
+# model: ggml-large-v3
+========================================================================
+[36] https://www.instagram.com/reel/DbTUA_ht8xu/
+STATUS: OK
+DURATION: 0:54   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] What does pushing to failure actually mean in the gym?
+[0:02 - 0:04] And this is like the most common thing
+[0:04 - 0:05] that I'll see with my clients.
+[0:05 - 0:06] They say they're pushing to failure,
+[0:06 - 0:07] I then get them to send a video over
+[0:07 - 0:09] and I'm like, you've got like three more reps in you.
+[0:09 - 0:11] No one knows what pushing to failure
+[0:11 - 0:12] actually even looks like.
+[0:12 - 0:14] So this here is a video that I think
+[0:14 - 0:17] is me pushing to failure with probably one rep in reserve.
+[0:17 - 0:19] And this is where you should be
+[0:19 - 0:20] if you're trying to build muscle.
+[0:30 - 0:31] All right, let's go.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:05 - 0:09] GROW)
+[0:06 - 0:08] CROW
+[0:12] Ske
+[0:15] Sig]
+[0:20] rs 1
+[0:20] pict
+[0:20 - 0:22] Thisisfromrep 5ish —
+[0:20 - 0:24] TO:GROW MUSCLE
+[0:21 - 0:23] alee
+[0:22] oa 1
+[0:23] Pehl
+[0:23] ies
+[0:24] my 1
+[0:25] ri 1
+[0:25 - 0:29] uth,
+[0:26] re 1
+[0:26] Stal
+[0:26 - 0:32] SSS
+[0:27] Xue
+[0:27 - 0:28] Shahi
+[0:27 - 0:29] | Tes
+[0:28 - 0:35] ROW MUSCLE 5.
+[0:29] my 1
+[0:29] Skah
+[0:30] Lr ९
+[0:31] mie
+[0:31] EAN
+[0:32] हैं.
+[0:35] ali
+[0:36] Aw MUSCLE |,
+[0:36] | has
+[0:36 - 0:37] uth,
+[0:37] rin
+[0:37] bust
+[0:37] INT
+[0:37] Sip
+[0:37] Mus'
+[0:37] abs
+[0:38] ROW, MUSE
+[0:38 - 0:40] This is from rep |
+[0:38 - 0:43] INTENSITY.
+[0:39] INTENSIIA"O: GRO
+[0:39] USC
+[0:40] LES
+[0:40] shh
+[0:40] pape =
+[0:41] ॥961 ९.
+[0:42] INTENSIING
+[0:42] isi
+[0:42] Faq
+[0:42 - 0:43] ING
+[0:43] shh
+[0:44] INENSIINANG:GR
+[0:44] LES
+[0:45 - 0:49] cae |
+[0:45 - 0:49] Lay
+[0:45 - 0:49] INTENSIING
+[0:45 - 0:49] USC
+[0:45 - 0:49] Aish
+[0:46] cam |
+[0:47] Rist
+[0:50] Lat
+[0:50] ROW MU:
+[0:50] Probs had‘d more in me ifThada
+[0:50 - 0:52] spot’ That's RIB imo.
+[0:51] ING
+[0:51] INENSIIA': GRO
+[0:51] 10 1 more in me | 180 8
+[0:52] INDENS INA. GROW MU
+[0:52 - 0:53] 19 had 1 morein me if hada
+[0:53] oie
+[0:53] INVENSHTY:
+[0:53] igh
+[0:53] te That's ARIBimo

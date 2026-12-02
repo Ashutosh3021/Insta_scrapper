@@ -1,0 +1,40 @@
+# model: ggml-large-v3
+========================================================================
+[47] https://www.instagram.com/reel/Da3RTRntdZU/
+STATUS: OK
+DURATION: 0:39   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] guys want to get shredded these are the foods that you should be eating your carbs throughout the day
+[0:03 - 0:07] should come from potatoes sweet potatoes or rice stay away from pasta and bread they don't really
+[0:07 - 0:10] fill you up pretty much any meat sauce is actually going to be all right you don't need to eat that
+[0:10 - 0:14] too much i personally stay away from dates and nuts i don't think nuts fill you up very much
+[0:14 - 0:17] and they actually kind of lean you towards snacking more than you would do yes nuts have
+[0:17 - 0:21] got healthy fats but i much rather have the healthy fats from an egg because micronutriently
+[0:21 - 0:25] they're slightly better timings most of your carbs should really be timed around your workout so pre
+[0:25 - 0:29] slash post workout is actually going to be where you need most of your carbs pre-workout is mainly
+[0:29 - 0:33] there for your liver glycogen so your brain doesn't actually down regulate your body post
+[0:33 - 0:37] workout carbs are then just there to actually kick-start the muscle repair and the muscle
+[0:37 - 0:39] growth that's basically it to be honest i actually thought there'd be more than that
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ज़ी के
+[0:01] BN RD
+[0:07] ol 0
+[0:09] ste
+[0:09] ibe,
+[0:10] हैक
+[0:11] Tae,
+[0:12] ale
+[0:12] > nas
+[0:20] a Sin
+[0:21] रैक
+[0:23] Pet os
+[0:25] ra ye
+[0:26] end
+[0:29] Pay
+[0:35] WAS
+[0:36] aii
+[0:37] > a, “शलशसारता
+[0:38] a ij

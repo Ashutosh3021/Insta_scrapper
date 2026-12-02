@@ -1,0 +1,74 @@
+# model: ggml-large-v3
+========================================================================
+[22] https://www.instagram.com/reel/DeXPDe0tn6q/
+STATUS: OK
+DURATION: 0:46   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] The easiest way to stay disciplined with your food and your nutrition is by not buying shit food.
+[0:05 - 0:08] I have the exact same cravings and urges as everyone else.
+[0:08 - 0:11] The only way that I can stick to my diet is because I don't have these type of foods,
+[0:11 - 0:13] these snacks, these biscuits, these chocolates.
+[0:13 - 0:15] I don't have them in my environment.
+[0:15 - 0:16] They're not in my kitchen.
+[0:16 - 0:19] So I never have to make that choice of either having it or not
+[0:19 - 0:21] because it's not in the environment in the first place.
+[0:21 - 0:26] Fresh example, we had the family over today and my mum cooked pudding with their lunch.
+[0:26 - 0:27] I know I shouldn't have had that pudding.
+[0:27 - 0:31] As I saw everyone else tucking in, I could smell it, I could see it, it looked so good.
+[0:31 - 0:32] I couldn't help myself but have it.
+[0:32 - 0:35] I'm disciplined but I still ate it because it was there in my environment.
+[0:35 - 0:37] It was there sticking right out to me.
+[0:37 - 0:38] Do I regret it?
+[0:38 - 0:41] A bit, a bit, but hey ho, that is the easiest way.
+[0:41 - 0:43] Just don't buy that food and don't have it in your environment.
+[0:43 - 0:45] Then you're never going to have that situation where you have to make that choice.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 7 हक
+[0:00] vay
+[0:00 - 0:01] the easiest
+[0:00 - 0:44] Diet discipline 101 |
+[0:01] pws)
+[0:01] tay
+[0:01] discip!
+[0:02] lL! pl
+[0:04] not
+[0:04] “ buying)
+[0:05] But!
+[0:07] cra
+[0:08] The onl
+[0:10] yo Vi
+[0:11] hav
+[0:12] FO ee a
+[0:12] thes
+[0:13] mes)
+[0:14] i ii
+[0:15] mal
+[0:16] Theyjt
+[0:17] Solne
+[0:18] \ हुँ
+[0:20] becau:
+[0:20] inthe
+[0:22] Fresh example;
+[0:24] ind my
+[0:24] mum
+[0:25] family ov
+[0:25] im ८५
+[0:25] uddir
+[0:25] \d my
+[0:26] eT me
+[0:32] hay
+[0:32] 4" हे
+[0:33] i I'm disciplined)
+[0:38] yy हहँ
+[0:39] Abit
+[0:40] a इक
+[0:40] wits,
+[0:40] Thatis
+[0:40] 1 ४८ NY
+[0:41] Just
+[0:43 - 0:44] then a
+[0:44] ion
+[0:44] jonna

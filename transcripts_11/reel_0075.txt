@@ -1,0 +1,59 @@
+# model: ggml-large-v3
+========================================================================
+[75] https://www.instagram.com/reel/DaKV_HLtqCR/
+STATUS: OK
+DURATION: 0:43   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Two versus three sets, what is most optimal? This really depends on where you are in your
+[0:03 - 0:08] lifting career. So if you're, you know, one to two years, I'd probably say always going for three
+[0:08 - 0:11] working sets is going to be optimal for you. At the end of the day, going to the gym is skill
+[0:11 - 0:15] acquisition. So like every other skill, the more you do it, the more you repeat it, the better
+[0:15 - 0:18] you're going to get at, you know, lifting. Second is going to be, are you a bulk or are you in a
+[0:18 - 0:22] cup? When you're in a deficit, you're obviously eating less calories and normally less carbs.
+[0:22 - 0:25] So you obviously have a little bit less energy. So this is where two sets is going to be more
+[0:25 - 0:29] optimal. Whereas if you're in a circus, yeah, increase that volume, hit three working sets.
+[0:29 - 0:33] When I go back into a circus, you know, in a couple of months, I'm going to be doing three
+[0:33 - 0:36] working sets because you have more energy because your body just has more nutrients and you know,
+[0:36 - 0:41] energy to actually work with, to build muscle and to recover. So that's why two working sets
+[0:41 - 0:43] in the cup, three working sets in the circus.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] नी Ss
+[0:01] ETS
+[0:01] wee
+[0:01] owt
+[0:02] ORME SERS
+[0:03] WORKINGISENS}
+[0:05] WOR
+[0:07] ft at’
+[0:09 - 0:10] WORN
+[0:11] अब रह
+[0:13] WORN
+[0:13] बैक
+[0:15 - 0:16] अंक रू
+[0:17] wad)
+[0:18] yy > wr
+[0:21] Ags
+[0:21] FO) wet
+[0:23] WORKINGSENS
+[0:23] was
+[0:25] WOR
+[0:25] के 4 \ ~ Aa}
+[0:26] हक 4. |
+[0:27 - 0:28] ORKINGISENS:
+[0:28] Nan
+[0:30] क्र
+[0:30] श्र
+[0:30 - 0:32] WOR
+[0:32] छह «७
+[0:35] कु 4
+[0:36 - 0:39] WOR
+[0:37] wy A
+[0:39] hey
+[0:39] 9 4 े॑ौोी
+[0:41] wr A
+[0:42] heal है
+[0:43] ५ के
+[0:43] लड़

@@ -1,0 +1,53 @@
+# model: ggml-large-v3
+========================================================================
+[123] https://www.instagram.com/reel/DYKWOsrMNvw/
+STATUS: OK
+DURATION: 0:32   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:07] you should not be losing muscle in a cup look at these two photos here 82 kg 77 and which one do
+[0:07 - 0:11] i obviously look like i've got more muscle in quite obviously clearly this and the thing is
+[0:11 - 0:16] when you're in a natural and healthy 200 to 300 calorie deficit as well as increasing your steps
+[0:16 - 0:23] you do not lose muscle and in some cases you build muscle over time being shredded is just a better
+[0:23 - 0:28] way of life your insulin sensitivity is better you can eat more variety of foods because your
+[0:28 - 0:32] blood sugar levels are in a better place and your testosterone is just going to be naturally higher
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] JUSCLE IN’
+[0:00] DEFI
+[0:00] Cll
+[0:01] EIN A DEFI
+[0:01 - 0:02] LOSING MU
+[0:02 - 0:04] CLE INA DEFICIT
+[0:03] he it
+[0:03] LOSING MUSCLE IN A DEFICIT.
+[0:04] ame
+[0:05] Lae
+[0:05] 24९
+[0:05] y LOSING MUSCLE! A
+[0:06] 108॥16॥॥8|
+[0:06] <i IcIl .
+[0:07 - 0:32] — (OSING MUSCLE IN A DEFICIT. 9
+[0:09] Lee
+[0:10] Pata
+[0:12] क्ढ
+[0:13] BAS
+[0:13] pass
+[0:14] EE es
+[0:14] ame
+[0:15] Pee
+[0:18] pay
+[0:20] ues
+[0:21] he ad
+[0:21] pay
+[0:22] pam
+[0:23] ame
+[0:23] Dix
+[0:26] pam
+[0:26] — ial
+[0:28] name
+[0:28] LOSING MUSCLE IN A 0816
+[0:30] [eee
+[0:31] i wR
+[0:32] amy

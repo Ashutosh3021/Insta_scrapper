@@ -1,0 +1,59 @@
+# model: ggml-large-v3
+========================================================================
+[39] https://www.instagram.com/reel/DbJG9NotMOK/
+STATUS: OK
+DURATION: 0:59   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] how to bolt 101 just because you have more calories it doesn't instantly mean that you're
+[0:04 - 0:08] going to be putting on more muscle this is the thing that most people get wrong they simply just
+[0:08 - 0:11] start to eat more without increasing their volume or increasing the intensity within the gym but
+[0:11 - 0:15] simply put in a bulk you have more calories you have more energy so you should be able to push
+[0:15 - 0:19] harder and actually progress within the gym your progressive overload should be pretty simple
+[0:19 - 0:23] because you should be fueling very well before your workouts and also eating post-workout as
+[0:23 - 0:27] well so your body should basically have enough energy to actually build muscle as well as keep
+[0:27 - 0:31] up all the other you know hormone functions and body functions that it needs that is the point of
+[0:31 - 0:35] the surplus you're basically giving your body enough so that it can do absolutely everything
+[0:35 - 0:39] as well as build muscle and when you're in a deficit that is slightly limited because you're
+[0:39 - 0:44] actually underfeeding your body so no you shouldn't be in a fucking 500 to 600 calorie surplus because
+[0:44 - 0:49] this is mainly going to be putting on fat similar to cut go into a nice 300 400 calorie surplus push
+[0:49 - 0:53] most of your additional carbs around your workout to make sure you're very fueled before your
+[0:53 - 0:57] workout so you can actually again progressively overload within the gym keep the weight
+[0:57 - 0:59] going up, but also keep and lift with intensity.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ब्ग्छिः
+[0:00 - 0:04] HOWTO) BULK
+[0:01] we. BULK
+[0:03] Tey.
+[0:05 - 0:09] HOW MOIBUUKE
+[0:07] eye
+[0:08] Lol
+[0:09] ‘yy. f
+[0:10 - 0:59] HOW MMO)BULK
+[0:12] 468४
+[0:13] 1852
+[0:14] she
+[0:16] Bite.
+[0:16] ste
+[0:18] Pre,
+[0:18] alk
+[0:20] HOWTO) BULK
+[0:26] HOWMOBUUK
+[0:26] Fe a
+[0:31] Bet
+[0:31] ३९ ३.
+[0:33] ere
+[0:36] etal
+[0:36] oat p
+[0:37] OW TO SUL
+[0:41] J, 1५
+[0:42] one,
+[0:45] Fre
+[0:46] oe BULK
+[0:47] ate
+[0:49] sts /
+[0:50] seis
+[0:56] lax
+[0:58] HOW MO)BUUK

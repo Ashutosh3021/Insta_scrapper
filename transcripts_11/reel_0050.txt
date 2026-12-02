@@ -1,0 +1,65 @@
+# model: ggml-large-v3
+========================================================================
+[50] https://www.instagram.com/reel/DazkISCNRnZ/
+STATUS: OK
+DURATION: 0:44   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] is how i cook my beef literally just plonk it in the pan no oil was needed you know as long as you
+[0:04 - 0:10] have like 10 fat it's pretty good and then just flatten it out so this flatten out as much as i
+[0:10 - 0:16] can and i cook it like a burger sear it off make it nice and seared before you flip it over and
+[0:16 - 0:20] then i'll just break it up and that's pretty much it i'm not a master chef i don't flavor it or
+[0:20 - 0:25] anything like that but this is how i cook my beef it tastes good to me this with potatoes and a bit
+[0:25 - 0:33] of you know a bit of mayonnaise a bit of eggs on top honestly crazy once it's started to sear
+[0:33 - 0:36] you can obviously see it's sitting there at least you can flip it over
+[0:36 - 0:44] uh just break this up after it's seared obviously and then turn it up
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] HOW I COOKMY
+[0:02] है ॥0000 MY BEEF
+[0:04] HOW, COOK MY 888
+[0:05] HOW COOK MYjBE
+[0:07] “s COOK
+[0:07] MY/BEEE
+[0:08] (COOK MY BEEF
+[0:09 - 0:10] Ni BEEF
+[0:10] ane
+[0:11 - 0:12] row \COOK My BEER
+[0:13 - 0:18] i | y MY BEEF
+[0:15] 1 क्षकु
+[0:17] HOW)! COOK MY BEEF
+[0:19] we B
+[0:20] nN ॥ BEEF
+[0:21] हि iY BEEF
+[0:23] a BEEE
+[0:24] HOW A COOK है BEEF
+[0:25 - 0:26] ih BEEF
+[0:27] 4 COOK MY BEE
+[0:28] HOW! COOK Bb
+[0:29] HOW ICOOKIMNG
+[0:29] BEE 2
+[0:29] ih ms
+[0:30] HOW
+[0:32] e ॥॥ COOK mY BEEF
+[0:32] ayy
+[0:33] OW | COOK
+[0:34] HOW a
+[0:34] — जिाओं
+[0:35] OWI
+[0:35] IK MBE
+[0:36] HOM co
+[0:36] 1,229
+[0:36] 2०7
+[0:37] See
+[0:37] igh.
+[0:37] Rise,
+[0:37] wee
+[0:37] ६, 73884.
+[0:38] ot ~ BEI
+[0:39] EF fy
+[0:39] BEERS
+[0:40] en 7]
+[0:40] BRS
+[0:41] / HOWICOOKMY BEER.
+[0:42] E ra coo

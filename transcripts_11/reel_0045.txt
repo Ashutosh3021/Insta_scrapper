@@ -1,0 +1,76 @@
+# model: ggml-large-v3
+========================================================================
+[45] https://www.instagram.com/reel/Da7dZ84NDY3/
+STATUS: OK
+DURATION: 1:24   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Just because you are in a bulk, it doesn't mean you should be putting on fat.
+[0:03 - 0:06] Yes, in a surplus, you're naturally going to put on a very little bit of fat,
+[0:06 - 0:09] but if you're just getting fat, you're not actually doing a surplus right.
+[0:09 - 0:11] Just because you now have a surplus of calories,
+[0:11 - 0:14] this doesn't mean you're automatically going to be putting on more muscle.
+[0:14 - 0:16] If you're not utilizing the additional carbs or, you know,
+[0:16 - 0:20] the surplus in general within the gym, i.e. lifting heavier,
+[0:20 - 0:23] progressively overloading, fueling your workouts correctly
+[0:23 - 0:25] and how they actually should be, then yes, you're just going to be putting on fat
+[0:25 - 0:28] because you're not actually utilizing the surplus where it should be.
+[0:28 - 0:30] And this is what most people get wrong and this is why they get fat.
+[0:30 - 0:34] When moving into a surplus, your surplus should actually be around your workout
+[0:34 - 0:36] because pushing most of your carbs around your workout
+[0:36 - 0:38] is actually going to be where you see all the benefits.
+[0:38 - 0:41] Fueling before your workout is going to allow you to lift with more intensity
+[0:41 - 0:45] within the gym and actually push your lifts and progressively overload the muscle,
+[0:45 - 0:47] what we all know is the driver for muscle growth.
+[0:47 - 0:50] Then also utilizing the additional carbs post-workout
+[0:50 - 0:52] is going to be necessary for the post-workout recovery,
+[0:52 - 0:56] actually getting that insulin spike and actually fueling and refilling the muscles
+[0:56 - 0:58] full of glycogen so they can actually start to grow
+[0:58 - 0:58] and recover.
+[0:58 - 1:02] If you're just having a massive breakfast or a massive dinner
+[1:02 - 1:05] and then going to bed straight after eating a massively excessive meal,
+[1:05 - 1:09] then you're not really utilizing the carbs or the additional surplus in the first place.
+[1:09 - 1:11] And this is where you're just going to be putting on fat.
+[1:11 - 1:14] So yes, you have additional calories, but you should not be wasting them.
+[1:14 - 1:17] They should be put around your workout so you can actually increase the intensity
+[1:17 - 1:19] within the gym and actually progressively overload
+[1:19 - 1:22] because that's where you're actually going to have a clean bulk
+[1:22 - 1:23] rather than a dirty fat bulk.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] GET
+[0:00] ATONABU
+[0:01] FAKON 0 ॥ 1
+[0:01] aap
+[0:01] कु 4
+[0:01] 227 हु
+[0:02] lon S
+[0:03] she)
+[0:07] Tee
+[0:10] Sep
+[0:13] Poa
+[0:14] Fran.
+[0:16 - 0:18] meh)
+[0:18] comes "
+[0:22] oat.
+[0:24] ose,
+[0:25] Pay
+[0:28] mts
+[0:33] 40७७
+[0:34] hey
+[0:47] 303:
+[0:48] see
+[0:51] See '
+[0:56] site
+[0:59] shee
+[1:00] GEMMING FAWONTABULK
+[1:03] cali
+[1:09] Pee
+[1:09] ७31
+[1:11] See
+[1:13] 4 0५
+[1:14] 4६ ५
+[1:17] 4६ ५
+[1:19] etal
+[1:20] aise

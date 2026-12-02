@@ -1,0 +1,94 @@
+# model: ggml-large-v3
+========================================================================
+[11] https://www.instagram.com/reel/Dfm96N_NnjR/
+STATUS: OK
+DURATION: 0:56   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] why i don't barbell squat deadlift or bench to me these exercises are just a bit redundant when it
+[0:06 - 0:10] comes to muscle hypertrophy let's use barbell squats as a really simple example the thing that
+[0:10 - 0:15] limits most people is not their legs it's not their glutes it's not their strength in their legs
+[0:15 - 0:19] it's their lower back and their form even then if you've got limited amount of equipment i recommend
+[0:19 - 0:23] you doing bulgarian split squats because it's so much easier to fatigue your legs if you're doing
+[0:23 - 0:28] some type of split squat compared to doing a barbell back squat and the exact same goes with
+[0:28 - 0:32] deadlifts there's so many better movements that you can do than doing deadlifts and possibly
+[0:32 - 0:35] slipping a disc or something because you're doing bad form and that's not me saying that these
+[0:35 - 0:39] movements are totally redundant but i'm just saying if you're training for hypertrophy then
+[0:39 - 0:43] these movements are not the movements for you and you're going to get so much better results
+[0:43 - 0:48] doing isolated lifts using chest supports machines or even just moving away from these
+[0:48 - 0:52] types of free exercises and that's why you will never see these exercises in my app unless they
+[0:52 - 0:56] are a last resort and there's so many better alternatives even just with a set of dumbbells
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 4 DONT
+[0:00 - 0:01] LIE TOR SQUAT)
+[0:01] DONT DE
+[0:02] DONTDEADLIFT OR SQUAT
+[0:03] DEI
+[0:03 - 0:12] OR'SQUAT
+[0:04] Sas.
+[0:05] DEAD!
+[0:05] 538.
+[0:05 - 0:14] WEYAIDONIT)
+[0:06 - 0:09] DEADUIFT)
+[0:07] She:
+[0:11] EAI
+[0:12] ADL
+[0:13] WEY IDON
+[0:13 - 0:14] DLIFTOR SQUAT
+[0:14] DEAD!
+[0:15] Wine
+[0:15] EADLI
+[0:15] IAT
+[0:15] ‘I iy
+[0:16] 11111
+[0:16] ADL
+[0:16] 1708 SQUAT
+[0:17] MnN/0
+[0:17] DEADUIFT,
+[0:18] Wine
+[0:18] LIT)
+[0:18 - 0:20] DEA
+[0:18 - 0:22] SQUAT
+[0:19] Wit
+[0:19] ADU
+[0:20 - 0:23] 11111]
+[0:21] DEADUIET,
+[0:21 - 0:38] IFTOR SQUAT
+[0:22 - 0:26] WHVA|DONT)
+[0:22 - 0:30] DEADU
+[0:25] WEY IDON!
+[0:25] QUAT
+[0:27] ॥ 90॥0
+[0:28 - 0:29] IFT
+[0:28 - 0:30] WEY IDON!
+[0:29] DEADLI
+[0:31] WEVA|DONT)
+[0:31] QUAT
+[0:31 - 0:33] DEADUIF TI
+[0:32 - 0:34] WiYAIDONT)
+[0:34 - 0:38] DEADLI
+[0:35] WEY IDON!
+[0:35] QUAT
+[0:36] ADU
+[0:36] करे
+[0:36 - 0:38] WiYA|DONT)
+[0:39 - 0:40] ADUIETIOR SQUAT,
+[0:39 - 0:46] WEVA |DONT)
+[0:41] DEAD!
+[0:41 - 0:51] ‘SQUAT
+[0:42] WHYAIDONT)
+[0:42] ORISQUAT)
+[0:42] “Ses
+[0:42 - 0:46] DEADUIET)
+[0:43] ADU
+[0:45 - 0:53] DEADLI
+[0:47 - 0:50] WHYAIDONT)
+[0:51 - 0:53] WEY IIDON!
+[0:52] DEADLIFTOR'SQUAT
+[0:52 - 0:55] WEVAIDONT)
+[0:53] LIET|OR SQUAT,
+[0:54] DEADLIET,
+[0:54 - 0:55] |SQUAT
+[0:55] DEADUIF

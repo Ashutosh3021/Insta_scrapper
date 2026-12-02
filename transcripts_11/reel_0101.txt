@@ -1,0 +1,40 @@
+# model: ggml-large-v3
+========================================================================
+[101] https://www.instagram.com/reel/DZiPNPsNvR5/
+STATUS: OK
+DURATION: 0:49   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] eating healthy literally should not be expensive my bloods are better than 99 probably 0.9 percent
+[0:05 - 0:10] of the population and literally all i eat is minced beef some chicken breasts or thighs
+[0:10 - 0:18] mackerel for the healthy fats some broccoli basic veg like carrots and then some eggs
+[0:18 - 0:25] and then my breakfast will consist of whey protein cream of rice and some oats organic oats and that
+[0:25 - 0:29] is pretty much what my diet is obviously i have bananas rice cakes here and there but i just
+[0:29 - 0:33] need to top them up this time you need to change your mindset on nutrition and food if you want to
+[0:33 - 0:39] achieve your goals stop seeing food as a dopamine hit and then see it as nutrition and fuel what it
+[0:39 - 0:44] actually is not only do you start to enjoy this type of food a bit more but your physique mental
+[0:44 - 0:48] health and general well-being will absolutely skyrocket once you stop associating food with
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] h AS
+[0:00 - 0:48] FOODIREWATIONS Hil
+[0:01] sad £
+[0:03] a के
+[0:06] Pl oe
+[0:06] सर 3
+[0:10] REL
+[0:10] ATION Stl
+[0:10] Ses
+[0:10] yo 88.
+[0:11] hy 8
+[0:12] ९४६,
+[0:14] Se ‘S
+[0:15] सके
+[0:24] —=aAY
+[0:28] oer)
+[0:29] + फेक
+[0:30] LS >पक,
+[0:31] अअ्््
+[0:38] may
+[0:47] tig

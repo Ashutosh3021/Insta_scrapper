@@ -1,0 +1,36 @@
+# model: ggml-large-v3
+========================================================================
+[105] https://www.instagram.com/reel/DZc4CXjtGRM/
+STATUS: OK
+DURATION: 1:12   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Do you need to be in a 6-12 rep range to actually build muscle?
+[0:03 - 0:05] The short answer is no.
+[0:05 - 0:11] Pushing to failure at rep 9 is going to be the exact same as pushing to failure on rep 16.
+[0:11 - 0:15] The only difference between these two rep ranges is going to be how long it actually takes you to get there
+[0:15 - 0:18] and how much energy you actually use to get to that point of failure.
+[0:18 - 0:23] So yes, is failing on a slightly lower rep range going to be more beneficial than going to a higher rep range?
+[0:23 - 0:28] Yes, because lactic acid also becomes a factor when going, you know, plus 16 reps.
+[0:28 - 0:33] However, the thing that I personally like to do is when training, let's say, an exercise in isolation,
+[0:33 - 0:37] so I'm trying to do a tricep extension for the long head of my tricep,
+[0:37 - 0:40] I'm going slightly higher rep range here than the 12.
+[0:40 - 0:44] This is because I can then create a better mind-muscle connection with the muscle in question.
+[0:44 - 0:49] You know, if you're going too heavy, you are likely going to make this a compound exercise
+[0:49 - 0:51] by trying to lift that certain weight up.
+[0:51 - 0:55] This is, you know, using a bit of shoulder, using a bit of your core just to get the weight out.
+[0:55 - 0:58] And this is ultimately taken away from the muscle in question.
+[0:58 - 1:03] This is why on them isolation movements, you know, like chest flies, inclined bicep curls, overhead extensions,
+[1:03 - 1:06] anything like this, I'm going slightly higher rep range,
+[1:06 - 1:09] just so I can ensure that the muscle in question is actually going to failure
+[1:09 - 1:12] rather than the stability of my muscles and or the CNS.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:02] SIOPDONGSXI2 SEIS
+[0:01] ms DOING 3X 12 SEIS
+[0:03 - 1:12] STOR DOINGS) XMAS ERS)
+[0:35] SOP ONG 3162७ ना ५
+[0:37] SIOPDONGSAAZSEIS
+[0:41] aoe
+[0:55] SHOPDONME SIZES

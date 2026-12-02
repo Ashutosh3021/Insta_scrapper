@@ -1,0 +1,115 @@
+# model: ggml-large-v3
+========================================================================
+[117] https://www.instagram.com/reel/DZDBlVvsFlY/
+STATUS: OK
+DURATION: 2:18   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] So I just got my blood results back and I'm pretty happy with it.
+[0:03 - 0:06] So firstly, let's just go over, you know, my biological age.
+[0:06 - 0:07] What is it saying?
+[0:07 - 0:09] It says my age is 28.
+[0:09 - 0:10] Well, you know what?
+[0:10 - 0:11] I'm 26.
+[0:11 - 0:12] That's not too bad.
+[0:12 - 0:15] So let's just go over the things that are highlighted and then also what I'm going to
+[0:15 - 0:16] kind of implement to change.
+[0:16 - 0:20] Number one, my HDL is really low, what is quite a biggie.
+[0:20 - 0:22] I'll get back to you on how I'm going to improve this.
+[0:22 - 0:25] Number two, my testosterone levels.
+[0:25 - 0:26] I'm actually really happy with them here.
+[0:26 - 0:30] So this is slap bang in the middle of where some of my age should be.
+[0:30 - 0:31] So it's not too high.
+[0:31 - 0:31] It's not too low.
+[0:31 - 0:34] My prolactin is another thing that's quite high.
+[0:34 - 0:36] And this is basically like a stress hormone.
+[0:36 - 0:40] I am stressed, you know, like I'm self-employed.
+[0:40 - 0:41] Really happy with my blood sugars.
+[0:41 - 0:44] Everything there is absolutely spot on, what I do agree with.
+[0:44 - 0:46] My diet is really, really clean.
+[0:46 - 0:48] So there shouldn't be anything that's like sticking out there.
+[0:48 - 0:52] Once you then get your blood results, it also gives you actual steps throughout the week
+[0:52 - 0:54] to try and actually fix your blood level.
+[0:54 - 0:55] So for me, it's obviously going to be my HDL.
+[0:55 - 0:56] So that's.
+[0:56 - 1:00] If I look here, I'm going to start having fish throughout the week.
+[1:00 - 1:03] Literally today, I actually just had some sardines just to try and get my HDL a bit higher,
+[1:03 - 1:06] just so I can increase, you know, the healthy cholesterol in my blood.
+[1:06 - 1:10] The next one is I'm going to be just trying to increase the amount of leafy greens.
+[1:10 - 1:13] I used to have spinach all the time, so I'm not really sure why I cut it out anyway.
+[1:13 - 1:16] But this is just going to be a bit better for my enzyme health, my liver health.
+[1:16 - 1:22] And then also I do need to work on doing a bit of meditation and just, you know, trying to reduce
+[1:22 - 1:26] the stress when I'm obviously going through stressful, high workload times
+[1:26 - 1:26] throughout the week.
+[1:26 - 1:28] So, yeah, all in all, awesome.
+[1:28 - 1:30] Really happy with my blood.
+[1:30 - 1:31] I'm surprised with my testosterone.
+[1:31 - 1:35] I'm not too surprised with how low my HDL cholesterol is.
+[1:35 - 1:39] So, yeah, I've got actionable steps to go forward and I'm going to get all my bloods tested again
+[1:39 - 1:41] in a couple of months and we're going to see where those lines up.
+[1:41 - 1:45] So if you guys are interested in actually getting your bloods tested, making sure that your bloods
+[1:45 - 1:49] are actually where they need to be, because most people don't realise it's too late.
+[1:49 - 1:51] So definitely get on this sooner rather than later.
+[1:51 - 1:54] And yeah, if you want to sign up, you can use my code.
+[1:54 - 1:56] You get early discounting in price.
+[1:56 - 1:58] I think as well as early access.
+[1:58 - 2:00] So definitely check that out.
+[2:00 - 2:03] And yeah, I'm like so happy with my bloods.
+[2:03 - 2:06] You know, it's given me a lot of confidence.
+[2:06 - 2:10] You know, I thought I was a healthy person, but this is actually giving me confidence that I am a healthy
+[2:10 - 2:15] person. There's just a couple of biomarkers I definitely need to increase on what I knew I probably should
+[2:15 - 2:18] have done anyway. So this is just giving me that kick in the ass to actually get it done.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:03] MYATESTIMEVELS:
+[0:05] her
+[0:06] My TESTIMEVELS!
+[0:11] (०५०००
+[0:13] Ndi),
+[0:15] caf
+[0:15] TESH
+[0:21] yg Sf
+[0:22] Semen
+[0:27] JAX),
+[0:28] Wall)
+[0:29] Nell!)
+[0:35 - 0:36] MY TESTU
+[0:36] ५४120
+[0:39] (gAAT
+[0:42] | UBVELS.
+[0:45] My’ AM VW
+[0:46] i fy
+[0:56] 2 ie
+[0:59] MYATESTIUEVELS:
+[1:02] MYATESTIUEVENS!
+[1:05 - 1:06] (its
+[1:07] he | vs
+[1:27] = उ तर
+[1:30] AALS
+[1:30] ony
+[1:31 - 1:33] ELS.
+[1:32] IAT,
+[1:33] 141,
+[1:33] NING
+[1:36] 141.
+[1:41] IAT,
+[1:41] NPIS
+[1:43] Iti
+[1:44] (PAL,
+[1:45] TEST!
+[1:49] Air
+[1:52] MV TEST
+[1:54] iit
+[1:56] 141,
+[1:57] IAT,
+[2:01] IAT).
+[2:03] PAL,
+[2:05] SI 114
+[2:09] 122
+[2:11] wit
+[2:12] TEST [Q
+[2:13] TES! LZ
+[2:14] ili
+[2:15] Win
+[2:16] dl |i

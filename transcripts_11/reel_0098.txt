@@ -1,0 +1,67 @@
+# model: ggml-large-v3
+========================================================================
+[98] https://www.instagram.com/reel/DZnbAViAgm5/
+STATUS: OK
+DURATION: 0:45   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] So why I personally do not deadlift or bench. Let's start with a little disclaimer. I am a
+[0:04 - 0:09] bodybuilder. I do not care about strength and I've never trained for strength. I solely train
+[0:09 - 0:14] to feel good and to look good. So that is my disclaimer here. So to me deadlift just offer
+[0:14 - 0:19] absolutely zero risk to reward. So you're basically risking being a cripple over the age of 40
+[0:19 - 0:24] even if you have perfect form for the gains that you could achieve with absolutely zero risk to
+[0:24 - 0:28] long-term health. If you want to grow your back and grow thickness into your back just do scapular
+[0:28 - 0:32] attraction. And then regarding bench this is just more of a personal one. Bench is good for muscle
+[0:32 - 0:37] growth. I just don't love doing it. I much rather do an incline bench or an incline dumbbell bench
+[0:37 - 0:41] than doing a flat barbell bench. That's just my personal preference. I only really train for muscle
+[0:41 - 0:45] growth and conditioning and these two exercises just don't fit in my program at all.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:02] DEADUIFTS
+[0:02] बेर
+[0:03] Spa
+[0:04] a AE
+[0:05] pie
+[0:05 - 0:10] tHE
+[0:10] bal 5 २
+[0:14] sty
+[0:16] DENOUPIS SUCK
+[0:16] wie
+[0:17] Ping
+[0:18] eur
+[0:18] fine
+[0:18 - 0:20] tHE.
+[0:19] tie
+[0:20] Sana
+[0:20 - 0:21] DEADUIFTS
+[0:23] DENOUPTS SUCK
+[0:23] tHE
+[0:24] Nene
+[0:25 - 0:29] DEADUIFTS
+[0:28] LEN
+[0:28] Siw
+[0:29] .. 5 हक
+[0:29] tHE
+[0:29] Shane
+[0:31] DENOUIPTS SUCK
+[0:31] 7 nal लक
+[0:32] Wap
+[0:33] DEADUIFTS
+[0:34 - 0:40] tHE.
+[0:35] DEADIATSISUCK
+[0:35] Ris
+[0:35] Ape
+[0:36] DENOUPIS SUCK
+[0:36] Vv Ss
+[0:36] Sipe
+[0:38] peas
+[0:38] fun
+[0:38 - 0:39] DEADUIFTS
+[0:39] ‘one
+[0:41] Sku
+[0:42] bal |
+[0:44] tHE
+[0:44] Pipe
+[0:45] tae
+[0:45] sae

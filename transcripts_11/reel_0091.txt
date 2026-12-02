@@ -1,0 +1,35 @@
+# model: ggml-large-v3
+========================================================================
+[91] https://www.instagram.com/reel/DZxjuictjMY/
+STATUS: OK
+DURATION: 0:35   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] You do not need to train your forearms. I've never specifically trained my forearms and I've got
+[0:06 - 0:10] pretty good arms. The only things you really need to do is anything where you're hitting your
+[0:10 - 0:14] brachialis. So this is going to be a hammer curl variation or if you really want to take your
+[0:14 - 0:18] bicep out of it, do a pronated grip. My favourite for this is going to be using the angled bar with
+[0:18 - 0:23] a cable, setting up and then just letting your wrist kind of be a bit limp here. That is going
+[0:23 - 0:27] to absolutely blow up your forearm and that is all I do. I've never done forearms and I've got
+[0:27 - 0:30] pretty good ones. If you are doing anything like forearm flexion or anything like that,
+[0:30 - 0:34] it's just a wasted movement. If you've got time to do it, that's fine for you but I don't think
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] TRAINING FOREARMS,
+[0:01] की 1
+[0:03] yan
+[0:04] fer
+[0:13] STOP TRADING FOREARIS
+[0:13] rin
+[0:15] yey
+[0:19] हैः
+[0:20] हा दर
+[0:26] ARM
+[0:26] STOP URALLDL
+[0:27] (SOP TRAINING)
+[0:27] FOREARMS
+[0:28] SOP TRAINING FOREARMS,
+[0:28] WwW
+[0:34] tot &
+[0:34 - 0:35] SHOP TRAINING FOREARMS;

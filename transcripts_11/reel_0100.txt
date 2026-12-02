@@ -1,0 +1,84 @@
+# model: ggml-large-v3
+========================================================================
+[100] https://www.instagram.com/reel/DZkV5kQtrOh/
+STATUS: OK
+DURATION: 1:18   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] supplements 101 what supplements do you actually need disclaimer i have two sponsors but you can
+[0:06 - 0:11] literally go back to one of my first ever supplement videos which is way before i had
+[0:11 - 0:17] supplement sponsors and these are the exact three same supplements that you need number one creatine
+[0:17 - 0:22] if you are not on creatine monohydrate what the fuck are you doing i don't even need to explain
+[0:22 - 0:29] the benefits there's literally no proven scientific downsides and only scientific upsides it's good
+[0:29 - 0:33] for muscle recovery it's good for muscle growth it's good for the workouts it's good for your
+[0:33 - 0:38] brain fog it's the number one drug in the world i take 10 grams of this a day and if you're taking
+[0:38 - 0:44] gummy format like why why can people not just have an unflavored powder why does everything
+[0:44 - 0:49] need to be gummified it's crazy all right number two is going to be magnesium glycinate before bed
+[0:49 - 0:54] i see no benefits in sleep improvement but the muscle recovery is absolutely unmatched
+[0:54 - 0:58] this literally changed the game for me the number three is going to be salt ie electrolytes
+[0:58 - 1:04] you basically want this before your workouts the contractions are so much better you don't really
+[1:04 - 1:09] need it in trouble you don't actually sweat enough to sweat out the magnesium sodium but electrolytes
+[1:09 - 1:13] before your workout are absolutely fucking key i like doing this first thing in the morning with my
+[1:13 - 1:18] creatine but then free supplements are an absolute must and i will never stop recommending them to
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ANCTTUANLINY (Nee)
+[0:01] AGTUALININ ED
+[0:01] adi
+[0:01] atl
+[0:02 - 0:23] ACTIUALIYNEED,
+[0:04] oes
+[0:08] pos
+[0:09] BRIN
+[0:11] कि | a
+[0:12] ५०५
+[0:16] inp
+[0:17] tea
+[0:17] ions
+[0:19] PA ५
+[0:21] tHE.
+[0:23] Shae
+[0:25 - 0:27] tea,
+[0:26] WHATSURRUEMENILS|DO\(OU)
+[0:26 - 0:27] ACTIUALIYNEED,
+[0:27] है iN
+[0:30 - 1:13] ACTIUALIYANEED,
+[0:34] ions
+[0:35] DID
+[0:37] tHE
+[0:37] EAS
+[0:38] tae
+[0:39] Shan
+[0:40] Shion
+[0:46] tea
+[0:46] Sven
+[0:47] fone
+[0:47] Sia
+[0:48] Shon
+[0:49] Shea
+[0:50] 5३ ge
+[0:53] Sou
+[0:53] NEP
+[0:54] tHE
+[0:56] tun
+[0:57] \ ieee
+[0:58] tae
+[1:00] Sty.
+[1:01] A ant
+[1:03] Bek
+[1:03] wig
+[1:04] Sal
+[1:05] Xe7
+[1:06] fell
+[1:07] S67
+[1:08] SURQUEMENISDO)OU)
+[1:08] fol
+[1:09] as 4
+[1:10] tea
+[1:12] Vie
+[1:14] ina
+[1:16] fee
+[1:17] fei.
+[1:17 - 1:18] ACTIUALIYNEED,
+[1:18] iis

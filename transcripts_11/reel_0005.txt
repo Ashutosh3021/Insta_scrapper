@@ -1,0 +1,156 @@
+# model: ggml-large-v3
+========================================================================
+[5] https://www.instagram.com/reel/DgINjC2N618/
+STATUS: OK
+DURATION: 1:08   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] I feel lost.
+[0:02 - 0:04] Lost?
+[0:04 - 0:06] What do you mean?
+[0:06 - 0:08] Something's happening.
+[0:08 - 0:12] I'm not the Jedi I should be.
+[0:12 - 0:16] I want more.
+[0:16 - 0:20] And I know I shouldn't.
+[0:20 - 0:22] You expect too much of yourself.
+[0:22 - 0:26] I found a way to save you.
+[0:26 - 0:28] Save me?
+[0:28 - 0:30] I won't lose you, Padme.
+[0:30 - 0:36] I don't believe what I'm hearing.
+[0:36 - 0:38] Obi-Wan was right.
+[0:38 - 0:40] You've changed.
+[0:40 - 0:42] I don't know you anymore.
+[0:42 - 0:46] Anakin.
+[0:46 - 0:48] You're breaking my heart.
+[0:48 - 0:52] You're going down a path I can't follow.
+[0:52 - 0:56] Because of Obi-Wan.
+[0:56 - 0:58] Because of what you've done.
+[0:58 - 1:00] What you planned to do.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] eat
+[0:00 - 0:02] i FULL QUAD FOCUSED LEGDAY, हु.
+[0:02] Jas
+[0:03] KG बढ
+[0:03] ore
+[0:04] Ke बढ
+[0:04] hear
+[0:05] rea
+[0:08] ust
+[0:08] ae Vf
+[0:08] jem
+[0:10] Ke 4
+[0:10] Mie
+[0:10] ae VY
+[0:11 - 0:17] 422
+[0:12] न्त््ः जििाततझ:
+[0:12] =e os
+[0:13] SOP
+[0:13] जता
+[0:13] Sai |
+[0:14] M4 222
+[0:14] १-7 ७ हट
+[0:15] we lat
+[0:16] - कुक
+[0:17] a ख्चचि
+[0:18] SoC
+[0:18] ae नि
+[0:18] 1८८८ थी]
+[0:19] ah Sate
+[0:19] < lia
+[0:19] ४१४४
+[0:20] spa
+[0:20] ३ हक
+[0:20] १५ v
+[0:21] sai
+[0:21] Le a=
+[0:21] émr,
+[0:22] KZA
+[0:22] Vie
+[0:22] 9२३
+[0:23] Pr ai
+[0:24] Pes
+[0:25] ay 7
+[0:26] Loa
+[0:27] ile
+[0:27] af 4
+[0:28] gece
+[0:28] Zaye
+[0:28] col
+[0:28] PN —S
+[0:29] Pen 2
+[0:29] ilk
+[0:29] im 4
+[0:30] pee
+[0:30 - 0:32] क्र a
+[0:31] KK id
+[0:31] 75 we
+[0:31] rig 4
+[0:32] Le Pes
+[0:32] one
+[0:33] aie
+[0:34] ald
+[0:34] हक, से
+[0:34] imi
+[0:35] ri ah
+[0:35] » ee. a
+[0:36] i oho 1
+[0:36] nig
+[0:37] ask
+[0:37] - Mp8
+[0:38] SSS
+[0:38] eee
+[0:38] yah
+[0:38] ‘ney
+[0:38] Lh ae ts
+[0:39] Pi oh
+[0:39] Pro
+[0:40] Mit,
+[0:41] 55321
+[0:41] हि he
+[0:41] age
+[0:42] Sait
+[0:42] i aha
+[0:42] bath |
+[0:42 - 0:43] EEL
+[0:43] a the,
+[0:44] atk
+[0:44] F274
+[0:44 - 0:45] cin
+[0:45] are
+[0:45] LEE
+[0:45] wen Sa c=
+[0:46] ode
+[0:46] Nee
+[0:46] Mee >
+[0:46] I 4 +f r-
+[0:47] ewe
+[0:47] ४ की.
+[0:48] SaaS
+[0:48] e277
+[0:48] है 2 3.
+[0:49] rey
+[0:50] ५ ee
+[0:50 - 0:52] and
+[0:51] ait
+[0:51] — _ २७ ARR
+[0:51] a> है
+[0:53] Aes
+[0:54] “rey
+[0:54] ie Ks
+[0:54] ला HE है
+[0:54] A Ge eo
+[0:54] a> yp
+[0:55] जि art
+[0:56] Say
+[0:56] wel
+[0:57] > Nees
+[0:57] ie GR ‘~
+[1:01] है? 22५
+[1:02] SSS
+[1:02] VY 24
+[1:03] Fos
+[1:05] Nec
+[1:05 - 1:06] है ag
+[1:06] Pos

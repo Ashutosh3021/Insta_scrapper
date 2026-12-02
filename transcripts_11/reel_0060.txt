@@ -1,0 +1,58 @@
+# model: ggml-large-v3
+========================================================================
+[60] https://www.instagram.com/reel/DalI15FtwF2/
+STATUS: OK
+DURATION: 0:37   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] If you're just starting out on social media and you want to blow it quickly,
+[0:02 - 0:06] just spam lots of different variation and formats of videos.
+[0:06 - 0:09] Once you then find one that actually works, then iterate.
+[0:09 - 0:13] Change the hook, change the text, change the song, change the lighting, you know.
+[0:13 - 0:16] Once you have a video format that works, absolutely spam it.
+[0:16 - 0:19] Then once you unlock trials, spam it even fucking more
+[0:19 - 0:22] until Instagram literally tells you you can't upload any more trials.
+[0:22 - 0:24] So on my main Instagram with over 160k followers,
+[0:24 - 0:27] there is one video format that I upload every single time
+[0:27 - 0:29] and it will go over 1 million views.
+[0:29 - 0:31] And if you scroll through it, you will find it
+[0:31 - 0:33] because I've uploaded it about, I think, four or five times
+[0:33 - 0:34] and every single one has got over a million views.
+[0:34 - 0:35] So that's what I mean.
+[0:35 - 0:37] Once you find it, spam it.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:01] GOINGVIRALONINSTA
+[0:01] Bd Sound
+[0:04] Ven
+[0:04] Aly?
+[0:04 - 0:06] GOINGIVIRAIRONIINSTA
+[0:07] VIRAL
+[0:08 - 0:10] COMO VRACON IISA
+[0:09] GOINGVIRAIRONIINSTA
+[0:10] ५५७७
+[0:13] COMO VRALON IIS
+[0:14] a MIR
+[0:15] Pee
+[0:16] ay “A
+[0:17] GOING WINE
+[0:18] GOINGIVIRALE
+[0:18] or s4
+[0:18] yee
+[0:18] wy “tt
+[0:19] CONE WACONINSE
+[0:19] eon
+[0:20] COMO VRALON IIS
+[0:21] रैक एल
+[0:23] VIRAL
+[0:24 - 0:26] GOINGVIRAIRONIINSTA
+[0:26] kon
+[0:28] IRA
+[0:29] GOING)
+[0:29] fer
+[0:30] NGNWIRALRON)
+[0:32] VIRAL
+[0:33] mat
+[0:33 - 0:37] GOING VIRAIRONIINSTA
+[0:35] ay 12०

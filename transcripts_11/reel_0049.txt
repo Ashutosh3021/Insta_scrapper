@@ -1,0 +1,60 @@
+# model: ggml-large-v3
+========================================================================
+[49] https://www.instagram.com/reel/DazmLrvNrCv/
+STATUS: OK
+DURATION: 1:09   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] how much more expensive is meat from butchers compared to a supermarket i've just been to my
+[0:03 - 0:08] local farm shop and picked up some mince beef to be honest i didn't think the price discrepancy
+[0:08 - 0:14] would be that high based off some of the videos i've seen online but a kg of 15 fat beef mint
+[0:14 - 0:20] came to 13 pounds for kg if you compare this obviously to your supermarket i normally get
+[0:20 - 0:27] 10 fat beef um what is around four pound 35 i believe or something like that so yeah it's a
+[0:27 - 0:32] lot more expensive than that then it comes to chicken chicken is extortionately expensive but
+[0:32 - 0:36] i think that does also show how bad the quality of the chicken is that you get from your local
+[0:36 - 0:40] supermarket the price difference in chicken is probably actually warranted because i think
+[0:40 - 0:45] chicken from supermarkets is completely trash full of water full of sterile like you know it's
+[0:45 - 0:50] terrible one thing that is actually reasonably priced at most farm shops and butchers is the
+[0:50 - 0:56] steak there is pretty much no discrepancy between supermarkets and butchers for steak prices here
+[0:56 - 1:00] you could get a kg of flat iron for 20 pound that's pretty banging overall am i going to be
+[1:00 - 1:05] shopping from a butcher's or farm shop every single week not too sure i'll see if the beef
+[1:05 - 1:09] tastes that much better but not yet sir
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] है। ९
+[0:01 - 0:03] BUTCHERS VS ~N
+[0:04] श्र
+[0:04 - 0:05] BUTCHERS VS SUPERMARKET
+[0:06] - जन्म
+[0:06 - 0:08] BUTCHERS VS Nl
+[0:08] 1 ४६
+[0:09] att
+[0:09 - 0:11] BUTCHERS 08 sy
+[0:10] ee VS | |
+[0:11] Yin
+[0:11] bie
+[0:12] wk bs
+[0:12 - 0:16] BUTCHERS VS ‘A
+[0:14] नजर
+[0:17 - 1:08] BUTCHERS \s SUPERMARKET
+[0:20] #त्क
+[0:21] a NG
+[0:23] ron
+[0:24] ५७७
+[0:27] one
+[0:31] rom
+[0:32] ग्रे
+[0:33] रण saw
+[0:34] cia
+[0:36] ons
+[0:41] pont
+[0:47] a Ne
+[0:47] Red
+[0:48] eae
+[0:49] tad
+[0:58] won
+[1:01] anh
+[1:04] क्र
+[1:07] Py yn
+[1:08] pre™~

@@ -1,0 +1,59 @@
+# model: ggml-large-v3
+========================================================================
+[83] https://www.instagram.com/reel/DZ99zhaN0EM/
+STATUS: OK
+DURATION: 1:19   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] how to actually warm up for your workouts so warming up is obviously an important part it's
+[0:04 - 0:08] going to prevent injury going forward but it's also going to increase the amount of reps that
+[0:08 - 0:11] you can actually get on your working sets because if you're not warming up correctly then your
+[0:11 - 0:17] muscles are not going to be ready for your working set and put into failure so how do i warm up let's
+[0:17 - 0:21] say i'm going to be doing a pull workout i always start my pull workouts with a vertical pull down
+[0:21 - 0:26] always will same with chest and back always just doing vertical pull down because i like the way
+[0:26 - 0:30] that it like kind of sets up the rest of my workout so what i'm going to be doing on this i'm
+[0:30 - 0:35] going to probably be doing five sets two three working sets but five sets as a whole basically
+[0:35 - 0:40] the first set is going to be a very light warm-up so let's say my working set is at 75 kg i'm
+[0:40 - 0:44] probably going to be picking up around 40 kg i'm going to be doing 40 kg i'm going to be doing a
+[0:44 - 0:49] couple of negatives i'm going to be you know just slow up slash down slow up i'm going to do some
+[0:49 - 0:53] like half reps at the bottom half reps at the top and that's going to be my first set next one is
+[0:53 - 0:56] going to be another warm-up set this is going to be slightly
+[0:56 - 1:00] higher i'm going to be working up towards my working sets and the point is you should not
+[1:00 - 1:04] be pushing to failure here this is literally it's going to be a couple reps just to make sure that
+[1:04 - 1:09] your body and your central nervous system is ready to lift certain weight you know also warmed up
+[1:09 - 1:13] your biceps your grip everything like that so basically my warm-up sets for the first two
+[1:13 - 1:17] exercises is going to be working up towards my working set so that during my working set i can
+[1:17 - 1:19] push with confidence to absolute failure
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] छः ब
+[0:07] ops)
+[0:16] Poel
+[0:16] बडे
+[0:22] vel
+[0:23] ory
+[0:29 - 0:31] HoviTOW/AAMIUP FORVOURWOEKOUT
+[0:30] aay
+[0:32] ध्ड
+[0:35] HOW TOWARMIUPEEORVGURINORKOUT
+[0:36] 493.
+[0:38] May
+[0:39] mom
+[0:43] HOW TOWARMIUPIEORNOURWORKOUI:
+[0:43] शशि
+[0:44] Nee
+[0:49] HOW TOWARMIUPIEORMOURWMORKOU:
+[0:49] ॥0॥ है
+[0:53] iif
+[0:57] cn I
+[0:58] daa
+[0:59] apa
+[1:00] प्र
+[1:05] HOWTOWARMIUPECRVGUAINORKOUN
+[1:10 - 1:13] HOVITOWAANIUE FORVOURWOEKOUT
+[1:11] HOWTOWARMIUPECRVGUAINORKOUT
+[1:11] wie
+[1:14] HOWTOWARMIUPEGRVGUAINORKOUN
+[1:15] roa
+[1:17] HOW TOWARMIUPEECRVGUAINORKOUT

@@ -1,0 +1,44 @@
+# model: ggml-large-v3
+========================================================================
+[94] https://www.instagram.com/reel/DZsYbq5tPkT/
+STATUS: OK
+DURATION: 0:42   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] how to work out your shoulders in 30 seconds realistically there are three movements that you
+[0:04 - 0:08] need to do obviously the first movement is going to be any type of pressing the only good presses
+[0:08 - 0:13] that i actually think are worth doing are dumbbell shoulder press smith machine shoulder press and
+[0:13 - 0:17] then military press i do find most machines don't really allow you to go vertical and they're always
+[0:17 - 0:21] at a slight angle and i don't really like that so i normally just stick to dumbbells the second is
+[0:21 - 0:25] then going to be the lateral raise the key tip here is to be lifting with your elbows and not
+[0:25 - 0:30] your hands if your arm is finishing like that you are doing your lat raises wrong they need to be
+[0:30 - 0:35] finishing like that so your elbow needs to be finishing above your hand and then the final one
+[0:35 - 0:40] is a rear delt fly of some sort but like i said if you do a good t-bar row so flaring your elbows
+[0:40 - 0:42] out you don't need to hit this
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] NDSEDONDS
+[0:01] SHHOULDERS,IN,30,SECO
+[0:04] Yet,
+[0:07] SHOULDERS INGOSECONDS
+[0:11] cd a
+[0:12] pas
+[0:13] neve?
+[0:14] Led
+[0:16] ers)
+[0:18] ete
+[0:18] phe
+[0:22] luteal
+[0:27] त्त्
+[0:27] क्र
+[0:27] गिल ।
+[0:28] 1 विवि 1.
+[0:29] हू? q
+[0:31] ॥ विनर, at
+[0:31] raft
+[0:32] 1 कवि 1.
+[0:33] i) eae
+[0:38] Kes ‘
+[0:40] asl
+[0:40] bi a

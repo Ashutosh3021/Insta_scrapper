@@ -1,0 +1,59 @@
+# model: ggml-large-v3
+========================================================================
+[16] https://www.instagram.com/reel/De7MOh3t1kg/
+STATUS: OK
+DURATION: 0:13   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:11] Never let go of me.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] mae WA
+[0:00 - 0:04] HOW TO KNO\
+[0:01] “Lop
+[0:01] cea छई।
+[0:01 - 0:03] BUILDING
+[0:02] 972
+[0:02] HOW TO KNOWIF YOU'RE
+[0:02] eff
+[0:02] जे कि
+[0:02] baal
+[0:03] IF YOU'RE
+[0:03] Oi a
+[0:03] हि की
+[0:03] हैः
+[0:03] yl a
+[0:04] ‘OU'RE
+[0:04] nl MUS
+[0:04] ¥ ait
+[0:05] hag
+[0:05] DS a
+[0:05] WW 0
+[0:05] KNOW fel [0
+[0:05] USGLE:
+[0:05] » बह हज
+[0:05 - 0:06] UILDING MU:
+[0:06] (है KNOW fel ly
+[0:06] CLE:
+[0:06] ४। थे
+[0:07] bs act a *
+[0:07] X ५५
+[0:07] a | 0 R
+[0:07] 11०
+[0:07] ay WO, KNOW fast ly
+[0:07] sal ad =
+[0:08] TRACK THE PROGRESSION
+[0:09] inf
+[0:09] '४52|
+[0:09] # ET क
+[0:09] th छः
+[0:09] गन हट
+[0:09] TRACK THE: Poss +
+[0:10] 428 32.2.
+[0:10] |] TPKE ee
+[0:11] ७६, "222
+[0:12] ae ४,
+[0:12] “ali
+[0:12 - 0:13] TRACK THE PROGRESSION
+[0:13] Ki के hes

@@ -1,0 +1,59 @@
+# model: ggml-large-v3
+========================================================================
+[17] https://www.instagram.com/reel/De2OCW6N270/
+STATUS: OK
+DURATION: 0:36   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] time under tension gets thrown around a lot when it comes to hypertrophy but it's not really the
+[0:04 - 0:08] main drive of muscle growth and i do think people really overemphasize how important it actually is
+[0:08 - 0:13] if you over obsess about the form if you over obsess about the tempo you're likely going to
+[0:13 - 0:17] be limiting yourself on how much you can actually push that then obviously has a negative effect on
+[0:17 - 0:21] how much you're able to actually progressively overload that muscle so yes these are things that
+[0:21 - 0:25] you should be thinking about but you should not be primarily focusing on them you should obviously
+[0:25 - 0:29] be trying to apply more mechanical tension from session to session that's the main drive of muscle
+[0:29 - 0:33] growth as long as you control the weight throughout the rep and have a you know sensible eccentric
+[0:33 - 0:35] part of that movement you're going to be absolutely fine
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:02] {UNDER TENSION:
+[0:00 - 0:03] TIME
+[0:01] thrownaro
+[0:01] Time under ani gets
+[0:03] but
+[0:04] TENSION
+[0:04] 4 jot ivan
+[0:05] wits
+[0:05 - 0:08] NDERMIENSION.
+[0:06] UNDE!
+[0:06] 4 aa
+[0:06 - 0:30] TIME,
+[0:07] “a peopl
+[0:07] overemphasiz
+[0:08] im, के tit
+[0:09] ifyo
+[0:09] i क्त
+[0:09] see
+[0:09 - 0:10] RUTENSION|
+[0:11] “ /if you over
+[0:11 - 0:19] UNDERMTENSION:
+[0:12] y if ऐ over oe
+[0:12] aboutithe tempo,
+[0:13] TENSION
+[0:15] . how mi
+[0:16] TIME UNDER TENSION)
+[0:16] p. then
+[0:18] ist
+[0:18 - 0:24] U VENSION
+[0:21] the
+[0:23] ri 4
+[0:24] ८ Sed 2 हे
+[0:25] Vollshould obviously
+[0:25] १ ८३४
+[0:26] t ing to apply | 7"
+[0:26] ous obviot
+[0:26] usly be
+[0:26 - 0:35] TIME UNDERITENSION:
+[0:27] mechanical tension De
+[0:34 - 0:35] TIME

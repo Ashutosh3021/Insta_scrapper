@@ -1,0 +1,70 @@
+# model: ggml-large-v3
+========================================================================
+[21] https://www.instagram.com/reel/DecHfZTtSNS/
+STATUS: OK
+DURATION: 0:34   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] a warm-up set drives zero stimulus and it's not supposed to it's just about getting blood into
+[0:04 - 0:09] that muscle feeling the movement understanding the tempo making sure that you're connecting with the
+[0:09 - 0:14] right muscle before you start to load it properly no growth happens here so do not treat it like a
+[0:14 - 0:20] working set do not push to failure because that is all just accumulating fatigue a working set
+[0:20 - 0:25] is actually where it counts fresh muscle fresh mind no accumulated fatigue that first working
+[0:25 - 0:30] set is the most effective at driving muscle stimulus everything after that top working
+[0:30 - 0:34] set will drive less and less returns with more and more fatigue
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] i हुं
+[0:00] 23 wassmo eset
+[0:00] ROW
+[0:01] “ip i
+[0:01] oer
+[0:02] “ig 5]
+[0:02] nig
+[0:03] mm $ 0 ५5
+[0:03 - 0:05] [WARMING UP SET1- TAR ROW
+[0:04] क्र
+[0:06] 1९४
+[0:06] wanwine uPe71-Tean now
+[0:07] Cai
+[0:07 - 0:12] [WARMING UP SET1- TBAR ROW
+[0:08] fee
+[0:08] aol Mae
+[0:09] fn he
+[0:10] १42
+[0:11] one
+[0:11] j aq
+[0:12] है ही
+[0:13] ae ली
+[0:14] y जुट
+[0:15] |. मिल
+[0:17] oh al
+[0:18] WARMING UP SET2~
+[0:19] Warne urser2
+[0:20] oll i
+[0:20] wit
+[0:20] pease )PSET2- TBARROW
+[0:21] ume eT sou
+[0:22] ond
+[0:22] TBARROW
+[0:23 - 0:24] WARMING UP SET2- TBAR ROW
+[0:24] LOS
+[0:25] a ae |
+[0:25] wang pser2- Tear now
+[0:25 - 0:26] In hy
+[0:26] coer hee
+[0:26] Bal
+[0:26] WARD UBGET 2-TeARROW
+[0:27 - 0:30] WARMING UP SET2- TBAR ROW
+[0:28] ies.
+[0:28] WARMING!
+[0:28] '2-TEARROW
+[0:29] ape
+[0:29] vat
+[0:30] rember कट पल *
+[0:31] lid
+[0:31] wafume vser2- eanrow
+[0:32] wae
+[0:33] wi GS
+[0:33] WARMING UP SET2.

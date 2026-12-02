@@ -1,0 +1,95 @@
+# model: ggml-large-v3
+========================================================================
+[59] https://www.instagram.com/reel/DalKPOJNYN2/
+STATUS: OK
+DURATION: 1:12   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] If you're struggling with consistency in the gym,
+[0:01 - 0:04] I think the number one thing you should be focusing on
+[0:04 - 0:06] is making your workouts actually feasible
+[0:06 - 0:09] in the sense of not making them two hours long.
+[0:09 - 0:10] My workouts are anywhere from, you know,
+[0:10 - 0:12] 45 minutes to an hour and 15 minutes.
+[0:12 - 0:13] And this is because I'm doing the bare minimum
+[0:13 - 0:16] exercise selection wise to actually build muscle.
+[0:16 - 0:18] So I'm not doing, you know, eight, nine exercises.
+[0:18 - 0:20] I'm doing anywhere from five to seven exercises
+[0:20 - 0:21] and none of them overlap.
+[0:21 - 0:23] And I think this is what most people get wrong
+[0:23 - 0:25] when starting out in the gym, trying to become consistent.
+[0:25 - 0:27] They're doing like three different chest presses
+[0:27 - 0:28] where you don't need three different.
+[0:28 - 0:30] There's only fucking certain ways
+[0:30 - 0:31] you can actually hit the chest.
+[0:31 - 0:31] Same for back.
+[0:31 - 0:33] You do not need to be doing four horizontal rows.
+[0:33 - 0:36] One horizontal row, one upper back row,
+[0:36 - 0:38] and then one vertical pull is going to be enough
+[0:38 - 0:40] to stimulate pretty much your entire back.
+[0:40 - 0:41] So one of the biggest improvements
+[0:41 - 0:43] that you can probably make to your sessions today
+[0:43 - 0:45] is scrapping out any of the like, you know,
+[0:45 - 0:47] the fluff volume, doing a couple of warmup sets
+[0:47 - 0:49] to get into your working sets at the start of your workout.
+[0:49 - 0:50] And then from there,
+[0:50 - 0:52] just jumping straight into your workout sets.
+[0:52 - 0:54] And this is where obviously having like a tracking app
+[0:54 - 0:55] is going to be really useful.
+[0:55 - 0:58] So you can know what like weights you did last week
+[0:58 - 0:58] and keep the progress.
+[0:58 - 1:00] And removing the fluff
+[1:00 - 1:02] and removing like the stupid amount of warmup sets
+[1:02 - 1:03] or anything like that,
+[1:03 - 1:05] or crossover redundant volume
+[1:05 - 1:07] is actually going to mean that you can push harder
+[1:07 - 1:09] and push to failure on them certain bits of exercises
+[1:09 - 1:11] and like the intended areas that you're trying to grow.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] hii
+[0:02] SIMPLE My Hie
+[0:02] Lit
+[0:03] SIMPLE mM Hiok
+[0:03] hive a
+[0:04] SIMPLE N Ha
+[0:04] Pins |
+[0:05] VEY / hd
+[0:05 - 0:07] SIMPLE yy HACK
+[0:06] his
+[0:07] Lise
+[0:08] 17200
+[0:08] IMI
+[0:09] > SIM
+[0:09] hip
+[0:10] SIMPLE . \ \
+[0:11] SIMPLE CONSISTENC)
+[0:12] far
+[0:16] 42. ५
+[0:17] SIMPLE N
+[0:18] 42 0
+[0:25] (ary
+[0:26] ign
+[0:27] के ; CON
+[0:28] jan
+[0:30] MA i
+[0:30] Westin \ a तू
+[0:32] faa
+[0:33] rag
+[0:34] rh (a)
+[0:34] fox:
+[0:39] SIMPLE bs \ \ \
+[0:39] rae
+[0:42] ween
+[0:43] 1112
+[0:46] Pox
+[0:53] ime
+[0:54] 222,
+[0:56] ime
+[0:58] an \ rT"
+[1:04] Jaan
+[1:07] // 20 7 Y rK\
+[1:08] [EAN
+[1:09] susie
+[1:11] VLAN |

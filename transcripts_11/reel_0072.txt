@@ -1,0 +1,39 @@
+# model: ggml-large-v3
+========================================================================
+[72] https://www.instagram.com/reel/DaQZPK-NmD-/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] The single one thing that's holding you back from actually making gains in the gym
+[0:03 - 0:05] is your intensity when training.
+[0:05 - 0:08] Simply put, if you're not pushing to failure,
+[0:08 - 0:11] you're not creating the muscle stimulus required to actually build muscle.
+[0:11 - 0:12] That is it.
+[0:12 - 0:16] No amount of nutrition, supplements, recovery, volume,
+[0:16 - 0:18] none of this is going to do anything
+[0:18 - 0:22] if you're not creating the stimulus required to trigger your muscles to grow.
+[0:22 - 0:24] So focus on your intensity, number one,
+[0:24 - 0:27] because if you fix that, you will make gains.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] FACTOR UTEN CONG
+[0:01] MOSTIMPORTANT
+[0:01] JRIWHEN GOING GYM
+[0:03 - 0:05] WHEN/GOING)
+[0:06 - 0:15] (GOING
+[0:10] WHENIGOING)
+[0:16] wld
+[0:17] SIHEMOSTIMEORTANT)
+[0:17] GFACTIOR|WHENIGOINGIGYIN)
+[0:17] ४431
+[0:17] yr 1
+[0:18 - 0:21] (GOING
+[0:22] ThE MOST
+[0:22] IMPORTANTE
+[0:22] 10010
+[0:22] OINGIGYM
+[0:23 - 0:24] WHEN/GOING)
+[0:25] (GOING
+[0:27] WHENIGOIN

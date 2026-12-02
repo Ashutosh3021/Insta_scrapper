@@ -1,0 +1,74 @@
+# model: ggml-large-v3
+========================================================================
+[85] https://www.instagram.com/reel/DZ8H6J9t6oa/
+STATUS: OK
+DURATION: 0:33   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] The number one difference from where you are right now and where you want to be is simply increasing your steps.
+[0:04 - 0:08] Increasing your steps just has so many benefits.
+[0:08 - 0:18] Insulin sensitivity, weight loss, general healthiness, lifestyle, clear headspace, all fixed with more steps.
+[0:18 - 0:23] So just get out, doesn't matter what time of the day it is, just get your fucking steps done.
+[0:23 - 0:25] And if you ain't got time, you're lazy.
+[0:25 - 0:26] Everyone's got time.
+[0:26 - 0:28] Get off your phone, stop doing scrolling.
+[0:29 - 0:32] Get moving and your life will improve.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 100)
+[0:00] aay)
+[0:00] f (५४
+[0:00] THE
+[0:00] oh Alle
+[0:01] ead
+[0:01] ss Ai
+[0:01] ape
+[0:01] 5 पा
+[0:01 - 0:02] ॥॥ SIMPLE DIFFERENCE
+[0:02] 2 il
+[0:02] ‘wat she
+[0:02] किन
+[0:02 - 0:03] are
+[0:03] THESIPLEOIFA
+[0:03] ४७७ ANNA
+[0:04] Ra id
+[0:04] THE SIMRUE ॥॥
+[0:04] ENCES
+[0:05] tas
+[0:05] ies
+[0:05] THESIPES
+[0:05] FEREN
+[0:05] ite %
+[0:05] & yen.
+[0:05] a, ie a
+[0:06] ६:०७
+[0:06] TESMPLED
+[0:06] ICE
+[0:06] प्र
+[0:06] ate
+[0:06] Des:
+[0:06] ., See
+[0:07] mad
+[0:08] ४5५
+[0:09] SIMPLE
+[0:10] TESIPLED!
+[0:10] REN
+[0:12] y ii
+[0:13] ‘THESIPLEDIFAEHENOE
+[0:16] SIMPLE
+[0:18] 0८८०९
+[0:18] LE DIFFERENCE
+[0:19 - 0:23] ‘THESIIPLEDIFFERENGE
+[0:20] श्र
+[0:20] SIMPLE
+[0:23] 7 ANI
+[0:24] gS MGUEDIFEERENCE
+[0:26] TESMIPLE
+[0:26] DIBRERENCE
+[0:26] Aye
+[0:26] क्र
+[0:27] 1 es
+[0:28] SIMPLE
+[0:30] TESMPLEDIFAEENCE ~
+[0:32] SMUPLE

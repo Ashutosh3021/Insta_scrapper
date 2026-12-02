@@ -1,0 +1,76 @@
+# model: ggml-large-v3
+========================================================================
+[53] https://www.instagram.com/reel/DavRU0Ntljv/
+STATUS: OK
+DURATION: 0:44   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] how to improve your sleep in three steps number one circadian rhythm so you go to bed and you
+[0:05 - 0:09] wake up at the same time every single day naturally your body is going to adapt to this
+[0:09 - 0:13] and you'll just fall asleep when you should be falling asleep number two is do not do anything
+[0:13 - 0:17] in your bed except from sleeping stop watching tv stop doing scrolling stop doing all these things
+[0:17 - 0:22] in your bed so as soon as you get to bed your body now associates this with sleeping number
+[0:22 - 0:27] three is then just starting to wind down you know half an hour to an hour before bed personally for
+[0:27 - 0:30] me i put my phone down put it on charge across the other side of the room i then do a bit of
+[0:30 - 0:35] journaling i then get into bed and read for about 15 minutes then do a bit of breath work then i'm
+[0:35 - 0:39] literally knocked out i literally stayed up till 3am unintentionally watching england and i'm
+[0:39 - 0:44] literally still catching up on sleep two days later so sleep up rest up and your life will improve
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:03] SIMPLE
+[0:01] Sal
+[0:03] A yap
+[0:04 - 0:06] SIMU
+[0:05] Be ay
+[0:06] eae
+[0:06] Jone
+[0:07 - 0:44] SIMPLE
+[0:08] Janes
+[0:09] SM BU
+[0:10] phy
+[0:10] Ley
+[0:10] Led
+[0:11] BES
+[0:11] Ae ih
+[0:13] Gora
+[0:14] Mins
+[0:15] Lal
+[0:15] = hey
+[0:17] SLEEP GIACKS
+[0:17] phy,
+[0:18] Sst
+[0:20] FE SSy
+[0:20] an के
+[0:21] 'कक्षक्ता
+[0:21] lee
+[0:23] 2 के
+[0:23] Phe
+[0:24] cas
+[0:25] Bay
+[0:25] fis
+[0:26] Lom
+[0:29] okey:
+[0:29] KAN
+[0:29] 4 0 “न
+[0:30] SUP GIACKS
+[0:31] क्र
+[0:32] BSS
+[0:32] is हे
+[0:33] Bay
+[0:33] aad
+[0:33] 0 2५
+[0:34] का ५
+[0:34] Acard
+[0:36] Bay
+[0:38] shor
+[0:39] as के
+[0:40] Fx ray
+[0:40] hay
+[0:41] २१ २२५
+[0:42] Lay
+[0:42] Ree
+[0:42] ae; Fis,
+[0:43] (७०३
+[0:43] ome
+[0:44] tail

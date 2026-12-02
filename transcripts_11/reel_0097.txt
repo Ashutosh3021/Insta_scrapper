@@ -1,0 +1,69 @@
+# model: ggml-large-v3
+========================================================================
+[97] https://www.instagram.com/reel/DZpvel3MRhJ/
+STATUS: OK
+DURATION: 0:54   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] how to fuel for your workouts today is leg day and probably the most demanding of my workouts
+[0:04 - 0:09] so i'm consuming to reflect that i've got four rice cakes with a whole banana with some honey
+[0:09 - 0:13] on top and some salt this is like one of my favorite meals of the day it's just so good
+[0:13 - 0:17] when you're in a deficit or anything like that you want to program pretty much most of your carbs
+[0:17 - 0:21] around your workout so you want pre-workout carbs and you want post-workout carbs this is going to
+[0:21 - 0:25] be most effective for increasing your insulin sensitivity which is literally the gold standard
+[0:25 - 0:30] for weight loss as well as like just general health and well-being when trying to consume a
+[0:30 - 0:34] good amount of food and i'll do a separate post on why insulin sensitivity is so required so having
+[0:34 - 0:38] carbs around your workout is going to be absolutely pivotal to ensure that you're actually keeping and
+[0:38 - 0:42] or building muscle during a cut and the deficit so i'm having this 30 minutes to an hour before
+[0:42 - 0:47] my session along with 800 ml water with my electrolytes and creatine and then i'll get
+[0:47 - 0:52] some pre-workout down me as well and then i'll go to the gym so i'm going to enjoy this
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] WORKOUT
+[0:00] FUEL
+[0:01] can? श्र PU
+[0:02] है RUE
+[0:03] FUEL
+[0:04] WORKOUT:
+[0:06] Wo 7
+[0:07 - 0:08] _ WORKOUT
+[0:09] ret
+[0:09] Sie अू
+[0:10] WORKO! os FUEL
+[0:11] 3८६
+[0:11] yy L
+[0:12] > Wel
+[0:14] ४८८
+[0:15] KOUTFt
+[0:16] iil
+[0:17] WORKOU
+[0:18] rol
+[0:19] WOR
+[0:21] WORKOU
+[0:25] 1107
+[0:26] a ky a
+[0:27 - 0:28] WORKOUT:
+[0:29] “9 ia
+[0:31 - 0:32] WORKOUT GUE \
+[0:32] phe
+[0:35] WORKOUT:
+[0:36] ORKOUM
+[0:38] oun
+[0:39] नाव
+[0:39] WORKOU
+[0:40] OUT,
+[0:41] RKOUMEUEL
+[0:42] RKOUM
+[0:42] श्र
+[0:44] WORKOU
+[0:45] Bel
+[0:46] ELE
+[0:47 - 0:48] WORKOU
+[0:49] RKOUM)
+[0:51 - 0:52] KOU,
+[0:52] UEL!
+[0:52] LEN
+[0:53] fa LP
+[0:53] Usl
+[0:53] Ths

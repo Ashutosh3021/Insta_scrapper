@@ -1,0 +1,54 @@
+# model: ggml-large-v3
+========================================================================
+[71] https://www.instagram.com/reel/DaTHlmJNx06/
+STATUS: OK
+DURATION: 1:20   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] the number one supplement in the world is creatine monohydrate and i still get questions all the time
+[0:05 - 0:10] how to take it when to take it how much you should be taking so simply put get creatine
+[0:10 - 0:15] monohydrate unflavored taking it in powdered format is going to be best pills are okay but
+[0:15 - 0:19] i just don't like having to take four to five pills just to get you know the same amount of
+[0:19 - 0:23] creatine that i would from a single scoop that's just my personal preference when should you take
+[0:23 - 0:28] it you should take it at any point that you can stay consistent with it 24 7 so for me it's first
+[0:28 - 0:32] thing in the morning with my electrolytes i have done this every single day probably for the last
+[0:32 - 0:36] 10 years and it's just how i stay consistent with it secondly do you need to cycle on or off no you
+[0:36 - 0:41] do not need to cycle on or off just take it 24 7 if you really want to cycle off when you're on
+[0:41 - 0:44] holiday or whatever just take a week off just don't take it with you on holiday that's what i
+[0:44 - 0:48] personally do then how much should you actually be taking there's no scientific downside to taking
+[0:48 - 0:52] too much creatine so for me i'm taking around 10 grams some studies are saying that you should be
+[0:52 - 0:56] taking around one gram per 10 kg of body weight so for me that would be putting me around eight
+[0:56 - 0:58] i just double scoop it and take
+[0:58 - 1:02] 10 grams if you want to actually notice any like cognitive improvements this way you need to take
+[1:02 - 1:06] upwards of 20 grams but for me i don't feel like i need that i don't have any brain fog anymore so
+[1:06 - 1:10] i don't take 20 grams of creatine i just take 10 grams and that's basically all you need
+[1:10 - 1:15] take around 5 to 10 grams of creatine monohydrate every single day at the same time so you can stay
+[1:15 - 1:19] consistent with it the timing that you take it doesn't matter just take it push to failure and
+[1:19 - 1:20] you will notice improvements
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] gener
+[0:00] ane
+[0:00] RATE
+[0:01 - 0:02] CREATINEMONOHYDRATE
+[0:03] श्र
+[0:04] wget
+[0:09] MONOTNORANE
+[0:14 - 0:17] CREATINEMONOMMD RATES
+[0:21] CREATINEMONOLMDRATE
+[0:24] ies
+[0:30] Ons
+[0:30 - 0:39] CREATINEMONOMMDRATE
+[0:34] Shane
+[0:46 - 0:47] CREATINEMONOLMDRATE
+[0:51 - 0:52] CREATINEMONO MD RATE
+[0:56] कै, 4
+[0:57 - 0:59] ChEATINE MONONOKE
+[0:58] का टी
+[1:02] ChEATINE MONOnMORANE
+[1:06] ५ जज
+[1:11] a Ss
+[1:14] 4 ye
+[1:15 - 1:17] ChEATINE MONOTMORALE
+[1:16 - 1:20] CREATINE MONOMMDRATE

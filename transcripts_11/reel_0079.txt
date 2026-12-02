@@ -1,0 +1,27 @@
+# model: ggml-large-v3
+========================================================================
+[79] https://www.instagram.com/reel/DaDXc9FNfBU/
+STATUS: OK
+DURATION: 0:31   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] you're trying to lose weight and you just can't do it just increase your steps that's literally
+[0:04 - 0:09] the simplest method to do so slightly reduce your intake increase your steps your expenditure
+[0:09 - 0:16] and you'll lose weight pretty simple and uh if you're saying that you ain't got time to get your
+[0:16 - 0:19] steps in then you're fucking lazy it's eight o'clock right now just get my steps in for the
+[0:19 - 0:26] day because slightly lower and uh i ate a bit too much in dinner so yeah let's get my steps in
+[0:26 - 0:30] fucking get your steps in just get your steps in so simple so simple
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] CWEKEN,
+[0:02] THEKEY,
+[0:07] THEKEN
+[0:09] डे 4 m re
+[0:10] aK ia
+[0:10] 10८
+[0:11] a ३५०००
+[0:11 - 0:12] THE KEY:
+[0:14] ऊँ ८
+[0:15] ७ गजल
+[0:15] ५७५

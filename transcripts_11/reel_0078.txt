@@ -1,0 +1,41 @@
+# model: ggml-large-v3
+========================================================================
+[78] https://www.instagram.com/reel/DaDaHGuN5W8/
+STATUS: OK
+DURATION: 0:40   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] can we stop normalizing rice krispie bars for pre-workout like why are we normalizing having
+[0:06 - 0:13] ultra processed highly refined sugar pre-workout you know snack bars instead of having something
+[0:13 - 0:18] that's actually like you know real like non-processed and it does the exact same if
+[0:18 - 0:24] not better this is rice cakes with honey salt and a banana this will literally give you better
+[0:24 - 0:28] results than having a rice krispie bar you can get a whole pack of rice cakes non-flavored for
+[0:28 - 0:35] like 70p here in the uk plus a banana was 16p it's so much better it's also more filling
+[0:35 - 0:40] and it's less calories and it's better and it's more natural what are you doing
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] RICE
+[0:02] sls
+[0:04] CRISPY,
+[0:04] aes
+[0:06] ae a
+[0:12] Rl BARS
+[0:12] sae
+[0:13] CRISPY BARS)
+[0:14] tay
+[0:20] fa ९५७
+[0:27] > भप2
+[0:30] iF Td
+[0:30 - 0:32] CRISPY.BARS
+[0:31] 91920 801७]
+[0:31] cia re
+[0:32] cia
+[0:34] CVern
+[0:34 - 0:35] CRISPY,
+[0:35] fey
+[0:36] er BARS:
+[0:37] RICE CRISPY BARS
+[0:39] BAI
+[0:39] vse
+[0:40] CEERISPY BARS

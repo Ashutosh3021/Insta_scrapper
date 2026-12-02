@@ -1,0 +1,186 @@
+# model: ggml-large-v3
+========================================================================
+[30] https://www.instagram.com/reel/Dcg_5OKtE8V/
+STATUS: OK
+DURATION: 1:36   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] I've been going to the gym for 11 years
+[0:01 - 0:04] and these are the things that I think make it important
+[0:04 - 0:05] and easy for you to actually stick to it
+[0:05 - 0:07] and make it a personality trait.
+[0:07 - 0:08] And the first and most important thing
+[0:08 - 0:09] is going to be actually like
+[0:09 - 0:10] how to structure it into your day.
+[0:10 - 0:12] So for most people working nine to five,
+[0:12 - 0:14] I think you should be doing morning workouts.
+[0:14 - 0:16] This is what I did and it was an absolute game changer.
+[0:16 - 0:17] I used to do evening workouts
+[0:17 - 0:19] when I actually worked a nine to five,
+[0:19 - 0:21] but honestly, it was so unenjoyable.
+[0:21 - 0:22] I never had energy.
+[0:22 - 0:24] I can never really like get into the mood
+[0:24 - 0:25] when I was in the gym.
+[0:25 - 0:26] You can't really take caffeine
+[0:26 - 0:29] or any like pre-workout stimulants because it's 6 p.m.
+[0:29 - 0:30] You can't be having pre-workout
+[0:30 - 0:32] and then go into bed four hours later.
+[0:32 - 0:33] Your sleep is going to be disrupted.
+[0:33 - 0:35] And there was obviously just so much on my mind
+[0:35 - 0:37] that I just generally could not get into the zone,
+[0:37 - 0:39] what is a very important thing for, you know,
+[0:39 - 0:40] trying to push to failure,
+[0:40 - 0:42] trying to hit PRs, you know, and actually build muscle.
+[0:42 - 0:44] Second thing is then going to be your programming
+[0:44 - 0:46] and enjoying the gym
+[0:46 - 0:47] and like enjoying the time when you're at the gym.
+[0:47 - 0:50] Your workout shouldn't really be over an hour.
+[0:50 - 0:51] If they're over an hour,
+[0:51 - 0:52] you've either got weighted volume
+[0:52 - 0:54] or you've got overlapping exercises
+[0:54 - 0:54] that you just don't need.
+[0:54 - 0:56] If you strip it back to the bare minimum
+[0:56 - 0:58] and actually only do the things that are needed,
+[0:58 - 0:59] then you're going to have a much,
+[0:59 - 1:00] more enjoyable time at the gym
+[1:00 - 1:02] because you know every set has a purpose in that workout
+[1:02 - 1:04] and it's actually getting you towards your goals.
+[1:04 - 1:06] And then for people that don't actually want to like lift,
+[1:06 - 1:07] this is where I recommend doing classes.
+[1:07 - 1:09] Going to HIIT classes and spin classes
+[1:09 - 1:11] is not going to build you as much muscle
+[1:11 - 1:13] as obviously going to the gym and actually lifting weights.
+[1:13 - 1:14] But it's all about trying to find things
+[1:14 - 1:15] that you actually enjoy.
+[1:15 - 1:16] And if you hate just lifting weights
+[1:16 - 1:18] and circular things like that,
+[1:18 - 1:19] then HIIT classes and stuff like that
+[1:19 - 1:21] might be the way for you to, you know,
+[1:21 - 1:23] build that habit of getting inside the gym.
+[1:23 - 1:24] And then you can transition
+[1:24 - 1:25] into actually trying to build muscle
+[1:25 - 1:27] once you've got that habit and that structure in your day.
+[1:27 - 1:28] If you fix them two things,
+[1:29 - 1:29] you're definitely going to be on the way
+[1:29 - 1:31] to start to, you know, build a system,
+[1:31 - 1:34] build a habit and actually then build a personality trait
+[1:34 - 1:36] and then you can do whatever you want.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:05] TOLECONSISTENT I THE CM
+[0:01] To) as SEW NTECM
+[0:01] Sas
+[0:03] ‘tie
+[0:03] wie
+[0:03] i aN
+[0:04] TOBECONSISHEN INIT EGYME
+[0:04] me I
+[0:06 - 0:07] TOBECONSISTENT INTHE GMM
+[0:08] 0) aes TONES
+[0:09] NTESM
+[0:09] CONSISTENT
+[0:10] Jie)
+[0:10 - 0:12] MOBECONSISTENTN MT EG)IN
+[0:11] TORECONSISTET IEC
+[0:12] ees
+[0:13] TOLECONSISTEN जद
+[0:14] TOBECONSISTENI 20003
+[0:14] 7 | ALE
+[0:15] गा अप iy DEEN
+[0:16] गा on SEWNTHECM
+[0:16] wit
+[0:16] - ame
+[0:17] 3८ 7
+[0:17] पका
+[0:17 - 0:19] TIOBECONSISHENIINMTE GYM
+[0:19] iis
+[0:19] Vou
+[0:20 - 0:26] TOLECONSISTENT DI THEC TM
+[0:21] yee
+[0:21] Sf z
+[0:22] ion
+[0:22] man
+[0:27] iio) SONS TOTES
+[0:27] lon
+[0:28 - 0:29] TOBECONSISTENIINITG GYM
+[0:30] fli
+[0:30] 19५:
+[0:30] lon
+[0:30 - 0:36] TOLECONSISTENT NN THE CM
+[0:31] oh é
+[0:32] man
+[0:32 - 0:34] TOBECONSISTENIINMTE GYM
+[0:33] Yes
+[0:34] Wat
+[0:35] fis
+[0:36] 4522
+[0:37] jee
+[0:37 - 0:43] TOLECONSISTENT THE GM
+[0:38] TOLECONSTS के i THE CM
+[0:40] See
+[0:40] प्र
+[0:43] — fe Siay
+[0:44] TOLECONSISTEN NMS
+[0:45] HOWMO/BECONS|STENIMINIUHEGY(NI
+[0:46 - 0:49] HOW TORE CONSISTENT THES
+[0:47] CONSISTENT
+[0:47] ३6 y
+[0:47] Wii
+[0:47] Yes
+[0:48] eat
+[0:48] iil
+[0:48 - 0:50] See
+[0:49] iy Wi
+[0:49] ion
+[0:50] TORECOIS SIE, [0108 0॥
+[0:50] me I
+[0:50] pie
+[0:51 - 0:59] TOLECONSISTENT INTHE GTM
+[0:53] SAS
+[0:53] 45 8
+[0:53] amd
+[0:55] A es
+[0:55] Sul
+[0:56] 0) es | INTHE GY
+[0:56] “4४५
+[0:56] eS aN
+[0:57] 53 4
+[1:00] || a TEN) DHE CM
+[1:01] To) oo“ TEN NTECM,
+[1:01] ia mt
+[1:02] lon
+[1:02 - 1:15] TOLECONSISTENT DN THE CM
+[1:06] क्र
+[1:06] pine
+[1:07] Oey
+[1:07] Te Ih
+[1:08] TOBECONSISHENIINT GYM
+[1:10 - 1:11] हैं
+[1:11] TIOBECONSISTENI INIT EGYME
+[1:11] Yes
+[1:15] hes,
+[1:16] hag
+[1:16 - 1:19] CONSISTENT
+[1:17] fed
+[1:20] all
+[1:20 - 1:24] TOLECONSISTENT DN THE GT
+[1:25] NAN
+[1:25] lon
+[1:25 - 1:27] TIOBECONSISTENI INIT EGYME
+[1:28] CONSISHENTIINGTEELGY
+[1:28] ८4४५५
+[1:28] ee 4
+[1:29] NAN
+[1:29] ALY
+[1:29 - 1:33] TOLECOISTEMTNTHECM
+[1:30] (CONS ISTIENITINYTEETG)N »
+[1:30] ANN
+[1:30] i at
+[1:31] ioe
+[1:31] के F
+[1:32] png 4
+[1:33] ALE
+[1:34 - 1:35] TOBECONSISTENIINITEGYME a
+[1:35] puis
+[1:35] Ks, S

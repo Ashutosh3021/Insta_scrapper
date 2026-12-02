@@ -1,0 +1,23 @@
+# model: ggml-large-v3
+========================================================================
+[62] https://www.instagram.com/reel/Daiogn3tt-M/
+STATUS: OK
+DURATION: 0:37   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] why do i recommend getting shredded before going into a bulk when you're a lower body fat percentage
+[0:05 - 0:09] and you do this in the correct way i.e learning how to utilize the carbs learning how to actually
+[0:09 - 0:13] program a deficit properly your insulin sensitivity is going to be higher this
+[0:13 - 0:18] basically means that your body is more efficient at actually utilizing the nutrients that you give
+[0:18 - 0:22] it in the first place and less likely to actually use the food that you consume as fat stores so
+[0:22 - 0:27] this means when you actually transition into a bulk and i.e a calorie surplus this means that
+[0:27 - 0:32] your body is more likely to actually utilize the carbohydrates you give it for muscle building
+[0:32 - 0:37] repairs and for energy and for muscle glycogen everything like that rather than storing it as fat
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] SHRED PERO E SURPLUS
+[0:01] Sil
+[0:05 - 0:29] SHREI
+[0:13] अल ली
+[0:37] SHREI

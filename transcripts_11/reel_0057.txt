@@ -1,0 +1,114 @@
+# model: ggml-large-v3
+========================================================================
+[57] https://www.instagram.com/reel/Danpntxt8gz/
+STATUS: OK
+DURATION: 1:13   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Okay, so you actually want to lose some weight this summer.
+[0:02 - 0:04] It's the simple method on how to do so.
+[0:04 - 0:05] So number one is going to be working out
+[0:05 - 0:06] your maintenance calories.
+[0:06 - 0:07] So to do this simply,
+[0:07 - 0:09] just go onto TDE calculator online
+[0:09 - 0:11] and underestimate your expenditure.
+[0:11 - 0:14] This will just give you a bit more of a forgiving value
+[0:14 - 0:15] to actually work towards.
+[0:15 - 0:16] Number two is then going to be actually testing
+[0:16 - 0:17] this maintenance calories.
+[0:17 - 0:19] So test this for two weeks
+[0:19 - 0:20] and see how your weight actually responds.
+[0:20 - 0:22] So number three is now going to be actually going
+[0:22 - 0:23] into a deficit.
+[0:23 - 0:25] So this is a 200 to 300 calorie deficit,
+[0:25 - 0:27] as well as increasing your expenditure on your steps.
+[0:27 - 0:29] So the easiest way to do this
+[0:29 - 0:30] is at the end of your gym sessions,
+[0:30 - 0:32] just add an extra two kilometers of walking
+[0:32 - 0:34] on an incline treadmill at a low incline.
+[0:34 - 0:35] Number four is going to be maintaining it.
+[0:35 - 0:37] If you stagnate for two weeks, don't worry.
+[0:37 - 0:38] It's not the worst thing in the world.
+[0:38 - 0:39] This is pretty common.
+[0:39 - 0:42] Just go into a further 100 to 200 calorie deficit.
+[0:42 - 0:43] And again, increase your expenditure.
+[0:43 - 0:46] But you realistically do not want to be going any more
+[0:46 - 0:48] than, you know, like 700 calories into a deficit
+[0:48 - 0:50] because that's just not going to give you the results
+[0:50 - 0:51] and make it actually sustainable.
+[0:51 - 0:53] Number five is actually probably going to be
+[0:53 - 0:54] the optimization of your macros.
+[0:54 - 0:56] So for this, you just want to be making sure
+[0:56 - 0:57] that you're optimizing all your carbs
+[0:57 - 0:58] and like eating,
+[0:58 - 1:00] eating all your carbs around your workout.
+[1:00 - 1:01] So pre and post workout
+[1:01 - 1:03] is when your body is most sensitive
+[1:03 - 1:04] to carbohydrates and insulin.
+[1:04 - 1:06] So this is like the one tip I can kind of give you
+[1:06 - 1:08] to make sure that you're actually feeling energized
+[1:08 - 1:09] in the gym and you can actually still progress
+[1:09 - 1:10] even when in a deficit.
+[1:10 - 1:12] And if you do all them five things,
+[1:12 - 1:13] you're probably going to be in a pretty good space.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01 - 0:04] OSIEP WEleh LOSS
+[0:03] Ete
+[0:03] $ ९९३
+[0:03] 1 इह
+[0:05] OSIEP Ween Lo a
+[0:06] OSTEP WAG LOSS
+[0:08] OSIEP LOSS
+[0:10] # 4५3
+[0:11] OSTEP WEleh LOSS
+[0:12] 6 OSS
+[0:13] OSTEP MAE LOSS
+[0:14] woe Sa.
+[0:16] ee -f
+[0:16 - 0:17] OSIEP LOSS
+[0:17] Ly OM
+[0:18] ei 5
+[0:20] OSTEP MAE LOSS
+[0:20] ॥ के ७ ६
+[0:21] OSIEP U
+[0:22] SISTERNEIGIMUOSS
+[0:23 - 0:24] OSTEP Ween LOSS
+[0:26] SISTERNEIGIMUOSS
+[0:27] व? LOSS
+[0:31] OSTEP WAHT LOSS
+[0:32] OSTEPWEEH!
+[0:33] Cae
+[0:34 - 0:36] 6 LOSS
+[0:35] OSTEP MAE LOSS
+[0:37] क्र
+[0:37 - 0:38] SISTERNEIGTMUOSS
+[0:39] cer |
+[0:41] OSIEP Ween LOSS
+[0:42] OSTEP WAG LOSS
+[0:42] bss
+[0:43 - 0:45] 6 LOSS
+[0:46] OSIEP Mele LOSS
+[0:46] ४ रे
+[0:46] ner |
+[0:47] OSTEP WAG LOSS
+[0:48] OSTEP WH!
+[0:48] ‘eS पे
+[0:50 - 0:51] OSTEP MAE LOSS
+[0:52] SISTERNEIGTMUOSS
+[0:53] SAPS
+[0:55] ios:
+[0:57] SISTERNEIGTMUOSS
+[0:57] jor
+[0:59] हैः
+[0:59] ent
+[0:59 - 1:00] 6 KOSS
+[1:01] OSIEP Ween LOSS
+[1:04] cat
+[1:08] OSIEP LOSS
+[1:08] Ne का
+[1:09] bas
+[1:11] ISTERWEIGIHT
+[1:12] OSTEP WAH!
+[1:13] HOSTER MAE LOSS

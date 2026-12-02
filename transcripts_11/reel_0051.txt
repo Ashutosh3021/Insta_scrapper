@@ -1,0 +1,45 @@
+# model: ggml-large-v3
+========================================================================
+[51] https://www.instagram.com/reel/DaxrTDLNRw-/
+STATUS: OK
+DURATION: 0:28   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] How to get shredded in 30 seconds.
+[0:01 - 0:04] Work out your maintenance, 200 to 300 calorie deficit,
+[0:04 - 0:08] 10K minimum steps, 0.35 times the body weight in pounds
+[0:08 - 0:11] for fats, 0.85 for your protein and the rest carbs.
+[0:11 - 0:14] Carbs should come from potatoes, rice, bananas, honey.
+[0:14 - 0:16] A good 50% of your carbs should be focused
+[0:16 - 0:18] around your workouts of pre and post.
+[0:18 - 0:21] Your fat should come from eggs, avocado, meat or fish,
+[0:21 - 0:24] whole food meals only, no snacking whatsoever.
+[0:24 - 0:26] Train every single muscle group twice a week
+[0:26 - 0:28] and hit the gym at least five days a week.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] FAN
+[0:01] RITION IN'30'SEEO
+[0:01] tur
+[0:02] say
+[0:04] cae ४
+[0:04] श्र
+[0:08] २३२:
+[0:08] Barmy
+[0:08] Not
+[0:09] pow
+[0:10] key
+[0:11] poe
+[0:12] War. (
+[0:13] gob _
+[0:15] ioe?
+[0:16] go 4,
+[0:18] Net
+[0:18] gee 4.
+[0:18] it mc
+[0:22] pee
+[0:24] it mac
+[0:25] nay
+[0:27] se f
+[0:28] it cy

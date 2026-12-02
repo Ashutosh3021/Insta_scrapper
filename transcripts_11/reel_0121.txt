@@ -1,0 +1,32 @@
+# model: ggml-large-v3
+========================================================================
+[121] https://www.instagram.com/reel/DY5DH_StQh9/
+STATUS: OK
+DURATION: 0:54   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] how to look vascular in the gym all right number one if you're not low enough body fat percentage
+[0:05 - 0:11] you're not going to be able to see your veins simple as so aim for like sub 12 body fat and
+[0:11 - 0:15] you'll be there number two is then going to be your muscle glycogen you need to be topping up
+[0:15 - 0:21] your muscle glycogen before your workout so having things like rice cakes banana honey salt all of
+[0:21 - 0:25] this about 30 minutes to 60 minutes before your workout you're going to make your muscles look
+[0:25 - 0:29] more full three is going to be then actually working out the correct muscle groups if you're
+[0:29 - 0:33] not working out correctly you're not actually going to be able to draw the water and the blood
+[0:33 - 0:37] into the muscle in the first place and make it look more pumped and then before is supplementation
+[0:37 - 0:43] so things like creatine to draw more water into the muscle you've got citrulline malate beta alanine
+[0:43 - 0:48] oxidizers like you know beetroot juice lemon salt hydration all of these things are going to make
+[0:48 - 0:53] your veins pop that little bit more so if you master all four of these then you're going to
+[0:53 - 0:54] look more vascular in the gym
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:53] VASCULARITY 101 4
+[0:04 - 0:06] 1) LOW BODY FAT %
+[0:12 - 0:14] 2) CARBS
+[0:14] os oo
+[0:27 - 0:29] 3) PROGRAMMING
+[0:36] ---+ःफात्त
+[0:36 - 0:38] 4) SUPPLEMENTS:
+[0:37] 4) suPeLenenrs
+[0:52] जजों है|
+[0:53] —_ Tat

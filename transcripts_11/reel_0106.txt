@@ -1,0 +1,38 @@
+# model: ggml-large-v3
+========================================================================
+[106] https://www.instagram.com/reel/DZc3FNCNMFk/
+STATUS: OK
+DURATION: 0:56   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] what is the best way to stay consistent within the gym this is by creating a structure and a
+[0:05 - 0:09] schedule that actually works and fits around your lifestyle so for most people working a nine-to-five
+[0:09 - 0:13] i'm going to recommend morning workouts and why is this morning workouts allow you to get your
+[0:13 - 0:18] workout done before you obviously get to work this means there is literally nothing to stop
+[0:18 - 0:22] you throughout your entire day when i used to go to gym after work the amount of times i actually
+[0:22 - 0:26] just turned up to the gym i still got it done but it was the worst fucking workout ever the major
+[0:26 - 0:31] change in my physique was actually when i started doing morning workouts there's just no mental
+[0:31 - 0:36] fatigue when i used to go after work the entire day basically could have written off my workout
+[0:36 - 0:39] like it could have put me in a really bad headspace where i didn't want to be and i just didn't want
+[0:39 - 0:44] to be at the gym so this is why morning workouts are going to be more beneficial however if your
+[0:44 - 0:47] structure doesn't allow morning workouts then yeah afternoon workouts are going to have to be
+[0:47 - 0:52] where you do it but you need to make it so frictionless that it's so easy for you to keep
+[0:52 - 0:56] repetitive because if there is friction you're going to find a reason not to do it
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:02 - 0:29] = CONSISTENCY
+[0:03] CVMCONSISHENGY
+[0:09] CMCONSISHENGY
+[0:11] ove
+[0:15] जरूरी
+[0:21] ब्रा
+[0:23] CMCONSISUENGY
+[0:28] CMCONSISUENGY
+[0:30] GYMIGONSISHENGY
+[0:31] fea
+[0:31 - 0:51] CMCONSISUENGY
+[0:52 - 0:53] GYMICONSISTIENCY)
+[0:53] ह्रः
+[0:54] GMMIGCNSISHENGY
+[0:55] CMCONSISUENCY

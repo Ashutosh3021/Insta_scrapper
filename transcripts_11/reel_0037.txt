@@ -1,0 +1,34 @@
+# model: ggml-large-v3
+========================================================================
+[37] https://www.instagram.com/reel/DbQ__T5Nzke/
+STATUS: OK
+DURATION: 0:26   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] just came back from a run in the heat as you can see i'm sweating a lot number one thing
+[0:06 - 0:13] get your electrolytes on asap rehydrate restore out your salts electrolyte balance
+[0:13 - 0:19] this is only really needed when you're sweating like this now get some calves on
+[0:19 - 0:25] i can now i don't run and this is why i don't run look at this jesus christ
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:17] CONUWATIMEWUAGIIUAUWYINEEDIELECTIRONIES)
+[0:03] Ne x
+[0:07] and
+[0:11] AIMEWACTUAULY NEEDIEVECTROLYIES,
+[0:11] JOrTARGYH
+[0:12] ्त्त
+[0:14] IMEUACTUAUN/NEEDIEVECTRONTES
+[0:18] के ay
+[0:19] CONWATIMEUIACHU)
+[0:19] NEED
+[0:19] CHROINIES)
+[0:20] auIME U ACTUALLY,
+[0:20] EDJEVEGIROLIES)
+[0:20] प्र |
+[0:20] 8,०00
+[0:21 - 0:23] CHU TMEV ACTUALLY NEED ELECTRIOMNTES
+[0:22] र्शं
+[0:23] olf
+[0:24] AIMEUACTUAUN/NEEDIEVECTRONTES
+[0:24] ah 4

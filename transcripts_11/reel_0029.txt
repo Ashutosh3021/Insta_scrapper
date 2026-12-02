@@ -1,0 +1,58 @@
+# model: ggml-large-v3
+========================================================================
+[29] https://www.instagram.com/reel/Dc9Kdi-tsmX/
+STATUS: OK
+DURATION: 0:42   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] Stop being in the gym for hours every single time. I've just finished a leg session in under an hour
+[0:05 - 0:10] and this was a very good quad session. I hit new pbs on pretty much every exercise. This is what
+[0:10 - 0:14] I'm trying to get across to people. You do not need to be in the gym for hours chasing fatigue
+[0:14 - 0:19] because fatigue is not what builds muscle. You just need to be creating as much mechanical tension
+[0:19 - 0:24] as possible whilst keeping the volume at a minimum to create that muscle growth because once again
+[0:24 - 0:28] fatigue is not what drives muscle and that is not what you should be chasing in the gym. Try and
+[0:28 - 0:32] create this mechanical tension and this muscle stimulus frequently throughout the week. Small
+[0:32 - 0:37] blips rather than one massive go and you're going to produce better results than just absolutely
+[0:37 - 0:41] blasting your muscle and actually creating much more mechanical damage rather than mechanical
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 417५
+[0:00 - 0:20] WHAT YOU SHOU
+[0:00 - 0:42] CHASE IN THR GYM
+[0:01 - 0:03] A ite
+[0:02] ८176
+[0:04] pike
+[0:05] Ade
+[0:07] शिक्षा
+[0:07] A 7५
+[0:09] / 17५
+[0:11 - 0:15] A ite
+[0:12] WHAT YOU ५2१
+[0:12] Aire
+[0:14] WHAT YOU wall
+[0:14] बुआ
+[0:17] ८17५
+[0:18] pars
+[0:19] A ४५
+[0:20] A ite
+[0:21] WHAT YOU SHOUL!
+[0:21] “166
+[0:22] WHAT YOU ५३१
+[0:22] / 17५
+[0:23 - 0:25] WHAT YOU an
+[0:26] AVA
+[0:26 - 0:28] WHAT YOUSHOUL
+[0:28 - 0:30] A ite
+[0:29 - 0:42] WHAT YOU aN
+[0:31] h Te
+[0:32] (क्र
+[0:33] GOA
+[0:33 - 0:34] 417५
+[0:34] WHAT YOU SHOU
+[0:34] Yaad
+[0:35] J ike
+[0:36 - 0:38] Ate
+[0:37] J ite
+[0:41] 417५
+[0:42] Jske

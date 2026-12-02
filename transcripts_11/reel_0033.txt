@@ -1,0 +1,56 @@
+# model: ggml-large-v3
+========================================================================
+[33] https://www.instagram.com/reel/DblqOlSNKrt/
+STATUS: OK
+DURATION: 0:49   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] I don't know how many times I need to say this,
+[0:01 - 0:04] but the point of being in a surplus is not to gain weight,
+[0:04 - 0:05] it's to have enough energy
+[0:05 - 0:07] to progressively overload the muscle
+[0:07 - 0:10] because that is the only driver of muscle growth.
+[0:10 - 0:13] Every single week that I check on my clients in a bulk,
+[0:13 - 0:15] I'm not looking at the weight gain,
+[0:15 - 0:17] I'm looking at the progression within the gym.
+[0:17 - 0:20] I then look secondary at the weight gain
+[0:20 - 0:21] to see if it's in a good range.
+[0:21 - 0:25] If we're gaining like 0.5 kg of weight per week,
+[0:25 - 0:26] I'm gonna be lowering the calories
+[0:26 - 0:29] because we do not need that amount of weight gain per week.
+[0:29 - 0:30] You know, that's just gonna be fat.
+[0:30 - 0:32] You cannot build muscle that quick.
+[0:32 - 0:34] So the point of being in a surplus
+[0:34 - 0:36] is just to allow your body
+[0:36 - 0:38] and give it basically excess energy
+[0:38 - 0:39] so that it can build the muscle
+[0:39 - 0:41] and actually push hard enough in the gym
+[0:41 - 0:42] to progressively overload the muscle,
+[0:42 - 0:44] what again is the only driver of muscle growth.
+[0:44 - 0:45] That is how you bulk
+[0:45 - 0:47] and that is how you actually do a successful bulk
+[0:47 - 0:48] rather than being a fat fuck.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:03] TRACKING
+[0:02 - 0:24] STOP TRACKING) THE SCALES)
+[0:06] "Tod
+[0:09] PO a
+[0:09] बल्कि
+[0:10] <om FS
+[0:12] है ४
+[0:12] f ९७७2०
+[0:13] tay
+[0:17] f tape’
+[0:20] Fos
+[0:25] $ 354
+[0:25 - 0:34] TRACKING)
+[0:29] Vie
+[0:34] सके
+[0:35 - 0:48] STOPTRACKINGTHEISCALES
+[0:40] TRACKING)
+[0:41] Sain
+[0:42] vey
+[0:44] Yap
+[0:48] पका

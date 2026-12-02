@@ -1,0 +1,57 @@
+# model: ggml-large-v3
+========================================================================
+[28] https://www.instagram.com/reel/Dd1f-7ctjcm/
+STATUS: OK
+DURATION: 0:43   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] And you just kind of want to get to that point where your programming is so perfect that you can push really fucking hard, progress every single session.
+[0:05 - 0:10] But by the next session that you're going to be hitting, you're fully recovered and you can again progress.
+[0:10 - 0:17] Because if you're introducing fatigue into the next working session, you're not going to be able to progressively overload the muscle because you've still got fatigue from the last working session.
+[0:17 - 0:20] And increasing mechanical tension over time is what builds muscle.
+[0:20 - 0:27] Alright, so that is a rundown of what is probably the result of why you're not fucking getting the results that you really want to.
+[0:27 - 0:30] And what you need to be doing if you want to change and actually get the results.
+[0:30 - 0:36] If you're interested, Dojo, their link is in my bio on YouTube or in my Instagram.
+[0:36 - 0:43] Check it out, full different workouts, we've got programs for PPL, Arnold, Apolloa, we've also got some hybrid programs in there as well.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Samael
+[0:00 - 0:01] FOR wus
+[0:00 - 0:01] CLE GROWTH
+[0:00 - 0:14] MES,
+[0:00 - 0:42] FINDING YOUR PERFECT VOLUME
+[0:01] ott
+[0:02 - 0:42] FOR MUSCLE GROWTH
+[0:04] owt
+[0:04] MEE.
+[0:05] Sanne
+[0:06] samme
+[0:07] MEE.
+[0:09] कि y
+[0:09] samme
+[0:10] oath ¥
+[0:12] at v
+[0:13] EES
+[0:14] हि v
+[0:16] oat Vv
+[0:17] AES,
+[0:19] FORMUS
+[0:19] CLE GROWTH
+[0:20 - 0:22] MEE.
+[0:22] sama
+[0:23] -हैं
+[0:23] मलिक,
+[0:24 - 0:26] MES.
+[0:27] MEE.
+[0:29] MES,
+[0:30 - 0:31] MEE.
+[0:31] owt
+[0:32 - 0:39] MES.
+[0:33] MBE.
+[0:35] = ae v
+[0:35] niall
+[0:36] omens
+[0:38] aniensll
+[0:39] aie
+[0:42] -*हैं

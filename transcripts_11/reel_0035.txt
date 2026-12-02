@@ -1,0 +1,42 @@
+# model: ggml-large-v3
+========================================================================
+[35] https://www.instagram.com/reel/DbV4mxZtAIC/
+STATUS: OK
+DURATION: 1:00   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] you're probably not pushing yourself hard enough in the gym to actually get the results and this
+[0:03 - 0:07] is probably the most common thing that i'll see with any of my clients they understand the general
+[0:07 - 0:11] principles of pushing to failure but they don't actually know how to like select a weight so a
+[0:11 - 0:15] good thing that i like to explain to all my clients is when you pick up that weight and you do that
+[0:15 - 0:20] first rep you should be like this is heavy i don't know how i'm going to get 10 reps out of this
+[0:20 - 0:25] that is a good marker straight away the next is then going to be the rep range you realistically
+[0:25 - 0:30] want to be getting at least five easy ish reps done then from rep five onwards this is where
+[0:30 - 0:34] obviously is going to get challenging and realistically i think the best rep range for
+[0:34 - 0:38] most people is going to be between you know eight to twelve reps if you're failing on these and
+[0:38 - 0:43] actually failing that is going to be a very good telltale of a rep range to actually build muscle
+[0:43 - 0:47] going too low let's say like five six reps you're probably not doing very good reps in the first
+[0:47 - 0:52] place then going too high you're probably going to get too much lactic acid build-up and it just
+[0:52 - 0:55] takes too long to actually get to that point of failure so that perfect
+[0:55 - 0:55] rep range is going to be the best rep range for most people it's going to be between you know
+[0:55 - 0:59] range for me and most of my clients it's going to be 8 to 12 is a pretty sweet spot
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:10] OW MOIGAUGE GES)
+[0:01] (11९
+[0:04] caf
+[0:08] Ces
+[0:10] है 4
+[0:11] yay
+[0:11 - 0:13] RANGES
+[0:14 - 0:26] OW MOIGAUGE GES)
+[0:27 - 0:28] RANGES
+[0:29 - 0:31] LOW MOIGAUGE GES)
+[0:32 - 0:35] RANGES
+[0:36 - 0:39] LOW MOIGAUG EY GES)
+[0:38] RANGES
+[0:41 - 0:43] RANGES
+[0:44 - 0:59] HOW MOIGAUGE GES)
+[0:52] eee
+[0:57] RANGES

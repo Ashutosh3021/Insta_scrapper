@@ -1,0 +1,51 @@
+# model: ggml-large-v3
+========================================================================
+[96] https://www.instagram.com/reel/DZpvqs1MbD9/
+STATUS: OK
+DURATION: 0:36   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] most supplements actually need to be consumed with a fatty meal or they're going to be totally
+[0:04 - 0:07] useless some of the most important supplements for your general health and well-being are going to
+[0:07 - 0:13] be your omegas and your vitamin d3 plus k2 these need to be consumed with a fatty meal or they're
+[0:13 - 0:16] not going to be absorbed by your body and you're basically just throwing money down the drain i
+[0:16 - 0:21] basically just consume these with my fattiest meal of the day what's going to mainly be my eggs and
+[0:21 - 0:25] avocado this basically just means that they can actually be absorbed and utilized by my body if
+[0:25 - 0:29] you didn't know the importance omegas are very important for inflammation reduction and muscle
+[0:29 - 0:34] building going forward and then vitamin d3 plus k2 is very important for hormone regulation so
+[0:34 - 0:36] just make sure you're having these with fats or they're going to be totally useless
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] tet
+[0:01] OW TO Ti
+[0:01] LEMENITS)
+[0:01] ous
+[0:03 - 0:04] Ama
+[0:03 - 0:06] TOW OAKES URRUEMENTS)
+[0:04] cio
+[0:05] (igh
+[0:05 - 0:09] LOM TO WANE SUPPUEMENIS
+[0:07] करे
+[0:09] Sas
+[0:10 - 0:31] THON OAKES URRUEMENTS)
+[0:11] ses)
+[0:11] Lom
+[0:11] कक जय
+[0:11] न््व्क
+[0:11 - 0:12] tomo
+[0:13] 1030
+[0:14] ee at
+[0:14] 03M
+[0:18] SURRUEMENTS)
+[0:19] temo
+[0:20] 3०४0
+[0:21] fam,
+[0:21] Fes
+[0:25] 03N0
+[0:26] REZ
+[0:28] aes)
+[0:32] Ext
+[0:33] हद पैशीीकिी
+[0:34] SUPPLEMENTS
+[0:35 - 0:36] 230

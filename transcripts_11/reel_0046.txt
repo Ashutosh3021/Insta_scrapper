@@ -1,0 +1,58 @@
+# model: ggml-large-v3
+========================================================================
+[46] https://www.instagram.com/reel/Da4j08vtbDC/
+STATUS: OK
+DURATION: 0:40   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] So you want to be vascular and have great pumps.
+[0:02 - 0:05] You are going to want to hydrate very well before the gym.
+[0:05 - 0:06] This is probably a good liter of water
+[0:06 - 0:08] before you even step foot in the gym.
+[0:08 - 0:10] You're also then going to want some quick acting carbs
+[0:10 - 0:13] to fuel your workouts and actually give you a good pump.
+[0:13 - 0:15] So this is anything like rice cakes, cream of rice,
+[0:15 - 0:18] banana, honey, salt, cinnamon,
+[0:18 - 0:20] anything like this is actually going to be very beneficial
+[0:20 - 0:22] to actually make your muscles look really full
+[0:22 - 0:23] during your workout.
+[0:23 - 0:25] And the final thing is going to be like pre-workout.
+[0:25 - 0:26] So this is basically going to be anything
+[0:26 - 0:28] with citrulline malate, you know, six to eight grams.
+[0:28 - 0:29] It's going to give you a very good pump
+[0:29 - 0:31] and anything with beetroot juice
+[0:31 - 0:32] or like black peck bear extract.
+[0:32 - 0:34] This is all like things to make you look more vascular
+[0:34 - 0:36] and make your veins pop that little bit more.
+[0:36 - 0:37] But probably the most important thing,
+[0:37 - 0:39] you need to be actually lean enough
+[0:39 - 0:40] to see your pumps in the first place.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] tae
+[0:02] 00881 1 ८
+[0:03] ane
+[0:04] (8 98
+[0:05] aA A
+[0:07] ote)
+[0:09] Bea)
+[0:10] ate
+[0:11] oe, i
+[0:16] ९३४
+[0:16] हि 2
+[0:19] tee
+[0:20] it mec
+[0:21] kes
+[0:22] a4 al
+[0:24] 20३
+[0:26] whe
+[0:27] (बिल
+[0:30] fais
+[0:31] oy, ५
+[0:34] किट
+[0:35] mmc
+[0:36] gall
+[0:39] asl
+[0:39] von
+[0:40] ay ५

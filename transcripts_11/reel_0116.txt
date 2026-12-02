@@ -1,0 +1,65 @@
+# model: ggml-large-v3
+========================================================================
+[116] https://www.instagram.com/reel/DZGGyZItmsQ/
+STATUS: OK
+DURATION: 1:02   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] If you are lost in the gym, the number one thing is to pick a direction, you know. So are you going
+[0:05 - 0:09] to cut? Are you going to bulk? I'm going to say for 80% of the people, you should be jumping into
+[0:09 - 0:13] a cut. You should never really be staying in a maintenance phase. A maintenance phase is only
+[0:13 - 0:19] there so that you can let your metabolism really catch up. So you should be in either a cut or a
+[0:19 - 0:23] bulk. That is it. And I recommend for most people, if you're skinny fat, or if you don't really know
+[0:23 - 0:28] where you are, you know, physique wise or body fat wise, I'd always just jump into a cut and try
+[0:28 - 0:33] and get, you know, 10 to 12% body fat. Then I jump into a maintenance. And then once you're in a
+[0:33 - 0:39] maintenance, then you can slightly go into a surplus. And I think the way that that works is
+[0:39 - 0:45] it teaches you the necessity and the essentials of carbohydrates. Because if you're in a bulk,
+[0:45 - 0:50] you know, you've got excess energy, you need to make sure you are utilising every single one of
+[0:50 - 0:55] the additional calories within the gym. So you are pushing absolutely every set to failure,
+[0:55 - 0:57] you've got a slightly increased volume. And
+[0:57 - 1:01] I think you need to learn how to live in a deficit before you can jump into a bulk.
+[1:01 - 1:02] And that's just my personal opinion.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] SHOULD)
+[0:01] SHOULD BULK?)
+[0:02] SHOULD YOU CUTOR BULK?
+[0:03] 3 yo
+[0:03] RIBULK
+[0:04 - 0:05] लय YOUICUT OR|BULK?)
+[0:06] SHOULD YOU CUT OR BULK?
+[0:06] ry y
+[0:07 - 0:08] SHOULD BULK?)
+[0:09] SHO
+[0:09] 118
+[0:09] चैक
+[0:10] SHOULD
+[0:11 - 0:22] SHOULD YOU CUT OR BULK?
+[0:16] a और
+[0:23] 2. YOUCUNORIBULK?)
+[0:24] SOUL) 1110
+[0:25] 4 ही
+[0:25 - 0:37] SHOULD) BULK?)
+[0:31] Bel
+[0:31] 1 ही,
+[0:33] SHOULD
+[0:36 - 0:38] SHOULD UI
+[0:39 - 0:46] SHOULD YOU CUT OR BULK?
+[0:45] hot
+[0:47] SHOULD) BULK?)
+[0:47] Lift a
+[0:48 - 0:52] a YOUICUT OR|BULK?)
+[0:49] SHOULD
+[0:49] yp 1
+[0:52] का ५#&2
+[0:53 - 0:54] SHOULD
+[0:55] a: YOUICUT OR}
+[0:55] iad
+[0:56] 11180
+[0:56 - 0:58] ny YOUICUT,
+[0:57] SHOULD)
+[0:58] 110
+[0:59] ne 5s
+[0:59 - 1:00] ‘2: YOUICUTORIBULK?)
+[1:01 - 1:02] 2 YOU CUT ORIBULK?)

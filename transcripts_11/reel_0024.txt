@@ -1,0 +1,59 @@
+# model: ggml-large-v3
+========================================================================
+[24] https://www.instagram.com/reel/Dd7Ol6VtC2V/
+STATUS: OK
+DURATION: 0:38   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] if you hit a plateau or whatever i'm going to do a longer video on this this just tells you that
+[0:03 - 0:06] you need to improve something you need to learn something new you need to change something up
+[0:06 - 0:10] it's not like you've hit your natural limit holy fuck i've i've been training for 11 nearly
+[0:10 - 0:16] fucking 12 years now i've still not even hit my natural limit simply just you need to learn you
+[0:16 - 0:20] need to either change up your workouts jump on an app get a coach but you can obviously just keep
+[0:20 - 0:26] learning you utilize ai like ai is great it's not good for workouts ai is actually terrible for
+[0:26 - 0:30] workouts but it's really good for like learning joint actions learning different movements
+[0:30 - 0:33] learning different exercises and stuff then you can start to build your own workouts because
+[0:33 - 0:38] generally ai's workouts are complete garbage like so bad
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] prreen
+[0:00 - 0:37] Hitting Plateaus
+[0:01] MES.
+[0:02] erent
+[0:04] ४41 ata
+[0:04 - 0:06] हैं
+[0:05] ४0७ ea
+[0:07] a et
+[0:09 - 0:12] हैं
+[0:10 - 0:12] eet
+[0:12] onl
+[0:14] rie
+[0:14 - 0:20] MES.
+[0:17] WV q
+[0:18] at 7
+[0:19] aoe
+[0:20 - 0:23] mnie
+[0:21] pre te
+[0:21] rest ot.
+[0:23 - 0:24] MES.
+[0:24] ४00७७:
+[0:25] /४७॥७७८
+[0:26] Pree
+[0:26] MTD,
+[0:27] ४७0७-८०
+[0:28 - 0:30] MES.
+[0:29] rere
+[0:30] ook
+[0:30 - 0:32] Perr
+[0:30 - 0:32] Tae
+[0:31] aoe
+[0:31] LEED.
+[0:32] are
+[0:33] rere
+[0:33 - 0:37] MES.
+[0:34] कुल्फ्टपए्लााओरक
+[0:35] premrees
+[0:35] ready
+[0:36] ood
+[0:37] aie

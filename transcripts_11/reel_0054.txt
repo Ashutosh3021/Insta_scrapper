@@ -1,0 +1,110 @@
+# model: ggml-large-v3
+========================================================================
+[54] https://www.instagram.com/reel/DavKfsxto1D/
+STATUS: OK
+DURATION: 1:22   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] All right, so you want to grow some size into your legs.
+[0:02 - 0:04] Disclaimer, my legs are not my best part of my body.
+[0:04 - 0:06] They're probably still one of my weaker parts,
+[0:06 - 0:08] but I've definitely added substantial amount of size
+[0:08 - 0:10] into my quads and to my legs in general
+[0:10 - 0:12] over the last year since changing these few things.
+[0:12 - 0:15] Number one is moving away from barbell squats.
+[0:15 - 0:16] Don't shoot me.
+[0:16 - 0:17] Barbell squats are a great movement.
+[0:17 - 0:18] They're so good for your health,
+[0:18 - 0:20] but the thing is they don't build size
+[0:20 - 0:22] where they don't allow you to push to failure
+[0:22 - 0:23] on your legs, unfortunately.
+[0:23 - 0:24] This is where things like, you know,
+[0:24 - 0:26] your form and your lower back
+[0:26 - 0:27] are actually going to limit you first
+[0:27 - 0:29] before your muscles actually get to failure.
+[0:29 - 0:31] This is where swapping it for like a hack squat
+[0:31 - 0:33] or pendulum squat is going to be more beneficial
+[0:33 - 0:35] when you're trying to build size,
+[0:35 - 0:36] you know, size into your legs.
+[0:36 - 0:38] Number two is actually lifting
+[0:38 - 0:40] with like volume and intensity.
+[0:40 - 0:41] Legs and abs are one of them things
+[0:41 - 0:43] that it's more of like a mental limitation
+[0:43 - 0:43] that you put on yourself.
+[0:43 - 0:45] This is something that I see with all my clients.
+[0:45 - 0:46] They send me over like form videos
+[0:46 - 0:49] of them doing their leg presses and their squats and stuff.
+[0:49 - 0:51] And they definitely have like four or five more reps
+[0:51 - 0:53] and you can push your legs a lot harder
+[0:53 - 0:54] than you actually think you can.
+[0:54 - 0:56] So the final part that really helps
+[0:56 - 0:58] is doing like pre-exhaustion exercises.
+[0:58 - 0:58] So these are like,
+[0:59 - 1:00] leg extensions on my quad focus day
+[1:00 - 1:02] and then abductors or leg curls
+[1:02 - 1:05] on my like glute or posterior type days.
+[1:05 - 1:06] I don't know the exact science
+[1:06 - 1:07] behind like the benefit of this,
+[1:07 - 1:09] but it literally works a treat.
+[1:09 - 1:12] Your quads are going to be that little bit more exhausted
+[1:12 - 1:14] so it's actually easier to push them to failure
+[1:14 - 1:16] when doing hack squat, pendulum and things like that.
+[1:16 - 1:17] And it's definitely contributed
+[1:17 - 1:18] to a huge amount of growth in my quads.
+[1:18 - 1:20] If you implement these things,
+[1:20 - 1:21] you will definitely will see
+[1:21 - 1:22] an increase in size in your legs.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:01] TO'GROW YOUR
+[0:01] हैः
+[0:02] onl
+[0:02 - 0:05] CROW YOUR
+[0:04] adv
+[0:08 - 0:11] CHOW VOUR
+[0:10 - 0:16] CROW YOUR
+[0:11] है अर
+[0:15] CHOW VOUR
+[0:18 - 0:19] CHOW VOUR
+[0:20 - 0:38] CROW YOUR
+[0:21] हि 4
+[0:25] हैः
+[0:25] Toll
+[0:26] क्र
+[0:28] है फल
+[0:31] ave)
+[0:32] न 912
+[0:32] Fe Fy
+[0:34] CHOW VOUR
+[0:39] लन्ड 5
+[0:40 - 0:44] CHOW VOUR
+[0:42] . + Tar
+[0:45] Eb है.
+[0:45] क्र
+[0:45 - 0:50] CROW YOUR
+[0:47] है की
+[0:48] 4d 7,
+[0:48] 4 La
+[0:48] t= चर
+[0:51] है 2९
+[0:51 - 0:58] CHOW VOUR
+[0:54] CRON VOUR
+[0:55] क्र
+[0:56] रहे
+[0:56] aes
+[0:57] प्र
+[0:57] है पु
+[0:57 - 1:08] CROW YOUR
+[0:59] हनन
+[1:02] ee ९
+[1:03] iid
+[1:06] श्र
+[1:09] हें
+[1:10] CHOW VOUR
+[1:11 - 1:15] CROW YOUR
+[1:12] e te
+[1:16 - 1:17] GROWMOUR
+[1:17] iS ६. के
+[1:18 - 1:22] CROW YOUR}
+[1:19] age |

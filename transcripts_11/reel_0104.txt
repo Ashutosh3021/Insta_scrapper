@@ -1,0 +1,41 @@
+# model: ggml-large-v3
+========================================================================
+[104] https://www.instagram.com/reel/DZfNGtct7yf/
+STATUS: OK
+DURATION: 0:44   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] hydration is the most important thing that you should be doing every single morning and this is
+[0:04 - 0:08] not just for morning workouts this is just general well-being but the first thing that i'm doing every
+[0:08 - 0:12] single morning before actually going to the gym eating pre-workout carbs or even taking pre-workout
+[0:12 - 0:18] it's hydrating so i have my hybrid electrolyte mix with creatine and then additional creatine on top
+[0:18 - 0:23] what's getting me my 10 grams of creatine plus electrolyte mix in the morning i'm doing this
+[0:23 - 0:29] with at least 800 ml of water so i'm having this then having my pre-workout carbs then 10 minutes
+[0:29 - 0:33] later probably take my pre-workout and then i go to the gym being dehydrated is probably one of
+[0:33 - 0:37] the most likely reasons that your workouts are impaired if you're doing morning workouts so
+[0:37 - 0:41] making sure you're hydrating first as well as having your pre-workout carbs and you should
+[0:41 - 0:44] see minimal drop off doing early morning workouts compared to afternoon
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] MOSWIVGEMOBRION
+[0:02 - 0:05] 10000!
+[0:04] MORWIVGEMOBRIION
+[0:06 - 0:09] MORWINGEMOERIDN
+[0:07] 1011
+[0:10 - 0:21] 10000!
+[0:14] MORWINGEMOERIION
+[0:15] बसे
+[0:17] MORWINGEMOERIION
+[0:18] ३००५)
+[0:22] HORWINGHVOBAIION
+[0:23] MORWINGEMBBRIION
+[0:24 - 0:27] 10000
+[0:28] MORWINGEMOEMIDN
+[0:29] 1011
+[0:30] HORNING HYDRATION
+[0:31] 10000
+[0:32 - 0:34] HORWINGEVBBRIION
+[0:35 - 0:44] 10000
+[0:41] sti नि
+[0:43] MORWIVGEMOBRIDN

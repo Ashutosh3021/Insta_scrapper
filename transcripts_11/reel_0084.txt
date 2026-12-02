@@ -1,0 +1,42 @@
+# model: ggml-large-v3
+========================================================================
+[84] https://www.instagram.com/reel/DZ8ME0CNGBr/
+STATUS: OK
+DURATION: 0:50   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Cheat days. My opinion on cheat days, should you be having them and what are they?
+[0:04 - 0:07] If you feel like you need a cheat day, you are just not cutting correctly.
+[0:07 - 0:12] The thing with cuts, they should be sustainable and this is how you actually make them work long term.
+[0:12 - 0:17] So, you should only be in a 200-300 calorie deficit as well as increasing your steps over time.
+[0:17 - 0:21] This is going to be the most sustainable path going forward for weight loss.
+[0:21 - 0:24] If you feel like you need a cheat day, you're just being too restrictive.
+[0:24 - 0:28] You need to find a diet that actually works for you and you actually start to enjoy the foods that you're eating.
+[0:29 - 0:32] I genuinely cannot wait to have my final meal of the day.
+[0:32 - 0:35] I can genuinely not wait to have my post-workout meal.
+[0:35 - 0:39] You need to find meals that actually work and you enjoy within a calorie deficit.
+[0:39 - 0:41] This is actually how you keep the weight off long term.
+[0:41 - 0:45] So, do you need a cheat day? No, you should not be having cheat days.
+[0:45 - 0:49] If you feel like you need a cheat slash refeed day, then you're just not cutting correctly and that is the simple fact.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:01] DANS
+[0:02] HOW TORANE CHEAT DANS
+[0:02] belt
+[0:03] DAYS)
+[0:03] Ase
+[0:04 - 0:08] DNS
+[0:09] VE श
+[0:11] मन छः
+[0:14] See
+[0:23] HOWO WAVECHEATIDAYS)
+[0:26] ५ vad
+[0:28] हट ', है
+[0:30 - 0:34] DNS
+[0:35] श्र
+[0:36 - 0:37] OW/TONAVEC HEAT) DAYS}
+[0:38] DNS
+[0:38] हैं
+[0:40] HOWTO/HAVE CHEAT DAYS)
+[0:44] TOIAVECHEATIDAYS:

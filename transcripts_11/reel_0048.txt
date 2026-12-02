@@ -1,0 +1,50 @@
+# model: ggml-large-v3
+========================================================================
+[48] https://www.instagram.com/reel/Da0en2INI68/
+STATUS: OK
+DURATION: 0:49   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] why you feel flat at the gym and your workouts suck. This is because you're either dehydrated
+[0:04 - 0:08] or haven't fueled correctly. The importance of pre-workout carbs is not to refill your muscle
+[0:08 - 0:12] glycogen, it's there for your liver glycogen, what basically feeds your brain and your CNS.
+[0:12 - 0:17] If you do not have enough liver glycogen to then dispose all this glucose into your bloodstream in
+[0:17 - 0:20] the first place, your brain is then basically going to down-regulate your CNS so you cannot
+[0:20 - 0:24] lift as much. Your muscles basically fatigue before they actually fatigue and this is literally the
+[0:24 - 0:28] most likely reason for why your workouts suck. You do not have enough glucose in your system
+[0:28 - 0:32] to actually fuel your brain so then you actually can't even create the stimulus in the first place
+[0:32 - 0:36] to actually build and grow. So hydration, very very very key, make sure you're having at least
+[0:36 - 0:40] like a good liter of water before you step foot in the gym. Number two is going to be your quick
+[0:40 - 0:45] acting pre-workout carbs so you know rice cakes, honey, banana, all that type of stuff that's
+[0:45 - 0:49] going to be very important for actually fueling your brain, your CNS as well as your muscles.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] च्क्छि
+[0:02] Bea.
+[0:02] ISSUER
+[0:02] ॥ 1 के
+[0:02] 185
+[0:05] hin
+[0:14] see oe
+[0:17] gre
+[0:17] in 7
+[0:18] mee
+[0:19] tal
+[0:21] mee
+[0:23] Mec
+[0:24] pon .
+[0:35] gine.
+[0:36] ire.
+[0:36] Rot
+[0:37] lan 4
+[0:38] 5 जज
+[0:39] ane
+[0:40] ome
+[0:41] ial
+[0:42] Scrap
+[0:42] पके
+[0:45] हैँ,
+[0:48] eal
+[0:48] lon,
+[0:49] ak, रु

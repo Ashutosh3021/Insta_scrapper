@@ -1,0 +1,116 @@
+# model: ggml-large-v3
+========================================================================
+[15] https://www.instagram.com/reel/DfPn8lqNpRw/
+STATUS: OK
+DURATION: 0:46   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] If you're struggling to hit your carb goal in a surplus,
+[0:02 - 0:04] don't worry, rice pots.
+[0:04 - 0:06] Rice pots by Marks and Spencer's.
+[0:06 - 0:08] This stuff is actually crazy.
+[0:08 - 0:11] The macros, high carb, low fat, low protein.
+[0:11 - 0:13] If you mix that in a bowl with some honey,
+[0:13 - 0:15] some salt, a little bit of milk,
+[0:15 - 0:17] you've got yourself a perfect
+[0:17 - 0:20] three to 400 calorie high carb meal
+[0:20 - 0:21] just to hit your surplus goals.
+[0:21 - 0:23] You can use it for pre-workout,
+[0:23 - 0:24] you can use it for post-workout.
+[0:24 - 0:25] If you want it for post-workout,
+[0:25 - 0:27] mix up a protein shake, lob it in there.
+[0:27 - 0:29] You've got high protein, high carb,
+[0:29 - 0:31] very quick acting high carb and high protein.
+[0:31 - 0:33] Literally the perfect post-workout.
+[0:33 - 0:34] What I'm personally doing,
+[0:34 - 0:36] I'm just using this to hit my carb goal
+[0:36 - 0:37] because I'm in a surplus.
+[0:37 - 0:38] So easy.
+[0:38 - 0:39] Just have this after my dinner.
+[0:39 - 0:43] It's a sweet treat at the end of the day
+[0:43 - 0:45] that actually leads towards my goals
+[0:45 - 0:46] of trying to put on mass.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:04] CARBS}
+[0:01] bv ene
+[0:02] outs goal inia
+[0:02] plus
+[0:05] CABS
+[0:05] 290
+[0:05] Gite
+[0:06] THEEASES! CARES
+[0:06] Ricelpo
+[0:06] en's:
+[0:06] irks/and)
+[0:07] CARES
+[0:07] 2043,
+[0:07] Thisstuffis |
+[0:08] The)
+[0:08 - 0:09] CBS
+[0:09] Thejmacros,
+[0:09] ANY =
+[0:10] fat, |
+[0:10 - 0:13] (CARBS)
+[0:12] chy
+[0:12] wor uj
+[0:12] If you mix tha
+[0:12] bow!)
+[0:13] honey,
+[0:14] joney, some salt
+[0:15] Somelhoney, some salt, a
+[0:15] little bit of milk,
+[0:15] ons
+[0:15 - 0:17] THEEASTES | CATES
+[0:16] CARBS:
+[0:17] ‘you've got yourself if x «
+[0:17] pert
+[0:18] गा पी
+[0:19] Ake
+[0:20] CSS
+[0:21] Our surplus
+[0:21] dak
+[0:21 - 0:23] CARBS}
+[0:22] joucan use i
+[0:22] हैं“
+[0:24] CAS
+[0:25] if you want it
+[0:25] jorkout,
+[0:25 - 0:30] THESEASTES! CARES
+[0:26] CARES
+[0:26] कला
+[0:26] pa prot
+[0:28] vegot
+[0:28] protein,
+[0:29] CARES
+[0:32] Lit
+[0:32] lly the pert
+[0:32] ect
+[0:32 - 0:39] CARBS)
+[0:33] THEEASES! CARES
+[0:33] mar
+[0:34] a netconaly
+[0:35] lim just u:
+[0:35] ito)
+[0:35] shit
+[0:35 - 0:37] CRBS
+[0:36] न: ecause lim,
+[0:36] Ly ae
+[0:38] wit
+[0:39] have\thisiafter my
+[0:39] ~ dinner,
+[0:40] कलाम
+[0:40] wie
+[0:40] lam |
+[0:40] 677
+[0:41] THEEASTES HATS
+[0:42] CBS
+[0:43] ७६३५
+[0:44] CARBS}
+[0:44] fof thelday that actually
+[0:44] a iy
+[0:45] > towards m)
+[0:45] thelday that a
+[0:46] put
+[0:46] ited on

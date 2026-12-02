@@ -1,0 +1,35 @@
+# model: ggml-large-v3
+========================================================================
+[61] https://www.instagram.com/reel/DaknQshNWhK/
+STATUS: OK
+DURATION: 0:25   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] this might be the simplest smoothie bowl recipe ever literally three ingredients so you've got
+[0:04 - 0:09] frozen berries mixed with some cream of rice and then some whey protein then just keep adding
+[0:09 - 0:12] water till it actually blends as a nice consistency i guess there's obviously more
+[0:12 - 0:16] than three actual ingredients because whey protein's got like i don't know 10 different
+[0:16 - 0:20] ingredients but you get the gist and this is what the smoothie bowl looks like at the end yeah
+[0:20 - 0:25] obviously i put a bit chai seeds a dried fruit and some honey on top but you know you don't need to
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:04] SMOOUMTEBOML RECPE
+[0:03] SMOONMEBOWERECIRE
+[0:03] क्र
+[0:05] may
+[0:05 - 0:11] SIMPLEST SMOOTHIE SOM MECIFE
+[0:08] SIMBUESTES MOOHIEBOW RECIFE:
+[0:09] inl
+[0:12] SMOONMEBOWERECIRE
+[0:13 - 0:14] SMOOUTE ONL RECPE
+[0:14] all)
+[0:15] SIMPLES SMOOTHIE SOM MECIPE
+[0:16] SIMPLES) SHOOTS SOM HECIFE
+[0:17] SMOOUTEBOML RECPE
+[0:18 - 0:20] y के. SMOOTHIE BOWL FE!
+[0:19] SIPLEST SHO
+[0:19] BOWL RECIPE
+[0:21] IMPLEST SMOOTHIE
+[0:21] RECIRI
+[0:22 - 0:25] SIPLEST SMOOTHIE BOWL RECIPE

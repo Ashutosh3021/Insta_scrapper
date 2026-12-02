@@ -1,0 +1,15 @@
+# model: ggml-large-v3
+========================================================================
+[89] https://www.instagram.com/reel/DZzEanQtc8S/
+STATUS: OK
+DURATION: 0:09   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:09] Thanks for watching!
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:08] just like to make excuses for.cardio
+[0:00 - 0:08] sessions so that | can eat 700 calories
+[0:00 - 0:08] worth of overnight COR
+[0:05 - 0:08] # 7 ZA

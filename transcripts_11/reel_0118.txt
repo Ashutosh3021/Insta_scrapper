@@ -1,0 +1,75 @@
+# model: ggml-large-v3
+========================================================================
+[118] https://www.instagram.com/reel/DZAWwpAthRc/
+STATUS: OK
+DURATION: 1:12   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] Why are steps so important? So if you want to lose weight the only way is by being in a calorie
+[0:06 - 0:12] deficit. So you have to be using more energy than you are consuming. Simply that is the only way to
+[0:12 - 0:17] lose weight and the best way of doing this is by increasing your expenditure rather than just
+[0:17 - 0:22] constantly decreasing the amount that you're actually eating. So a lot of people you'll see
+[0:22 - 0:26] will start running and doing things like high intensity cardio to burn more calories. They
+[0:26 - 0:31] think the more calories you burn the better but the thing is when you're doing these runs and
+[0:31 - 0:35] high intensity cardio you're also increasing your cortisol. Increasing your cortisol basically means
+[0:35 - 0:41] it's harder for you to actually utilize the fats as an energy source and i.e burn the fats away.
+[0:41 - 0:46] Pair this with then obviously burning five six seven hundred calories on a 10k run you're
+[0:46 - 0:50] actually putting your body into too much of a deficit where you're also increasing the cortisol
+[0:50 - 0:56] because you're in too steep of a deficit. So that is why the more steps frequently throughout the
+[0:56 - 1:00] day it's going to be more beneficial than doing high intensity cardio because your body does not
+[1:00 - 1:05] increase its cortisol in response to you actually utilizing energy. So you're not using muscle
+[1:05 - 1:09] glycogen you're not using anything like that it's primarily your fat stores. Just increase
+[1:09 - 1:12] the frequency of your steps throughout the day if you want to lose fat. Simple.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] WHY:STIERS)
+[0:01] int
+[0:02] ayy
+[0:07] tite
+[0:09] Ds iil
+[0:11] क्र
+[0:21] Jie
+[0:23] 7 la
+[0:26] Say
+[0:29] क्वः
+[0:30] 9७४ >
+[0:35] aS ii
+[0:36] है कस
+[0:39] है हिल!
+[0:39] Cees
+[0:41] v ba
+[0:43] a SS
+[0:45] 2s 0
+[0:46] ti 1
+[0:46 - 0:47] WHE
+[0:47] ५ la
+[0:50] 126
+[0:51] sie
+[0:53] SSN
+[0:53] rieals
+[0:53] bill
+[0:54] WHV/SIIERS= FAIUOSS,
+[0:55 - 0:56] WHYESTIERS)
+[0:56] y के
+[0:56 - 0:57] FS FAIUOSS
+[0:57 - 1:00] WHYESTIE!
+[0:58] (00111 09
+[0:59] WHE
+[0:59] SIEPSSHANLOSS
+[0:59] tif
+[0:59] 10 80%
+[1:00] 05 80111
+[1:01 - 1:02] WHYSTIERSSIFATUOSS
+[1:02] 10000)
+[1:02] 774
+[1:03] VV STEPS SHALOSS
+[1:04] WHYESH
+[1:04] BS = FAIUOSS
+[1:05 - 1:07] WHYESTIERS)
+[1:07] 2211
+[1:09] 5 60111
+[1:10] HHI
+[1:10] NSN
+[1:10 - 1:11] WHMASTIERS = FAIUOSS)
+[1:12] how

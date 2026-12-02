@@ -1,0 +1,93 @@
+# model: ggml-large-v3
+========================================================================
+[109] https://www.instagram.com/reel/DZXxr5Btf6u/
+STATUS: OK
+DURATION: 1:04   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] So I gained over 100K followers in less than six months.
+[0:03 - 0:04] If I wanted to start again,
+[0:04 - 0:06] this is exactly how I would do so.
+[0:06 - 0:08] Daily uploads, absolutely imperative.
+[0:08 - 0:10] You need to be doing daily uploads.
+[0:10 - 0:13] You then need to find a format and or video type
+[0:13 - 0:14] that really works for you.
+[0:14 - 0:15] The only way to do this
+[0:15 - 0:17] is by spamming loads of different types of formats.
+[0:17 - 0:19] And then once you find one
+[0:19 - 0:20] that obviously blows up the most,
+[0:20 - 0:21] then you iterate on that.
+[0:21 - 0:23] So change the hook, change the caption,
+[0:23 - 0:26] figure out what works and optimize that type of video.
+[0:26 - 0:28] Number three is then going to be new ideas and creativity.
+[0:29 - 0:31] So always use the 80-20 rule.
+[0:31 - 0:32] So find something that's already gone viral
+[0:32 - 0:35] and then just add your own twist to it.
+[0:35 - 0:37] Then number four is going to be figuring out your funnels
+[0:37 - 0:39] and what you actually want from blowing up.
+[0:39 - 0:41] So top of funnel is going to be views.
+[0:41 - 0:44] Middle funnel is going to be follows, engagement.
+[0:44 - 0:46] And then bottom of funnel is going to be
+[0:46 - 0:48] if you're trying to convert people into paying customers.
+[0:48 - 0:50] So figuring out what type of video
+[0:50 - 0:52] and what type of thing you want from your account
+[0:52 - 0:54] is going to drive what type of videos
+[0:54 - 0:55] you actually create going forward.
+[0:55 - 0:57] And then once you unlock try reels,
+[0:57 - 0:59] remake your most popular video,
+[0:59 - 1:01] as a try reel and just keep spamming that out.
+[1:01 - 1:02] And if you do that,
+[1:02 - 1:04] that is basically how you're going to blow the fuck up.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] GROWING OUR SOCIAUSIINI
+[0:00] CONDS}
+[0:01] OCIAUSIIN
+[0:01] G0'SECONDS)
+[0:01] Siar.
+[0:02] Sua
+[0:02 - 0:12] (OWING)YOUR SOCIALS INIG0|SECONDS}
+[0:03] the
+[0:04] CHONG VOURSOAUSI
+[0:04] CONDS}
+[0:05] fe r
+[0:07] SOAUSING
+[0:07] CONDS}
+[0:09] CHOMNGVOUTSOUSINEO 380 ॥॥॥ 3
+[0:09] hin
+[0:11] fee
+[0:13] Kan
+[0:13 - 0:14] GROWING OURISOCIAUSINIG|
+[0:13 - 0:14] CONDS}
+[0:15 - 0:21] GROWING OUR SOCIAUSIINIGOSECONDS:
+[0:17] CHOMMGVOURSOAUS INGO 360 ॥॥॥ 3
+[0:22 - 0:25] GROWING OURISOCIAUSINIG|
+[0:22 - 0:25] CONDS}
+[0:24] ous
+[0:24 - 0:42] GROWING MOURISOCIAUSIINIGOSECONDS:
+[0:28] ral
+[0:32] isn
+[0:39] CONDS}
+[0:39] (रेप
+[0:40] CHONG
+[0:42 - 0:48] CONDS}
+[0:43] CHOMMGVOURSOAUSIIG
+[0:44] GROWING OURISOCIAUSING|
+[0:45] ‘SOCIAUSIIN|
+[0:46] GROWING MOURISOCIAUSIINIGOSECONDS:
+[0:47] legs!
+[0:47 - 0:48] SOCINUSING
+[0:49] Res.
+[0:49 - 0:52] GROWING OUR SOCIAUSIINIGOSECONDS:
+[0:52] Los}
+[0:53] CONDS}
+[0:53 - 1:03] GROWING OUR SOCIAUSIINIGOSECONDS:
+[0:54] CHOMMNGVOUSOMMUSINGO 360 ॥॥॥ 5
+[0:56] CHOMMNGVOUISOANUSINGOSscon os
+[0:57] 4 eS
+[1:00] rae
+[1:00] CHOMNEVOURISOMUSINGO 360 ॥॥॥ 8]
+[1:02] हैँ
+[1:02] CHOMMNEVOURISOMUSINGOSscon vs
+[1:04] 310॥॥5॥/0॥॥ SOCIAUSIINIGOSECONDS:

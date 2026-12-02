@@ -1,0 +1,125 @@
+# model: ggml-large-v3
+========================================================================
+[19] https://www.instagram.com/reel/DeueVlmtvKC/
+STATUS: OK
+DURATION: 0:41   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] there is only one supplement that you're going to notice the benefits of without doing the other
+[0:04 - 0:08] things like the fundamentals of training right and that is creatine monohydrate every other
+[0:08 - 0:13] supplement you're not going to notice any sizable or noticeable gains unless you're doing the
+[0:13 - 0:17] fundamentals right unless you're progressively overloading the muscle unless you're applying
+[0:17 - 0:22] more mechanical tension on that muscle group over time unless you do the basics of building muscle
+[0:22 - 0:26] and hypertrophy you're never going to notice the benefits of the rest of these supplements
+[0:26 - 0:31] these supplements are then going to be magnesium glycinate eaa's intra-workout carbs vitamin d3
+[0:31 - 0:36] plus k2 ashwagandha and a few other smaller supplements these are the only ones that i
+[0:36 - 0:40] really recommend you take and are the only supplements that i've actually noticed a benefit
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] NTS. WO!
+[0:00] P iS
+[0:01] WONT FIX’ANN@nGHING)
+[0:01] SUPPLIES
+[0:01] ‘Thereisionly one il)
+[0:02] BBUEMENTS WO
+[0:02] goingjto notice
+[0:03] SUP
+[0:03] WONTFIX
+[0:04] RPLEMENTS WONT FI
+[0:04] IXVAN Nant NG)
+[0:04] हैः
+[0:04] of wit!
+[0:04] it doing the!)
+[0:05] MENTS\WONT:
+[0:05] 01118
+[0:05] funn
+[0:05] slike the “=
+[0:05] jentals
+[0:06] WONT
+[0:06] FIXPANY(IIAING)
+[0:07] SUBPLE! WONT
+[0:07] FINANMAIGING)
+[0:07] € hatis creatine)|)
+[0:08 - 0:09] FIX
+[0:08 - 0:10] SUBPLEMENTS\WONTHFIX
+[0:08 - 0:11] TANNGIGING)
+[0:09] SUDPI
+[0:09] LE WONT
+[0:09] supplemeit)
+[0:10] ANYTING
+[0:11] 2 | (| WONTED
+[0:12] id WONT
+[0:12 - 0:13] SUPPLI
+[0:12 - 0:15] FIXPANY(IIAING)
+[0:13] an WON
+[0:13] uni e
+[0:13] fou
+[0:13] lentals
+[0:13] ‘re doing the)
+[0:14] SUPPLEMENTS:
+[0:14] T/FIXVANN@nGHIN)
+[0:15] Se N
+[0:15] TSWONT,
+[0:16] SUP
+[0:16] PLEI WONTFD
+[0:16] “nies
+[0:16] the muscle,
+[0:16 - 0:21] TANNGIGING)
+[0:17] ore
+[0:18] SUPPLE! WONT
+[0:18] FIX
+[0:18] fension
+[0:19] LE ONTFIX
+[0:19] ver
+[0:19 - 0:21] SUP
+[0:20] SUPG WON
+[0:20] 111
+[0:20] nes
+[0:20 - 0:21] Uni दि
+[0:21] PLEI WONT
+[0:21] FIX
+[0:21] — the basics
+[0:22] आन NTS.WONT)
+[0:22 - 0:24] FIXANN(IIAING)
+[0:23] SUPPLI
+[0:23] je WONT, FDXVANNAIGHING)
+[0:24] SUBPLE! WONT
+[0:24] you're never
+[0:24] ing to
+[0:24] tice
+[0:25] TS WONT) FIXANN AGING)
+[0:25] vials
+[0:25] = ofthe
+[0:26] WONT, FIXVANN@URHING)
+[0:26] ements
+[0:27] SUPPLEMENTS)
+[0:27] IT FIXVANN@iGHIN)
+[0:27] mbes elsupplements
+[0:28] FSUPPLEMENTS WONT FIX ANY@IING)
+[0:28 - 0:29] e magnesium
+[0:29] joing
+[0:29] val
+[0:30] SUPPLE! WONT FIXANN@uGHING)
+[0:30] ike |
+[0:31] ‘SWONT FIXANY(URING)
+[0:31] CH a
+[0:31] vitamin
+[0:32] SUPPLEMENTS WONT FIX ANN@inING)
+[0:33] SUPPLI WONT FIX’ANN@uGHING)
+[0:34] SUP
+[0:34] other smaller
+[0:34 - 0:35] INT) FIX ANN@iGHING)
+[0:36] SWONT FIX ANYGURING)
+[0:37] SUPPLE! WONT FIXANV@iGHING)
+[0:37] jecommend you
+[0:38] FIX!
+[0:38] andjare the only
+[0:38 - 0:39] SUPPLEMENTS WONT
+[0:38 - 0:39] FIX ANY(UGING)
+[0:39] act
+[0:40] SUPPLI
+[0:40] TS\WONT)
+[0:40] FIX ANY(UING)
+[0:40] € noticeda
+[0:40] ent

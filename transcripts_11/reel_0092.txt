@@ -1,0 +1,42 @@
+# model: ggml-large-v3
+========================================================================
+[92] https://www.instagram.com/reel/DZxjUtXNiM8/
+STATUS: OK
+DURATION: 0:52   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] why i think having a simple and consistent diet is a complete cheat code and probably one of the
+[0:04 - 0:08] most important factors when trying to lose weight and build muscle when you do a food shopping
+[0:08 - 0:12] there's too many foods in your fridge you have a thing now called a decision fatigue you've got
+[0:12 - 0:16] to really think and see what type of mood you are to see what type of food you want to eat when
+[0:16 - 0:19] you've had like a bad day at work or you're not in a great mood you're always going to take the
+[0:19 - 0:23] simplest option and the simplest meal what most of the time is going to be probably one of the
+[0:23 - 0:27] worst things for you whereas when you have a simple meal when you only buy the foods that
+[0:27 - 0:31] you actually need and when your diet is extremely simple i.e something like this
+[0:31 - 0:36] whereas whole foods only there are only a certain amount of meals you can really have so i know
+[0:36 - 0:40] today i'm going to be eating this food there is nothing about it i'm eating this meal because
+[0:40 - 0:44] this is all i've got in the fridge and i absolutely fucking love this meal anyway this means i'm not
+[0:44 - 0:46] going to have a cheat meal this means i'm not going to have anything that my body's not actually
+[0:46 - 0:52] used to so clean up your diet make it simple remove the guessing game and you'll make results
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:07] SIMPLE DIES =>
+[0:03] SIMBUE DIETS
+[0:07] ३. ३३
+[0:08 - 0:47] SIMBUE DIETS >>>
+[0:09] Leal \
+[0:10] "कै त
+[0:16] oes
+[0:29] Prem,
+[0:32] SIPUEDIENS =>
+[0:36] rer
+[0:38] SIMPUE 929
+[0:40] hex
+[0:42] “a है
+[0:45] SIPUEDENS =>
+[0:48] SIMPLETEST
+[0:48] aid
+[0:50] co. ae
+[0:50 - 0:52] SIMPLEDIENS =>
+[0:51] SIMRUEDIETS 222
