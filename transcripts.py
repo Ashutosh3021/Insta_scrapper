@@ -1,51 +1,46 @@
 #!/usr/bin/env python3
 """
-Download transcripts for every YouTube link in a .txt file and merge them into
-one .txt, with each video separated by a [===[video title]===] header.
+Transcribe every YouTube link in a .txt file with the whisper model and merge
+everything into one .txt, with each video separated by a [===[video title]===]
+header.
 
-For every video the available transcript tracks are listed, including the
-original-audio track. If a video has only one track it is downloaded
-automatically. If it has several, choose one:
-    Enter = default track        s = skip this video
-    a     = auto for all         o = original-audio track
-    1d    = use track 1 as the default language for every remaining video
+How it works, for every video:
+    yt-dlp       downloads the audio track only
+    ffmpeg       converts it to 16 kHz mono PCM
+    whisper-cli  turns it into timestamped text (whisper.cpp, ggml model)
 
-Use --auto to skip all prompts and pick the preferred/first track for every
-video (default preferred language: English).
+Every line must hold a YouTube link, optionally followed by its title.
 
-Finished transcripts are cached so a run can resume after a failure. If
-YouTube rate-limits the IP, the script stops, keeps what it has, and tells you
-to rerun the same command to continue.
+Finished transcripts are cached so a run can resume after a failure. If YouTube
+rate-limits the IP, the script stops, keeps what it has, and tells you to rerun
+the same command to continue.
 
 Input lines can be bare links or "title | link" lines (as written by
 playlist.py --titles). Blank lines and lines starting with "#" are ignored.
 
-Run with the project virtual environment:
-    ..\\.venv\\Scripts\\python transcripts.py youtubelinks.txt
-    ..\\.venv\\Scripts\\python transcripts.py links.txt -o merged.txt
+Setup on your own computer:
+    yt-dlp, ffmpeg, and whisper-cli (whisper.cpp) on PATH
+    a multilingual ggml model in ~/.cache/whisper/ (e.g. ggml-small.bin)
 
-The youtube-transcript-api package is required:
-    ..\\.venv\\Scripts\\python -m pip install youtube-transcript-api
+Run:
+    python transcripts.py youtubelinks.txt
+    python transcripts.py links.txt -o merged.txt --model ~/.cache/whisper/ggml-large-v3.bin
+
+The --model, --threads and --whisper options choose the model, the CPU threads
+and the whisper-cli program. --lang auto lets whisper detect the language.
 """
 import argparse
 import json
 import re
+import shutil
+import subprocess
 import sys
+import tempfile
 import textwrap
 import time
-import urllib.error
 import urllib.parse
 import urllib.request
 from pathlib import Path
-
-try:
-    from youtube_transcript_api import YouTubeTranscriptApi
-except ImportError:
-    sys.exit(
-        "Error: youtube-transcript-api is not installed.\n"
-        "Install it in the project venv with:\n"
-        "    ..\\.venv\\Scripts\\python -m pip install youtube-transcript-api"
-    )
 
 URL_RE = re.compile(r"https?://\S+")
 SEPARATOR = "[===[{}]===]"
@@ -55,40 +50,41 @@ USER_AGENT = (
     "(KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 )
 DEFAULT_INPUTS = ("youtubelinks.txt", "youtube_links.txt", "links.txt")
-CACHE_VERSION = 1
-NON_RETRYABLE = {
-    "NoTranscriptFound",
-    "TranscriptsDisabled",
-    "VideoUnavailable",
-    "VideoUnplayable",
-    "InvalidVideoId",
-    "AgeRestricted",
-    "PoTokenRequired",
+CACHE_VERSION = 2
+TS_RE = re.compile(
+    r"\[(\d+):(\d+):(\d+)[.,](\d+)\s*-->\s*(\d+):(\d+):(\d+)[.,](\d+)\]\s*(.*)"
+)
+WHISPER_PROGRESS_RE = re.compile(r"progress\s*=\s*(\d+)\s*%")
+NOISE_WORDS = {
+    "music", "blank_audio", "silence", "applause", "laughter", "noise",
+    "inaudible", "singing", "speaking in foreign language", "no speech",
 }
-BLOCKED_ERRORS = {"RequestBlocked", "IpBlocked"}
-ERROR_LABELS = {
-    "NoTranscriptFound": "No transcript available",
-    "TranscriptsDisabled": "Transcripts disabled",
-    "VideoUnavailable": "Video unavailable",
-    "VideoUnplayable": "Video unplayable",
-    "InvalidVideoId": "Invalid video",
-    "AgeRestricted": "Age-restricted video",
-    "PoTokenRequired": "Transcript blocked by YouTube",
-}
+BLOCKED_RE = re.compile(
+    r"HTTP Error 429|too many requests|rate.?limit|not a bot"
+    r"|blocking requests|IP.*blocked",
+    re.I,
+)
+NO_AUDIO_RE = re.compile(
+    r"requested format is not available|only images are available"
+    r"|no video formats found|does not have any audio",
+    re.I,
+)
+
+
+class Blocked(Exception):
+    """YouTube refuses this IP for a while - stop the whole run."""
+
+
+class Missing(Exception):
+    """Nothing can be transcribed for this video (no audio, gone, private)."""
+
+
+class Failed(Exception):
+    """Transient problem with this video; a rerun may work."""
 
 
 def clean_title(value):
     return " ".join((value or "").split())
-
-
-def base_language(code):
-    return (code or "").split("-")[0].lower()
-
-
-def language_matches(code, language):
-    code = code.lower()
-    language = language.lower()
-    return code == language or code.startswith(language + "-")
 
 
 def video_id_from_url(url):
@@ -159,233 +155,24 @@ def resolve_title(item):
     return f"YouTube video {item['id']}"
 
 
-def transcript_label(transcript, original_code):
-    name = transcript.language.strip()
-    name = re.sub(r"\s*\((?:auto[- ]?generated|generated)\)\s*$", "", name, flags=re.I)
-    is_original = bool(
-        original_code
-        and base_language(transcript.language_code) == base_language(original_code)
-    )
-    tags = []
-    if is_original:
-        tags.append("original audio")
-    if transcript.is_generated:
-        tags.append("auto-generated")
-    elif not is_original:
-        tags.append("manual")
-    if tags:
-        name = f"{name} ({', '.join(tags)})"
-    return f"{name} [{transcript.language_code}]"
-
-
-def order_transcripts(transcripts, preferred):
-    preferred = preferred.lower()
-
-    def sort_key(transcript):
-        code = transcript.language_code.lower()
-        matches = code == preferred or code.startswith(preferred + "-")
-        return (not matches, transcript.is_generated, code, transcript.language.lower())
-
-    return sorted(transcripts, key=sort_key)
-
-
-def detect_language_with_ytdlp(video_id):
-    try:
-        from yt_dlp import YoutubeDL
-    except ImportError:
-        return None
-    try:
-        with YoutubeDL(
-            {"skip_download": True, "quiet": True, "no_warnings": True}
-        ) as ydl:
-            info = ydl.extract_info(
-                f"https://www.youtube.com/watch?v={video_id}", download=False
-            )
-    except Exception:
-        return None
-    return (info or {}).get("language")
-
-
-def infer_original_language(transcripts, video_id):
-    manual = [t for t in transcripts if not t.is_generated]
-    generated = [t for t in transcripts if t.is_generated]
-    if (
-        manual
-        and generated
-        and base_language(manual[0].language_code)
-        != base_language(generated[0].language_code)
-    ):
-        return (
-            detect_language_with_ytdlp(video_id)
-            or generated[0].language_code
-        )
-    if manual:
-        return manual[0].language_code
-    if generated:
-        return generated[0].language_code
+def find_tool(names, extra=()):
+    for name in names:
+        path = shutil.which(name)
+        if path:
+            return path
+    for path in extra:
+        if Path(path).is_file():
+            return str(Path(path).resolve())
     return None
 
 
-def find_transcript_by_language(choices, language):
-    if not language:
-        return None
-    for transcript in choices:
-        if language_matches(transcript.language_code, language):
-            return transcript
-    return None
-
-
-def ask_choice(prompt):
-    sys.stderr.write(prompt)
-    sys.stderr.flush()
-    line = sys.stdin.readline()
-    return line.strip() if line else None
-
-
-def make_api(proxy_url):
-    if proxy_url:
-        from youtube_transcript_api.proxies import GenericProxyConfig
-
-        return YouTubeTranscriptApi(
-            proxy_config=GenericProxyConfig(https_url=proxy_url)
-        )
-    return YouTubeTranscriptApi()
-
-
-def choose_transcript(transcripts, preferred, state, original_code):
-    choices = order_transcripts(transcripts, preferred)
-    if not choices:
-        return None
-
-    if state["default_lang"]:
-        chosen = find_transcript_by_language(choices, state["default_lang"])
-        if chosen:
-            print(
-                f"  Using default ({state['default_lang']}): "
-                f"{transcript_label(chosen, original_code)}",
-                file=sys.stderr,
-            )
-            return chosen
-        chosen = choices[0]
-        print(
-            f"  Default language {state['default_lang']!r} not available; "
-            f"using: {transcript_label(chosen, original_code)}",
-            file=sys.stderr,
-        )
-        return chosen
-
-    if len(choices) == 1:
-        print(
-            f"  Only transcript: {transcript_label(choices[0], original_code)}",
-            file=sys.stderr,
-        )
-        return choices[0]
-    if state["auto"]:
-        print(
-            f"  Using: {transcript_label(choices[0], original_code)}",
-            file=sys.stderr,
-        )
-        return choices[0]
-
-    print("  Available transcripts:", file=sys.stderr)
-    for index, transcript in enumerate(choices, 1):
-        print(
-            f"    {index}. {transcript_label(transcript, original_code)}",
-            file=sys.stderr,
-        )
-
-    prompt = (
-        f"  Choose [1-{len(choices)}] (Enter=1, s=skip, a=auto, "
-        f"o=original audio, 1d=default for all): "
-    )
-    while True:
-        answer = ask_choice(prompt)
-        if answer is None:
-            print(
-                "\n  End of input; switching to auto for remaining videos.",
-                file=sys.stderr,
-            )
-            state["auto"] = True
-            print(
-                f"  Using: {transcript_label(choices[0], original_code)}",
-                file=sys.stderr,
-            )
-            return choices[0]
-        answer = answer.strip().lower()
-        if not answer:
-            print(
-                f"  Using: {transcript_label(choices[0], original_code)}",
-                file=sys.stderr,
-            )
-            return choices[0]
-        if answer in ("s", "skip"):
-            print("  Skipped.", file=sys.stderr)
-            return None
-        if answer in ("a", "auto"):
-            state["auto"] = True
-            print(
-                f"  Using: {transcript_label(choices[0], original_code)} "
-                "(auto for all remaining)",
-                file=sys.stderr,
-            )
-            return choices[0]
-        if answer in ("o", "orig", "original"):
-            chosen = find_transcript_by_language(choices, original_code)
-            if chosen:
-                print(
-                    f"  Using original audio: "
-                    f"{transcript_label(chosen, original_code)}",
-                    file=sys.stderr,
-                )
-                return chosen
-            print(
-                "  Original-audio track not available; using option 1.",
-                file=sys.stderr,
-            )
-            return choices[0]
-        default_match = re.fullmatch(r"(\d*)d", answer)
-        if default_match:
-            number = int(default_match.group(1) or "1")
-            if 1 <= number <= len(choices):
-                chosen = choices[number - 1]
-                state["default_lang"] = base_language(chosen.language_code)
-                print(
-                    f"  Default for all remaining videos: "
-                    f"{transcript_label(chosen, original_code)}",
-                    file=sys.stderr,
-                )
-                return chosen
-        if answer.isdigit() and 1 <= int(answer) <= len(choices):
-            chosen = choices[int(answer) - 1]
-            print(
-                f"  Using: {transcript_label(chosen, original_code)}",
-                file=sys.stderr,
-            )
-            return chosen
-        print(
-            f"  Please enter 1-{len(choices)}, s, a, o, or Nd.",
-            file=sys.stderr,
-        )
-
-
-def join_snippets(fetched):
-    parts = []
-    for snippet in fetched:
-        text = snippet.text.strip()
-        if text:
-            parts.append(text)
-    return re.sub(r"\s+", " ", " ".join(parts)).strip()
-
-
-def is_blocked_error(exc):
-    name = type(exc).__name__
-    text = str(exc).lower()
-    return (
-        name in BLOCKED_ERRORS
-        or "429" in text
-        or "too many requests" in text
-        or "blocking requests" in text
-        or ("blocked" in text and "ip" in text)
+def run(cmd):
+    return subprocess.run(
+        [str(part) for part in cmd],
+        capture_output=True,
+        text=True,
+        encoding="utf-8",
+        errors="replace",
     )
 
 
@@ -394,27 +181,121 @@ def brief_error(exc):
     return (message[0] if message else type(exc).__name__)[:200]
 
 
-def with_retries(action, retries):
-    retries = max(int(retries), 1)
-    for attempt in range(1, retries + 1):
-        try:
-            return action(attempt)
-        except Exception as exc:
-            name = type(exc).__name__
-            if name in NON_RETRYABLE or attempt >= retries:
-                raise
-            if is_blocked_error(exc):
-                wait = min(30 * (2 ** (attempt - 1)), 300)
-                reason = "YouTube rate limit"
-            else:
-                wait = min(2 * (2 ** (attempt - 1)), 30)
-                reason = name
-            print(
-                f"  {reason}; retrying in {wait}s "
-                f"(attempt {attempt + 1}/{retries})...",
-                file=sys.stderr,
-            )
-            time.sleep(wait)
+def error_tail(prefix, result):
+    lines = [line.strip() for line in result.stderr.splitlines() if line.strip()]
+    detail = " | ".join(lines[-2:]) if lines else f"exit code {result.returncode}"
+    return f"{prefix}: {detail}"
+
+
+def classify(error):
+    """Turn a tool error into Missing, Blocked or Failed."""
+    text = str(error)
+    if BLOCKED_RE.search(text):
+        return Blocked(text)
+    if NO_AUDIO_RE.search(text):
+        return Missing(text)
+    return Failed(text)
+
+
+# ----------------------------------------------------------------------------
+# step 1: download the audio
+# ----------------------------------------------------------------------------
+def download_audio(source, workdir, yt_dlp, proxy):
+    local = Path(source)
+    if local.is_file():
+        return local
+
+    target = workdir / "audio.%(ext)s"
+    cmd = [
+        yt_dlp, "--no-playlist", "--no-warnings", "--no-progress",
+        "--retries", "5", "--fragment-retries", "5",
+        "-f", "bestaudio/best",
+        "-o", str(target),
+    ]
+    if proxy:
+        cmd += ["--proxy", proxy]
+    cmd.append(source)
+
+    result = run(cmd)
+    files = [
+        path for path in workdir.glob("audio.*")
+        if path.suffix not in (".part", ".ytdl")
+    ]
+    if result.returncode != 0 or not files:
+        raise classify(error_tail("download failed", result))
+    return files[0]
+
+
+def to_wav(media, wav):
+    result = run([
+        "ffmpeg", "-y", "-nostdin", "-loglevel", "error",
+        "-i", media, "-vn", "-ac", "1", "-ar", "16000",
+        "-c:a", "pcm_s16le", wav,
+    ])
+    if result.returncode != 0 or not Path(wav).is_file():
+        raise Missing(error_tail("no usable audio", result))
+    return Path(wav)
+
+
+# ----------------------------------------------------------------------------
+# step 2: whisper
+# ----------------------------------------------------------------------------
+def is_noise(text):
+    stripped = re.sub(r"[\[\]\(\)\*♪_\s\.\-]+", " ", text).strip().lower()
+    if not stripped:
+        return True
+    return stripped.replace(" ", "_") in {
+        word.replace(" ", "_") for word in NOISE_WORDS
+    } or stripped in NOISE_WORDS
+
+
+def parse_segments(text, lang):
+    """Read whisper-cli's timestamped lines into (start, end, text) tuples."""
+    segments = []
+    language = lang
+    for line in text.splitlines():
+        found = re.search(r"auto-detected language:\s*(\w+)", line)
+        if found:
+            language = found.group(1)
+            continue
+        match = TS_RE.match(line.strip())
+        if not match:
+            continue
+        h1, m1, s1, _, h2, m2, s2, _, spoken = match.groups()
+        spoken = spoken.strip()
+        if is_noise(spoken):
+            continue
+        start = int(h1) * 3600 + int(m1) * 60 + int(s1)
+        end = int(h2) * 3600 + int(m2) * 60 + int(s2)
+        segments.append((start, end, spoken))
+    return segments, language
+
+
+def transcribe(wav, whisper, model, lang, threads):
+    cmd = [whisper, "-m", model, "-f", wav, "-l", lang, "-t", str(threads)]
+    result = run(cmd)
+
+    if result.returncode != 0:
+        problems = [
+            line.strip() for line in result.stderr.splitlines()
+            if re.search(r"error|failed|assert|cannot|unable", line, re.I)
+        ]
+        message = " | ".join(problems[-2:]) if problems else (
+            f"whisper failed (exit code {result.returncode})"
+        )
+        raise Failed(message)
+
+    segments, detected = parse_segments(result.stdout + "\n" + result.stderr, lang)
+    if not segments:
+        raise Missing("no speech detected - music or sound only")
+    return segments, detected
+
+
+def fmt_time(seconds):
+    seconds = int(seconds)
+    hours, rest = divmod(seconds, 3600)
+    minutes, secs = divmod(rest, 60)
+    return f"{hours}:{minutes:02d}:{secs:02d}" if hours else f"{minutes}:{secs:02d}"
 
 
 def wrap_text(text, width):
@@ -428,6 +309,22 @@ def wrap_text(text, width):
     return text
 
 
+def format_segments(segments, width):
+    lines = []
+    for start, end, spoken in segments:
+        prefix = f"[{fmt_time(start)} - {fmt_time(end)}] "
+        inner = max(width - len(prefix), 20) if width > 0 else 0
+        body = wrap_text(spoken, inner)
+        parts = body.splitlines() or [""]
+        lines.append(prefix + parts[0])
+        for extra in parts[1:]:
+            lines.append(" " * len(prefix) + extra)
+    return "\n".join(lines)
+
+
+# ----------------------------------------------------------------------------
+# cache + output
+# ----------------------------------------------------------------------------
 def cache_path(cache_dir, video_id):
     return cache_dir / f"{video_id}.json"
 
@@ -487,11 +384,27 @@ def write_section(output, index, title, body):
     output.flush()
 
 
+def pick_model(requested):
+    if requested:
+        return requested
+    cache = Path.home() / ".cache" / "whisper"
+    for name in (
+        "ggml-small.bin", "ggml-base.bin", "ggml-medium.bin", "ggml-large-v3.bin",
+    ):
+        if (cache / name).is_file():
+            return str(cache / name)
+    models = sorted(cache.glob("ggml-*.bin")) if cache.is_dir() else []
+    return str(models[0]) if models else None
+
+
+# ----------------------------------------------------------------------------
+# main
+# ----------------------------------------------------------------------------
 def parse_args():
     parser = argparse.ArgumentParser(
         description=(
-            "Download transcripts for all YouTube links in a .txt file and "
-            "merge them into one .txt."
+            "Download the audio of every YouTube link in a .txt file, "
+            "transcribe it with whisper, and merge everything into one .txt."
         )
     )
     parser.add_argument(
@@ -506,23 +419,26 @@ def parse_args():
     )
     parser.add_argument(
         "--lang",
-        default="en",
-        help=(
-            "preferred transcript language, used for the default choice and "
-            "auto mode (default: en)"
-        ),
+        default="auto",
+        help="whisper language: auto, en, hi ... (default: auto)",
     )
     parser.add_argument(
-        "--auto",
-        action="store_true",
-        help=(
-            "pick the preferred/first transcript for every video without "
-            "prompting (falls back to the first available track)"
-        ),
+        "--model",
+        help="path to a multilingual ggml whisper model (default: first in ~/.cache/whisper)",
+    )
+    parser.add_argument(
+        "--whisper",
+        help="path to whisper-cli (default: whisper-cli on PATH or whisper.cpp/build/bin)",
+    )
+    parser.add_argument(
+        "--threads",
+        type=int,
+        default=4,
+        help="whisper threads (default: 4)",
     )
     parser.add_argument(
         "--proxy",
-        help="HTTP(S) proxy URL for YouTube requests (useful when your IP is blocked)",
+        help="HTTP(S) proxy URL used by yt-dlp (useful when your IP is blocked)",
     )
     parser.add_argument(
         "--cache-dir",
@@ -533,7 +449,7 @@ def parse_args():
         action="store_true",
         help=(
             "ignore cached transcripts (including videos marked as having "
-            "none) and fetch everything again"
+            "none) and transcribe everything again"
         ),
     )
     parser.add_argument(
@@ -561,6 +477,11 @@ def parse_args():
         default=4,
         help="attempts per video for transient errors (default: 4)",
     )
+    parser.add_argument(
+        "--auto",
+        action="store_true",
+        help="kept for compatibility - this tool never prompts",
+    )
     return parser.parse_args()
 
 
@@ -585,6 +506,33 @@ def main():
     input_path = Path(input_path)
     if not input_path.is_file():
         sys.exit(f"Error: file not found: {input_path}")
+
+    # ---- check the tools ----
+    yt_dlp = find_tool(["yt-dlp", "yt_dlp"])
+    whisper = args.whisper or find_tool(
+        ["whisper-cli", "whisper-cpp", "main"],
+        ["whisper.cpp/build/bin/whisper-cli"],
+    )
+    problems = []
+    if not yt_dlp:
+        problems.append("yt-dlp not found")
+    if not find_tool(["ffmpeg"]):
+        problems.append("ffmpeg not found")
+    if not whisper:
+        problems.append("whisper-cli not found (build whisper.cpp or set --whisper)")
+    model = pick_model(args.model)
+    if not model or not Path(model).is_file():
+        problems.append(
+            "whisper model not found (put a ggml-*.bin model in ~/.cache/whisper/ "
+            "or pass --model)"
+        )
+    elif ".en." in Path(model).name and args.lang not in ("en", "auto"):
+        problems.append(
+            f"{Path(model).name} is English-only; use a multilingual model "
+            f"(no '.en') for {args.lang}"
+        )
+    if problems:
+        sys.exit("Setup problem:\n  - " + "\n  - ".join(problems))
 
     items = read_links(input_path)
     if not items:
@@ -615,184 +563,120 @@ def main():
     except OSError as exc:
         sys.exit(f"Error: could not write {output_path}: {exc}")
 
+    model_name = Path(model).name
     print(f"Found {len(items)} video(s) in {input_path}", file=sys.stderr)
     print(f"Writing merged transcripts to {output_path}", file=sys.stderr)
+    print(f"Whisper model: {model_name}   Language: {args.lang}", file=sys.stderr)
     if cache_dir:
         print(f"Cache: {cache_dir}", file=sys.stderr)
 
-    state = {"auto": args.auto, "default_lang": None}
-    counts = {"ok": 0, "cached": 0, "skipped": 0, "missing": 0, "failed": 0}
+    counts = {"ok": 0, "cached": 0, "missing": 0, "failed": 0}
     stopped = False
     status_path = Path(args.status_file) if args.status_file else None
     statuses = {item["id"]: "pending" for item in items}
     write_status_file(status_path, statuses)
 
-    def cache_missing(video_id, title, label, body):
+    def remember(video_id, title, label, body, status):
         save_cache(
             cache_dir,
             video_id,
             {
                 "title": title,
-                "language_code": None,
                 "label": label,
                 "text": body,
-                "status": "missing",
+                "status": status,
             },
         )
+
+    def attempt(item, workdir):
+        """Download and transcribe one video once."""
+        media = download_audio(item["url"], workdir, yt_dlp, args.proxy)
+        wav = to_wav(media, workdir / "audio.wav")
+        return transcribe(wav, whisper, model, args.lang, args.threads)
 
     with output:
         for index, item in enumerate(items, 1):
             cached = None if args.refresh else load_cache(cache_dir, item["id"])
             if cached:
                 title = cached.get("title") or resolve_title(item)
-                label = cached.get("label") or cached.get("language_code", "cached")
+                label = cached.get("label") or "cached"
                 print(f"[{index}/{len(items)}] {title}", file=sys.stderr)
                 print(f"  Cached: {label}", file=sys.stderr)
                 counts["cached"] += 1
                 statuses[item["id"]] = cached.get("status") or "ok"
                 write_status_file(status_path, statuses)
-                write_section(
-                    output,
-                    index,
-                    title,
-                    wrap_text(cached["text"], args.width),
-                )
+                write_section(output, index, title, cached["text"])
                 continue
 
             title = resolve_title(item)
             print(f"[{index}/{len(items)}] {title}", file=sys.stderr)
+
             body = None
             outcome = None
-            chosen = None
-            original_code = None
-
-            try:
-                transcripts = with_retries(
-                    lambda _attempt: list(
-                        make_api(args.proxy).list(item["id"])
-                    ),
-                    args.retries,
-                )
-            except Exception as exc:
-                name = type(exc).__name__
-                if name in NON_RETRYABLE:
-                    counts["missing"] += 1
-                    label = ERROR_LABELS.get(name, "No transcript available")
-                    body = f"[{label}]"
-                    outcome = "missing"
-                    cache_missing(item["id"], title, label, body)
-                else:
-                    counts["failed"] += 1
-                    body = f"[Transcript download failed: {name}]"
+            label = None
+            retries = max(int(args.retries), 1)
+            for attempt_number in range(1, retries + 1):
+                workdir = Path(tempfile.mkdtemp(prefix="yt_whisper_"))
+                try:
+                    segments, detected = attempt(item, workdir)
+                except Blocked as exc:
+                    print(f"  {brief_error(exc)}", file=sys.stderr)
                     outcome = "failed"
-                print(f"  {brief_error(exc)}", file=sys.stderr)
-                if is_blocked_error(exc):
+                    body = "[Transcript download failed: YouTube blocked this IP]"
                     stopped = True
                     print(
                         "  Stopping to avoid making the YouTube block worse.",
                         file=sys.stderr,
                     )
-            else:
-                if not transcripts:
-                    counts["missing"] += 1
-                    label = "No transcript available"
-                    body = f"[{label}]"
+                    break
+                except Missing as exc:
+                    print(f"  {brief_error(exc)}", file=sys.stderr)
                     outcome = "missing"
-                    cache_missing(item["id"], title, label, body)
-                else:
-                    original_code = infer_original_language(transcripts, item["id"])
-                    chosen = choose_transcript(
-                        transcripts, args.lang, state, original_code
+                    body = f"[{brief_error(exc)}]"
+                    break
+                except Failed as exc:
+                    print(f"  {brief_error(exc)}", file=sys.stderr)
+                    if attempt_number >= retries:
+                        outcome = "failed"
+                        body = f"[Transcription failed: {brief_error(exc)}]"
+                        break
+                    wait = min(10 * (2 ** (attempt_number - 1)), 120)
+                    print(
+                        f"  retrying in {wait}s "
+                        f"(attempt {attempt_number + 1}/{retries})...",
+                        file=sys.stderr,
                     )
-                    if chosen is None:
-                        counts["skipped"] += 1
-                        body = "[Skipped]"
-                        outcome = "skipped"
-                    else:
-                        def fetch_text(attempt):
-                            if attempt == 1:
-                                return join_snippets(chosen.fetch())
-                            fresh = list(make_api(args.proxy).list(item["id"]))
-                            matches = [
-                                t
-                                for t in fresh
-                                if t.language_code == chosen.language_code
-                            ]
-                            same_kind = [
-                                t
-                                for t in matches
-                                if t.is_generated == chosen.is_generated
-                            ]
-                            target = (same_kind or matches or [chosen])[0]
-                            print(
-                                "  Refreshed the transcript URL and retrying.",
-                                file=sys.stderr,
-                            )
-                            return join_snippets(target.fetch())
+                    time.sleep(wait)
+                else:
+                    body = format_segments(segments, args.width)
+                    outcome = "ok"
+                    label = f"whisper {model_name} [{detected}]"
+                    counts["ok"] += 1
+                    print(f"  Transcribed ({detected})", file=sys.stderr)
+                    break
+                finally:
+                    shutil.rmtree(workdir, ignore_errors=True)
 
-                        try:
-                            text = with_retries(fetch_text, args.retries)
-                        except Exception as exc:
-                            counts["failed"] += 1
-                            body = (
-                                "[Transcript download failed: "
-                                f"{type(exc).__name__}]"
-                            )
-                            outcome = "failed"
-                            print(
-                                f"  failed: {brief_error(exc)}",
-                                file=sys.stderr,
-                            )
-                            if is_blocked_error(exc):
-                                stopped = True
-                                print(
-                                    "  Stopping to avoid making the YouTube "
-                                    "block worse.",
-                                    file=sys.stderr,
-                                )
-                        else:
-                            counts["ok"] += 1
-                            label = transcript_label(chosen, original_code)
-                            if text:
-                                body = wrap_text(text, args.width)
-                                outcome = "ok"
-                                save_cache(
-                                    cache_dir,
-                                    item["id"],
-                                    {
-                                        "title": title,
-                                        "language_code": chosen.language_code,
-                                        "label": label,
-                                        "text": text,
-                                        "status": "ok",
-                                    },
-                                )
-                            else:
-                                body = "[Empty transcript]"
-                                outcome = "ok"
-                                save_cache(
-                                    cache_dir,
-                                    item["id"],
-                                    {
-                                        "title": title,
-                                        "language_code": chosen.language_code,
-                                        "label": label,
-                                        "text": body,
-                                        "status": "ok",
-                                    },
-                                )
+            if outcome == "missing":
+                counts["missing"] += 1
+                label = f"whisper {model_name}"
+            elif outcome == "failed":
+                counts["failed"] += 1
+                label = f"whisper {model_name}"
 
-            write_section(output, index, title, body)
+            write_section(output, index, title, body or "[No transcript]")
             statuses[item["id"]] = outcome or "pending"
             write_status_file(status_path, statuses)
+            if outcome in ("ok", "missing") and body:
+                remember(item["id"], title, label, body, outcome)
             if stopped:
                 break
             if args.delay > 0 and index < len(items):
                 time.sleep(args.delay)
 
     print(
-        f"Done: {counts['ok']} downloaded, {counts['cached']} cached, "
-        f"{counts['skipped']} skipped, {counts['missing']} without transcripts, "
+        f"Done: {counts['ok']} transcribed, {counts['cached']} cached, "
+        f"{counts['missing']} without audio/speech, "
         f"{counts['failed']} failed. Saved to {output_path}",
         file=sys.stderr,
     )
