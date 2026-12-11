@@ -1,0 +1,62 @@
+# model: ggml-large-v3
+========================================================================
+[47] https://www.instagram.com/reel/DYxptf6SkdR/
+STATUS: OK
+DURATION: 0:25   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Here are 5 foods for better skin without any collagen powders.
+[0:03 - 0:07] 1. Bell peppers or oranges for vitamin C, because vitamin C helps your body make collagen.
+[0:07 - 0:11] 2. Actual collagen-rich foods like bone broth or meat with the skin on.
+[0:11 - 0:14] 3. Salmon or sardines for omega-3 fats.
+[0:14 - 0:15] 4. Pumpkin seeds for zinc.
+[0:15 - 0:17] 5. Berries for antioxidants.
+[0:17 - 0:22] You could have all the skincare in the world, but if your diet is trash, your skin will reflect it.
+[0:22 - 0:25] Send this to a friend who owns 12 serums but forgets to eat real food.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] semana
+[0:00] 5 Foods for Skin
+[0:00] 4 प्र
+[0:00 - 0:02] ANG COLLAGEN POWDERS
+[0:01] 0008 for
+[0:02] ‘oods for
+[0:02] ollag
+[0:03] One’
+[0:03 - 0:17] 1. Bell peppers/oranges
+[0:05] — sii
+[0:05] ४0200.
+[0:05] ded
+[0:05] abil,
+[0:06] स्लो
+[0:06] helps)”
+[0:08 - 0:17] 2. Bone broth/fish skin
+[0:09] Yap
+[0:10] broth
+[0:11] x Skin
+[0:12] Salmon:
+[0:12] fab
+[0:12 - 0:17] 3\ Salmon/sardines
+[0:13] a या.
+[0:13] tah
+[0:14 - 0:17] 4. Pumpkin seeds
+[0:16] Eve
+[0:16 - 0:17] os Berries
+[0:17] was
+[0:17] fii
+[0:17] ल्‍_ मु
+[0:17] antio ok
+[0:18] Amy
+[0:18 - 0:21] Skincare won't save
+[0:18 - 0:21] a garbage diet
+[0:19] न्न्ड््र
+[0:19] onld?
+[0:19] Pah
+[0:20] ma ७
+[0:20] Wisg
+[0:21] ट्छू
+[0:21] Treflect!
+[0:22] _ sigs
+[0:22] ito)
+[0:23] all

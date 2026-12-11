@@ -1,0 +1,77 @@
+# model: ggml-large-v3
+========================================================================
+[19] https://www.instagram.com/reel/DZ3-5ZTx7Bu/
+STATUS: OK
+DURATION: 0:24   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Top three ways to suppress your appetite in an aggressive calorie deficit.
+[0:03 - 0:07] Number one, swap rice for potatoes. They're more satiating,
+[0:07 - 0:12] higher volume and more nutrient dense. Number two, blast through packs of sugar-free gum.
+[0:12 - 0:16] This will keep your mouth occupied so you're less likely to mindlessly snack.
+[0:16 - 0:19] Number one, slam diet sodas. The carbonation will increase fullness
+[0:19 - 0:23] while the caffeine can suppress your appetite. Send this to someone starving on the cut.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] wee
+[0:00] vol
+[0:00 - 0:03] 3. APPETITE HACKS
+[0:01] loa.
+[0:01] rts
+[0:02] leat.
+[0:02] <3 577 6६1॥165॥19 (0105
+[0:02] iggressiv,
+[0:03] lori.
+[0:03] he हे
+[0:03] defi
+[0:03] at a
+[0:04] NU ee
+[0:04] one 4
+[0:05] iff
+[0:05] [/ potatoes
+[0:05 - 0:07] NY ee
+[0:06] हैँ
+[0:06] a_ 2०७
+[0:06 - 0:08] ore >)
+[0:07] rl can
+[0:07] a ay
+[0:07] lav
+[0:08] NV Ge
+[0:08] iff
+[0:09 - 0:12] SE ET WEEN, MEALS
+[0:09 - 0:15] CONTROL CRAVINGS
+[0:10] \ Sot
+[0:10] Ad 4
+[0:10] rey
+[0:11] \ Sst
+[0:11] हैँ
+[0:11] 51097
+[0:12] his
+[0:12 - 0:13] — ar RHINE *
+[0:13] हराया
+[0:13] of = MEALS
+[0:13] cupied
+[0:14] eee
+[0:14] ne MEALS
+[0:15] ETWEEN|MEALS
+[0:15] min
+[0:16 - 0:20] CARBONATION + CAFFEINE
+[0:17] =H मर
+[0:17] Naw,
+[0:17] Lbs
+[0:18] wee
+[0:18] es पु
+[0:18] carb:
+[0:18] onan
+[0:19] i 9०
+[0:19] Ae a
+[0:19] ullness
+[0:20] Ki em
+[0:20] iffeine १
+[0:21] हैँ
+[0:21] / your
+[0:23] STOP STARVING
+[0:23] TROUGH YOUR CUT
+[0:23] ita
+[0:23] rving

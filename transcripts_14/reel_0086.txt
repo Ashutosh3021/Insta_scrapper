@@ -1,0 +1,53 @@
+# model: ggml-large-v3
+========================================================================
+[86] https://www.instagram.com/reel/DYAEtSExjG3/
+STATUS: OK
+DURATION: 0:26   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 37 of cutting as a student, let's go.
+[0:03 - 0:05] Starting off with eggs, hash browns, and fruits.
+[0:05 - 0:07] Then we headed out to wash the cars.
+[0:07 - 0:08] It was a super sunny day.
+[0:08 - 0:10] Had some cookies, then devoured a salad with tuna.
+[0:10 - 0:12] Had an entire honeydew melon.
+[0:12 - 0:14] Got hungry, so we had some chicken and rice
+[0:14 - 0:15] with some greens.
+[0:15 - 0:17] The homie brought some snacks from Japan,
+[0:17 - 0:18] so you know we had to try them.
+[0:18 - 0:20] After that, we hit a little Don's Run.
+[0:20 - 0:22] Then we headed back to play some Keep Up,
+[0:22 - 0:24] ending off the day with even more snacks.
+[0:24 - 0:26] Check back tomorrow for day 38.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] eon
+[0:00] _ fae |
+[0:03] a ya,
+[0:03] ie co
+[0:04] haste.
+[0:05] Sr, a =
+[0:06] Baas
+[0:07] So 60
+[0:07] ie CR
+[0:07] ०४४३५
+[0:08] CEN)
+[0:10] wae,
+[0:10] Pree:
+[0:10] a है
+[0:10] poe
+[0:13] Assy
+[0:13] aay
+[0:13] हब के
+[0:13] 130
+[0:15] aon
+[0:15] Ss ie
+[0:16] snacks
+[0:17] ree
+[0:19] jetie)
+[0:21] a aS
+[0:21] play
+[0:22] Endi
+[0:24] A के
+[0:25] हैक

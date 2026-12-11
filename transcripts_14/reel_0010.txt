@@ -1,0 +1,47 @@
+# model: ggml-large-v3
+========================================================================
+[10] https://www.instagram.com/reel/DaYi7NxhSt3/
+STATUS: OK
+DURATION: 0:19   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] If you knew you were only 50 failures away from your goal, how fast would you want to fail?
+[0:04 - 0:08] We spend so much time trying to avoid mistakes when mistakes are what actually make us grow.
+[0:08 - 0:11] Think about it, if you erased every mistake you've ever made,
+[0:11 - 0:14] you've effectively erased the person those mistakes created.
+[0:14 - 0:19] So stop being afraid of failure. Every mistake means you're one step closer.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] wer
+[0:00] AN am
+[0:00] aay
+[0:00] ५ knew
+[0:01] i dv Of
+[0:02] ५ goal
+[0:03] Sum
+[0:04] fail?
+[0:05] ich
+[0:06] er 5
+[0:07] wl iy)
+[0:07] 4 are)
+[0:08] ५9109
+[0:09] out
+[0:09 - 0:10] श्र
+[0:12] rhe
+[0:13] नबश्र
+[0:13] PrN
+[0:13] Nee
+[0:14] FAIR
+[0:15] Pre
+[0:15] ved
+[0:15] Rea
+[0:15] mie
+[0:16] axe
+[0:17] me GF
+[0:17] mistake
+[0:18] 1110
+[0:18] iS हे
+[0:19] Sil]
+[0:19] Ree
+[0:19] tae a

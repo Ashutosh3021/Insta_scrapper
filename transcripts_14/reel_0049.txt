@@ -1,0 +1,83 @@
+# model: ggml-large-v3
+========================================================================
+[49] https://www.instagram.com/reel/DYv849Ox3fW/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] Organic doesn't mean what you think it means organic doesn't mean grown from nature because all potatoes are grown from nature the label means
+[0:06 - 0:11] It followed specific farming regulations for produce that usually means no synthetic fertilizers
+[0:11 - 0:14] No GMOs and only certain approved pesticides for meat and dairy
+[0:14 - 0:18] It also involves things like organic feed and stricter animal production rules
+[0:18 - 0:21] So organic doesn't automatically mean healthier cleaner or pesticide free
+[0:21 - 0:27] It means certified differently than conventional food send this to someone who thinks organic just means from the earth
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] “aay | ama
+[0:00] Fete
+[0:00] tga
+[0:02] Organi
+[0:02] १७७
+[0:03] aad
+[0:03] mls CER
+[0:03] bana
+[0:03] rom
+[0:03] \ Pls
+[0:04] By ही
+[0:04] Ma Tm:
+[0:04] potatoe
+[0:04] eas
+[0:05] tll
+[0:05] eet
+[0:05] है id
+[0:05] / ee ia—
+[0:06] ‘means
+[0:07] “fel
+[0:07] specific
+[0:07 - 0:08] Centified rules
+[0:08] Onganic
+[0:08] ४८५
+[0:08] ail
+[0:08] [६1015
+[0:08] reg
+[0:09] 0180 inputs
+[0:09 - 0:13] Produce
+[0:10] yint
+[0:10 - 0:13] Restricted inputs
+[0:11] tll
+[0:11] PE: mE
+[0:12] 0 कट
+[0:12] vet
+[0:12] sme ~
+[0:13] a आस
+[0:13] pes
+[0:14] and
+[0:15] Ive
+[0:16] feed
+[0:17] poi
+[0:17] 12807
+[0:17] 12201॥68106॥/॥॥8३
+[0:17] 8४2८5
+[0:18] <s sy
+[0:18] 50७
+[0:19] One
+[0:19] gautomatic
+[0:19] ally,
+[0:19] lis
+[0:20] eaten Tr,
+[0:21] voll»
+[0:21] Osganic certified
+[0:21] Significantly eee
+[0:21] ileal
+[0:21] hb Ves
+[0:22] All
+[0:22] means
+[0:22] Pas
+[0:23] erently,
+[0:23] । ६ Ae
+[0:24] Novell onganic products
+[0:24] are worthit
+[0:25] 1118011
+[0:25] ९ xe
+[0:26] just

@@ -1,0 +1,58 @@
+# model: ggml-large-v3
+========================================================================
+[60] https://www.instagram.com/reel/DYiQtGqyeS7/
+STATUS: OK
+DURATION: 0:23   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] You did not gain 3 pounds of fat overnight.
+[0:02 - 0:03] Relax.
+[0:03 - 0:06] Here are 3 reasons your weight jumps in a calorie deficit.
+[0:06 - 0:07] 1. Sodium.
+[0:07 - 0:09] A salty meal can make you hold more water.
+[0:09 - 0:10] 2. Carbs.
+[0:10 - 0:12] When you store carbs as glycogen, water comes with it.
+[0:12 - 0:13] 3. Food volume.
+[0:13 - 0:17] Sometimes there's literally just more food sitting in your digestive system than normal.
+[0:17 - 0:20] Look at the overall trend, not just one bad morning.
+[0:20 - 0:23] Send this to someone who lets the scale ruin their whole day.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Wait
+[0:00] Be i
+[0:00 - 0:01] Increases (NOT FAT)
+[0:00 - 0:02] 3)Reasons Your Weight
+[0:01] ees
+[0:02] Pee:
+[0:02] 225 (NOT FAT)
+[0:03] are
+[0:04] weight
+[0:05] ae im)
+[0:05] calorie:
+[0:06] Sciam
+[0:06] है aS
+[0:07] Sality,
+[0:07 - 0:15] ; Sodium
+[0:09] 3 ils Spam
+[0:09 - 0:17] 2. Carbs
+[0:10] ama
+[0:10] 1४] 5
+[0:12] ite
+[0:13] ALE
+[0:13] Food
+[0:13 - 0:17] 3. Food volume
+[0:14] a Bs
+[0:14] fies
+[0:14] there
+[0:15] more
+[0:16] eect
+[0:16] Clie)
+[0:17] 1 की
+[0:17] than
+[0:18] overall
+[0:18 - 0:20] Trends > One Day
+[0:19] not;
+[0:22] ae Gm)
+[0:22] =—_-—clclUC ro
+[0:22] their

@@ -1,0 +1,45 @@
+# model: ggml-large-v3
+========================================================================
+[46] https://www.instagram.com/reel/DYya0oFRB16/
+STATUS: OK
+DURATION: 0:25   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] This bag has been saving my life for the cut and my gut health.
+[0:04 - 0:07] It's powdered psyllium husk, which is almost entirely fiber.
+[0:07 - 0:09] I like to add it to my soup or yogurt bowls,
+[0:09 - 0:11] which will really thicken it up to increase the volume.
+[0:11 - 0:15] And it'll also keep me more full because I'm essentially just adding more fiber.
+[0:15 - 0:18] I got this bowl of soup right here and I'm gonna add around 10 grams of this stuff.
+[0:18 - 0:21] But if it's your first time, don't try adding more than 5 grams at once
+[0:21 - 0:23] or your stomach will hate you.
+[0:23 - 0:24] Try this out and thank me later.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ij Cheat Code: uN
+[0:00 - 0:02] ‘ Psyllium husk
+[0:01] (Cuttin
+[0:01] heat C
+[0:01] ode
+[0:01] jumhusk
+[0:02 - 0:03] Cutting Cheat\Code: il
+[0:03] जा! husk
+[0:03] tid — Ee
+[0:03] set
+[0:04] ToS इन
+[0:10] thi
+[0:11] il 4
+[0:12] eep
+[0:12] lis
+[0:13] Kal
+[0:15] waka, |
+[0:15] thishe =
+[0:16] Kit
+[0:16] me a 4
+[0:17] "yy sles
+[0:18] sao,
+[0:19] Rad
+[0:19] a Eg,
+[0:21] af ₹530/
+[0:23] hog

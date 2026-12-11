@@ -1,0 +1,52 @@
+# model: ggml-large-v3
+========================================================================
+[72] https://www.instagram.com/reel/DYWBFddxjG4/
+STATUS: OK
+DURATION: 0:24   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] Stop injecting melanotan.
+[0:01 - 0:03] With peptides being hotter than ever,
+[0:03 - 0:06] more and more people are looking towards melanotan.
+[0:06 - 0:07] But it never looks natural.
+[0:07 - 0:09] It has such a distinct and obvious look.
+[0:09 - 0:12] People end up looking like nacho cheese flavored Doritos
+[0:12 - 0:14] with additional dark moles on their skin.
+[0:14 - 0:16] If you want a tan, wear some SPF
+[0:16 - 0:17] and go get some natural sunlight.
+[0:17 - 0:20] The sun has many benefits above just vitamin D
+[0:20 - 0:22] in regulating your circadian rhythm.
+[0:22 - 0:24] Send this to a friend who needs a tan.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Stop
+[0:01] ela
+[0:01] notan
+[0:02] SS aa
+[0:02] esi. 2
+[0:02] ibe
+[0:03] lever
+[0:03] i iad
+[0:04] people)
+[0:05] 10041
+[0:06] Burt
+[0:10] eardt
+[0:10 - 0:13] Doritas
+[0:10 - 0:13] NACHO
+[0:11] cheese
+[0:11 - 0:13] ०००४
+[0:13] mmr
+[0:13] moles)
+[0:15] foul oS
+[0:16] Eine]
+[0:17] a बल-
+[0:18] at ad
+[0:18] oss &
+[0:19] a का
+[0:20] regulating
+[0:21] inl
+[0:21] ayy
+[0:21] circadian
+[0:21] श्बे
+[0:23] 0७७७४

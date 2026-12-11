@@ -1,0 +1,52 @@
+# model: ggml-large-v3
+========================================================================
+[71] https://www.instagram.com/reel/DYX5E7rSyod/
+STATUS: OK
+DURATION: 0:22   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] You're burning no calories on the treadmill, if you're holding on for support.
+[0:03 - 0:08] By leaning on the machine, you're making it way easier and burning significantly less calories than you expect.
+[0:08 - 0:15] Instead of cranking up the incline to Mount Everest levels and bumping up the speed, drop your ego and lower the speed or incline.
+[0:15 - 0:19] It'll burn more calories, feel better, and make cardio way more enjoyable.
+[0:19 - 0:22] Send this to a friend that grabs the treadmill handles for dear life.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ror
+[0:00] uRning
+[0:01] we ies
+[0:02] Eororororo 17“ |
+[0:02] admill
+[0:03] Bo"o"orero 12” |
+[0:04] 1! यह
+[0:05 - 0:08] Less work
+[0:05 - 0:08] less calories
+[0:06] a Sm."
+[0:07] a Cm,
+[0:07] Significant
+[0:08] lon
+[0:09] प्र
+[0:09] Instead
+[0:10] inelinea’ |
+[0:11] Mievers
+[0:12] a ie,’
+[0:12] Ss रू -|
+[0:12] thes
+[0:12 - 0:14] Let golofi
+[0:12 - 0:14] your ego
+[0:13] अली
+[0:13] Ce nd
+[0:14] a me.
+[0:16] दिख
+[0:16] calor
+[0:16 - 0:17] Cardio will become
+[0:16 - 0:18] enjoyable
+[0:17] and a
+[0:18] Cardiowill 4
+[0:18] a! सामि
+[0:19] all
+[0:19] प्र
+[0:21] moe
+[0:21] handles
+[0:21] | # eee

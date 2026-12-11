@@ -1,0 +1,98 @@
+# model: ggml-large-v3
+========================================================================
+[133] https://www.instagram.com/reel/DW7p_oEkSpN/
+STATUS: OK
+DURATION: 0:38   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 12 of cutting as a university student, let's go.
+[0:02 - 0:05] Started the day off with ground turkey and rice,
+[0:05 - 0:07] strawberries, and a ginger ale zero.
+[0:07 - 0:08] Made the pre-workout shake.
+[0:08 - 0:11] This was genuinely the most vile pre-workout flavor
+[0:11 - 0:12] I've ever tasted in my life.
+[0:12 - 0:13] Good doses though.
+[0:13 - 0:14] Some clips from the upper body lift.
+[0:14 - 0:17] Shout out to Unc in the back of the room hyping me up.
+[0:17 - 0:19] I'm getting leaner, but I'm also feeling way more depleted.
+[0:19 - 0:21] I just need more time, but we're on the right track.
+[0:21 - 0:22] Flash cards on the treadmill.
+[0:22 - 0:24] Grabbed a protein smoothie.
+[0:24 - 0:25] Look at this note, made my day.
+[0:25 - 0:27] Constructed some Vietnamese spring rolls.
+[0:27 - 0:28] Shout out my Viet homies.
+[0:28 - 0:30] With the low calorie peanut sauce.
+[0:30 - 0:32] Made a stupid amount of flash cards.
+[0:32 - 0:35] Then we had shrimp, walnuts, raisins, and that tadik.
+[0:35 - 0:36] Ending off with some flash cards.
+[0:36 - 0:38] Check back tomorrow for day 13.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] Lol
+[0:01] stud
+[0:01] ent Diet
+[0:01] university)
+[0:01 - 0:02] 17120
+[0:02] Diet
+[0:02] ali
+[0:03] कु कु
+[0:03] woe
+[0:03] ont 3." के
+[0:03] प्र
+[0:04] > non
+[0:04] 3 पक
+[0:04] mite, dil. itu
+[0:04] a! as ile
+[0:05] ५ Strawberic——=
+[0:07] ney
+[0:07] “श्र डरे
+[0:07] 2८८. २
+[0:07] "63५
+[0:07] ned
+[0:07] ५०५
+[0:08] shake
+[0:09] genuinely
+[0:10] ae, च्स्ल
+[0:10] ~pre
+[0:10] bail
+[0:11] GN a”.
+[0:11] evel
+[0:13] mend
+[0:18] Iso
+[0:19] lepleted
+[0:21] tbh
+[0:22] ने + वचन
+[0:22] \ Pas.
+[0:22] fod
+[0:23] USS
+[0:23] AVA
+[0:23] rotein
+[0:24] AY oO
+[0:24] dere ७७७५ cult
+[0:24] and got जद
+[0:24] shu ayer
+[0:24 - 0:25] Hae & greoe
+[0:25] ०००७ तलजर HY 0००
+[0:25] Leee ७०-२३:७५६ cit
+[0:25] one
+[0:25] Nd good
+[0:25] we St
+[0:25] aye
+[0:25] day,
+[0:26] aun
+[0:26] ] some
+[0:27] Gren
+[0:27] LAN
+[0:27] rolls
+[0:28] View हे
+[0:31] ihe
+[0:31] aan
+[0:33] vig
+[0:33] q है.
+[0:34] 52-22,
+[0:34] 4. phe AS
+[0:34] Pathat
+[0:34] I id
+[0:37] tomorio
+[0:37] 208 mit छह उ

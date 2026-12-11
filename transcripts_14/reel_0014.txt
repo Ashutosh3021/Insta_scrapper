@@ -1,0 +1,167 @@
+# model: ggml-large-v3
+========================================================================
+[14] https://www.instagram.com/reel/DaMiQB2RxIX/
+STATUS: OK
+DURATION: 0:46   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] you're probably dehydrated and you don't even know it.
+[0:02 - 0:04] So I'm gonna put you onto some free game.
+[0:04 - 0:05] Forget the coconut water.
+[0:05 - 0:08] Forget those poorly dosed electrolyte packets.
+[0:08 - 0:09] This is all you need.
+[0:09 - 0:12] Number one, salt, any type of salt.
+[0:12 - 0:14] Oh, but what about pink Himalayan sea salt?
+[0:14 - 0:15] What about Celtic salt?
+[0:15 - 0:17] It doesn't matter.
+[0:17 - 0:19] They have like trace amounts of those minerals.
+[0:19 - 0:20] It doesn't matter, okay?
+[0:20 - 0:22] Second, potassium.
+[0:22 - 0:25] You could use whatever ratio of potassium to sodium you want.
+[0:25 - 0:27] Right now, I'm doing one-to-one.
+[0:27 - 0:29] Lastly, the one that everybody forgets about,
+[0:30 - 0:30] magnesium.
+[0:30 - 0:32] Now, there's two options, okay?
+[0:32 - 0:35] Magnesium bisglycinate, take this one hour before bed.
+[0:35 - 0:37] 200 to 400 milligrams,
+[0:37 - 0:39] you're gonna have the best dreams of your life.
+[0:39 - 0:41] The other option, magnesium citrate.
+[0:41 - 0:44] Now, this is a mild laxative, so be careful.
+[0:44 - 0:46] Save this video and thank me later.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] + 1 wien
+[0:00] ' 2०4
+[0:01] \ जे के।
+[0:01] y Rw b>
+[0:01] dehydrated
+[0:01] ome
+[0:01] Smt I
+[0:02] ८15
+[0:02] Aan
+[0:02] EAs.
+[0:03] (4015
+[0:03] =some_
+[0:04] TROLYTES"
+[0:04] beater]
+[0:04] gest
+[0:04] अपन हे
+[0:04] wane
+[0:05] tit लिन
+[0:05] iss
+[0:05] wwe
+[0:05] एज ७.
+[0:05] coconut.
+[0:06] Ass
+[0:06] Mog
+[0:06] ७ 3:22
+[0:07] ०1 22 Yq
+[0:07] = electrolyte
+[0:08] >) eins
+[0:08] = This
+[0:09] र् aA wie
+[0:10] “avis
+[0:10] iwi
+[0:11] TBS
+[0:11] Pi Wy
+[0:12] wei
+[0:12] ela
+[0:13] Ass
+[0:13] Ap ain
+[0:13] 2 Himalayan
+[0:14] What_
+[0:15] TIES
+[0:15] 4 क्राक्ष के
+[0:16] ete)
+[0:16] doesn't
+[0:16] exo
+[0:16] vugnesium
+[0:16] So Seer
+[0:17] wwe
+[0:17] =have_
+[0:18] Aww
+[0:18] amounts
+[0:19] Ty 0
+[0:19] sina
+[0:19] em is
+[0:19] vugnesium
+[0:19] Scene Segoe ee
+[0:19 - 0:20] TES
+[0:20] wine
+[0:20] eli
+[0:20 - 0:22] ८ eee
+[0:21] iss
+[0:21] Second
+[0:22] TROLYATES'
+[0:22] पा 7:27
+[0:22] agnésir
+[0:22] Same है
+[0:22] Magn’
+[0:22] Ses.
+[0:22 - 0:24] potassium)
+[0:23] =a oy
+[0:23] bad
+[0:23] whatever
+[0:23] Nag
+[0:23] ८ eae.
+[0:24] favies
+[0:24] janis
+[0:25] EEE
+[0:25] YATES!
+[0:25] ect
+[0:25] Sates 2
+[0:25] 20m
+[0:26] ७५.१
+[0:26] 2 । wiwie
+[0:26] प्र
+[0:26] eli
+[0:27] nt EETRO
+[0:28] EEE
+[0:28] ‘TROLYTESHO
+[0:28] =that
+[0:28] ee 8 2
+[0:28] Sete हे
+[0:28] mma
+[0:28] 20m
+[0:30] wine
+[0:30] gne
+[0:30] sium
+[0:31] — two
+[0:31] “sje
+[0:33] «wee
+[0:33] nun
+[0:34] = this
+[0:35] TBS
+[0:36] She
+[0:37] = EETRO
+[0:37] Sean
+[0:37] =going_,
+[0:37] agnesi
+[0:37] Nag
+[0:38] men
+[0:38] ait /
+[0:38] अंडा
+[0:38] sla |
+[0:39] xox
+[0:39] She
+[0:39] "iat
+[0:40] TiS
+[0:40] Pri
+[0:40] = magnesium
+[0:41] TES
+[0:41] lel
+[0:41] itrate_
+[0:41] eae
+[0:42] =e E Gil
+[0:42] ~A- ww
+[0:43] =i EGTRO
+[0:43] mA wien
+[0:43] amd
+[0:43] ative
+[0:44] =z EGiil
+[0:45] “गा5:
+[0:45] AW) कक्ष
+[0:45] ideo _,
+[0:45] eae) i
+[0:46] later.

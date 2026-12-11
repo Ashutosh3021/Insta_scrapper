@@ -1,0 +1,111 @@
+# model: ggml-large-v3
+========================================================================
+[113] https://www.instagram.com/reel/DXVksFYEc2E/
+STATUS: OK
+DURATION: 0:50   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 22 of cutting as a university student, let's go.
+[0:02 - 0:04] To fuel up for our exam today,
+[0:04 - 0:05] we had some ground chicken and rice
+[0:05 - 0:07] with some kiwis on the side.
+[0:07 - 0:10] Pre-exam interview, we're feeling real good, I'm ready.
+[0:10 - 0:14] Exam done, absolute life work, let's go.
+[0:14 - 0:15] For the pre-workout meal,
+[0:15 - 0:17] we devoured the entire container of pineapples.
+[0:17 - 0:18] It was so good.
+[0:18 - 0:20] We constructed the usual pre-workout stack
+[0:20 - 0:21] for the lift today.
+[0:21 - 0:23] Two more final exams left.
+[0:23 - 0:25] Little mid-workout rice krispies.
+[0:25 - 0:27] On a side note, either in person or in the DMs,
+[0:27 - 0:29] a lot of you guys have been letting me know
+[0:29 - 0:30] that the oats recipe was really good,
+[0:30 - 0:31] so I'll try to put out more.
+[0:31 - 0:32] Peep the pump though.
+[0:32 - 0:34] Came home to a massive salad
+[0:34 - 0:36] with some egg whites and Coke Zero on the side.
+[0:36 - 0:38] Is it really a full day of eating
+[0:38 - 0:39] if I'm not having a lot of sweets after?
+[0:39 - 0:40] Come on now.
+[0:40 - 0:41] Study sesh did not record.
+[0:41 - 0:44] It's okay though, because we had this delicious pizza
+[0:44 - 0:47] and I definitely did not demolish half of this.
+[0:47 - 0:48] Ended off with flashcards.
+[0:48 - 0:50] Check back tomorrow for day 23.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Day 22 of Cuttin
+[0:01] Day22cf
+[0:01] mrstudentDiet
+[0:01] iversity,
+[0:02] bis
+[0:04] i कण
+[0:04] ot ae
+[0:04] st प
+[0:04] prt
+[0:04] vey
+[0:04] 40०3 =”
+[0:05] ०००० 4
+[0:06] kiwis
+[0:07] re-exa
+[0:08] InteRview
+[0:09] feeling
+[0:10] ready;
+[0:12] Absolute
+[0:13] whe
+[0:13] work
+[0:14] Sly,
+[0:14] \ tet
+[0:15] फल फ
+[0:15] ned
+[0:16] entire
+[0:20] kou
+[0:21] today
+[0:23] ons
+[0:24] Rice
+[0:26] 1000
+[0:26] wie
+[0:26] फेज
+[0:26] RSS
+[0:26] | either आर्य
+[0:27] 077
+[0:27] lit
+[0:27] 4 ms
+[0:27] At of
+[0:27] DMs, itll
+[0:28] 10770
+[0:28] 185.
+[0:28] have -
+[0:29] Pree
+[0:29] ५2८
+[0:29] Siew
+[0:29] ree @: 4
+[0:29] oats
+[0:30] ++166
+[0:30] Oey
+[0:30] >) pie
+[0:31] 000
+[0:31] ५702.
+[0:31] ant
+[0:31] more F
+[0:32] pump
+[0:34] Salefe|
+[0:36] ret |
+[0:39] eets
+[0:40] Study
+[0:41] nae
+[0:42] hes
+[0:43] Aad
+[0:43] i od
+[0:44] nes
+[0:45] te a “वकाकतततत-
+[0:45] idefin
+[0:46] ional
+[0:46] lena और
+[0:47] ear
+[0:47] avo
+[0:47] 7) Ended
+[0:48] ards
+[0:49] tomorrow

@@ -1,0 +1,99 @@
+# model: ggml-large-v3
+========================================================================
+[126] https://www.instagram.com/reel/DXDpzRbka3n/
+STATUS: OK
+DURATION: 0:41   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] day 15 of cutting as a university student let's go started off the day with banana chocolate peanut
+[0:05 - 0:10] butter oats and some cantaloupe pulled up to the clinic to volunteer the weather's good i'm feeling
+[0:10 - 0:15] good let's go just finished my shift really tired but i love talking to all the patients i had a lot
+[0:15 - 0:21] of persian patients today asked to specifically see me absolutely made my day i love them flash
+[0:21 - 0:26] cards on the treadmill of course refueled with egg whites and a huge salad future are here we
+[0:26 - 0:30] went to a persian gathering with lots of amazing food but you guys know i would never cheat on my
+[0:30 - 0:39] diet and unironically devour over 5 000 calories right oh my look at the food keep the post binge
+[0:39 - 0:41] pump check back tomorrow for day 16
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] dS हि Cutt
+[0:00] ett
+[0:01] WayalotofiCutting
+[0:01] [011 1101) 61:
+[0:01] Bat
+[0:01] Edi =
+[0:02] Dewy
+[0:02] ॥ 1 11110
+[0:02] edition
+[0:02] हरे
+[0:03] Citi
+[0:03] Day 15 of
+[0:03] ing)
+[0:03] UniStudent
+[0:03] “Refeed
+[0:05] _ Peanut:
+[0:06] Mra
+[0:06] ‘andi
+[0:07] i) अका.
+[0:07] Pulled
+[0:07] AVE OSA
+[0:09] weather's
+[0:09] XYET OSA
+[0:10] a अा-
+[0:10] feeling
+[0:11] [bs i
+[0:11] ‘Aisin
+[0:12] Sin
+[0:12] pes
+[0:12] Lite
+[0:13] but है,
+[0:14] Rie
+[0:14] talking
+[0:16] one
+[0:16] ‘Persian
+[0:17] \ ask
+[0:17] लि i
+[0:18] sari cares
+[0:19] ) Avia
+[0:21] 2 SHB थ
+[0:21] cms
+[0:21] Acs
+[0:21] jae हिट
+[0:21] 0 om
+[0:21] lasheards
+[0:22] S58
+[0:22] 28 s4gy oo) eogn
+[0:22] po a
+[0:22] eadmill,
+[0:23] Pia >
+[0:23] Refueled ७
+[0:24] nen XN
+[0:24] oie
+[0:24] ‘and
+[0:25] ES, We
+[0:27] gathering
+[0:28] amazing
+[0:29] ow ८
+[0:31] mad
+[0:31] uni
+[0:31] ronicall
+[0:32] devour
+[0:33] ४000
+[0:34] calo
+[0:34] nies,
+[0:35] right
+[0:36] lonhy racorcled @ smell
+[0:36] Vim
+[0:37] lonly recorded.a small
+[0:37] fraction of
+[0:37] tat
+[0:37] yeeeg
+[0:37] Net
+[0:37] yfood
+[0:37] LOGAN
+[0:37] 1M yay Hy OOO
+[0:38] ithe
+[0:39] ray
+[0:39] MES
+[0:40] a किन
+[0:40] for

@@ -1,0 +1,90 @@
+# model: ggml-large-v3
+========================================================================
+[137] https://www.instagram.com/reel/DW2SLv3D_i2/
+STATUS: OK
+DURATION: 0:37   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] This sounds stupid, but it helped me lose over 100 pounds.
+[0:03 - 0:04] Things I wish I knew before my first cut.
+[0:04 - 0:08] Instead of focusing on eating less, I started focusing on getting more bites out of my food.
+[0:08 - 0:12] I switched to using a small spoon and it completely changed how I diet.
+[0:12 - 0:15] You get way more bites, so it feels like you're actually eating more food
+[0:15 - 0:18] and you slow down your eating without even thinking about it.
+[0:18 - 0:21] Most people fail their cuts because they rush their meals and stay hungry.
+[0:21 - 0:24] When you eat slower, your body actually has enough time to send signals to your brain
+[0:24 - 0:27] to tell yourself that you're full, so you stop eating sooner.
+[0:27 - 0:31] This is one of the small habits that helped me lose over 100 pounds and keep it on.
+[0:31 - 0:33] Don't just think, how can I eat less?
+[0:33 - 0:35] Think, how can I make this meal last longer?
+[0:35 - 0:37] Save this and try this on your next meal.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Lostil0Orlns
+[0:00] die
+[0:00] Sounds
+[0:01 - 0:02] Ibs)
+[0:02] 100
+[0:03] Ady
+[0:03 - 0:04] i|WishillKnew
+[0:05] a te.
+[0:05] Instead
+[0:06] aid
+[0:06] dessig
+[0:07] ॥ eas
+[0:07] focusing
+[0:08] ; Seelam
+[0:08] Mhy
+[0:09] : 7 UsclalSMAUspoon}
+[0:09] Ahi;
+[0:09] Switched
+[0:10] ॥ ॥ WEL AL
+[0:10] कहे.
+[0:10] Spoon
+[0:10] oat See
+[0:10 - 0:11] | Use a SMALL <
+[0:11] Wo an i]
+[0:11] chtagged
+[0:11] 2 gt Te
+[0:12] "You
+[0:13 - 0:17] Mone) bites—imorel
+[0:14] actua
+[0:14 - 0:17] Bie Feels likermone}t ood)
+[0:15] ) Geelsikemare ton
+[0:15] 1०1० |
+[0:16] More) bites —imonelsatistaction
+[0:16] Eetdonernctorelly
+[0:16] your
+[0:17] Eatslowemnaturallyy
+[0:18] Most
+[0:19] cuts
+[0:20] meals
+[0:21] Testy
+[0:21] Hrailitheigeut
+[0:22] iiEatslowen=tullentaster
+[0:22] your
+[0:23] _ | Getelamer=illertastep
+[0:23] diy
+[0:23] enough
+[0:24] _. fetsfomeretulintester
+[0:24] air
+[0:24] signals
+[0:25] 7 ctetavereultartastep
+[0:25] yourself
+[0:25] १ ५७
+[0:26] T Eetebmer=tuller tester
+[0:28] shite:
+[0:28 - 0:29] 7 tote pte
+[0:30] -itas( beget)
+[0:30] pounds)
+[0:31] tas (bopettt)
+[0:32 - 0:33] lest
+[0:32 - 0:34] iMake,yourymeals)
+[0:33] Mekeyeurmcels
+[0:33] Think,
+[0:34] meal
+[0:35] 53५6
+[0:36] 7 SNES:
+[0:36] हे d
+[0:36] thi

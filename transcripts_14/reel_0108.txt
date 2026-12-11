@@ -1,0 +1,108 @@
+# model: ggml-large-v3
+========================================================================
+[108] https://www.instagram.com/reel/DXdjIlikVdu/
+STATUS: OK
+DURATION: 0:50   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 25 of cutting as a university student, let's go.
+[0:03 - 0:05] Started with rice, chicken kebab, and strawberries.
+[0:05 - 0:07] Hopped into the first study session of the day.
+[0:07 - 0:08] This was a long one.
+[0:08 - 0:11] For a pre-workout snack, we had some cookies and pineapples.
+[0:11 - 0:14] Believe it or not, we're not having energy drinks or pre-workout.
+[0:14 - 0:16] We're having straight espresso today.
+[0:16 - 0:17] Had a little leg day today.
+[0:17 - 0:21] You know the leg day is good when you have less definition after the workout than beginning.
+[0:21 - 0:23] We hit the usual treadmill and flashcards.
+[0:23 - 0:25] Came home to a massive salad, a cup of egg whites,
+[0:25 - 0:28] roasted black-eyed peas, and some fruits on the side.
+[0:28 - 0:31] So it turns out I was actually more focused than my camera.
+[0:31 - 0:33] We celebrated Taco Tuesday with the homies.
+[0:33 - 0:36] We made shrimp and chicken tacos with some corn salad and pineapple salsa.
+[0:36 - 0:38] I would only eat two, of course.
+[0:38 - 0:40] I low-key had a better pump after eating than from the gym.
+[0:40 - 0:42] Shout out insulin sensitivity.
+[0:42 - 0:43] Would I survive a paper cut?
+[0:43 - 0:45] Burned off the food with some spike ball.
+[0:45 - 0:47] Came back to devour Ninja Creamies.
+[0:47 - 0:49] Check back tomorrow for day 26.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] लिन
+[0:00] Day 29 0160
+[0:01] f: एज
+[0:01] ip ju
+[0:01 - 0:02] “Day 26 of Cutting
+[0:01 - 0:02] Uni Student Diet
+[0:02] Let's
+[0:03] eae
+[0:03] Started
+[0:04] ok mchicken
+[0:07] day
+[0:08] one
+[0:09] val
+[0:09] snack
+[0:10] cookies
+[0:12] Yan)
+[0:12 - 0:14] SSS
+[0:13] “drinks
+[0:15] Min
+[0:15] espr
+[0:15] 6550
+[0:16] alittle
+[0:17] cat
+[0:17] seed th bs
+[0:18] wee i) bs
+[0:19] let?
+[0:19] 7 sip a
+[0:19] ४७७७६ |
+[0:20] workdlit
+[0:21] nora
+[0:22] em peg |
+[0:22] 425
+[0:22] बह 39000
+[0:22] ‘Wreewe
+[0:23] A 022
+[0:23] 505474
+[0:23] Ti7eeue ॥
+[0:23] flashear
+[0:24] Rigs
+[0:26] black
+[0:28] all
+[0:28] क्र
+[0:28] Fk hy
+[0:28] Nyy.
+[0:30] कक 1७
+[0:30] focused)
+[0:31] Boos
+[0:31] pot
+[0:31] क्र के. हद हि 2
+[0:31] ४ के
+[0:31] atec
+[0:32] ew a
+[0:32] NF. te
+[0:32] Tuesday ७
+[0:33] Se अ.।
+[0:33] ३ am
+[0:34] “ ने ओ
+[0:34] Pa BY:
+[0:34] ००५
+[0:34] Let (हे है
+[0:34] ee 4
+[0:34] 3605७ 7 |
+[0:34] pri
+[0:34] ree
+[0:35] corn
+[0:37] pr के -
+[0:37] eer
+[0:41] out
+[0:42] 2 AS
+[0:43] Papen
+[0:44] क्र
+[0:44] pen
+[0:45] Spi
+[0:46] 3 अं
+[0:47] (Creamies
+[0:48] &) NORKOW!

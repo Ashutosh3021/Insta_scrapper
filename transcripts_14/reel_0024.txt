@@ -1,0 +1,21 @@
+# model: ggml-large-v3
+========================================================================
+[24] https://www.instagram.com/reel/DZrEou3RTnG/
+STATUS: OK
+DURATION: 0:08   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] and another life
+[0:03 - 0:06] I will be your girl
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] everythin g right.
+[0:01] SveK
+[0:01] Yourre coing
+[0:01] vit
+[0:01] fing fight.
+[0:02] need time
+[0:02 - 0:07] You just
+[0:05] need time
+[0:07] itime)

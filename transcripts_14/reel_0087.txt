@@ -1,0 +1,45 @@
+# model: ggml-large-v3
+========================================================================
+[87] https://www.instagram.com/reel/DX9jbtAx0TY/
+STATUS: OK
+DURATION: 0:22   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] Fruit is not making you fat.
+[0:01 - 0:05] People see sugar in a fruit and act like a banana is the same thing as a cookie.
+[0:05 - 0:09] But fruit comes with water, fiber, vitamins, minerals, and volume.
+[0:09 - 0:12] Fruit is super filling for low calories.
+[0:12 - 0:16] Nobody, and I mean nobody, is getting obese because they ate too many strawberries.
+[0:16 - 0:18] Stop fear-mongering fruit.
+[0:18 - 0:20] If anything, most people need more of it.
+[0:20 - 0:22] Send this to a friend who needs more fruit in their diet.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] seme
+[0:00] pore
+[0:00] Dee.
+[0:00] hey
+[0:01] ee A
+[0:02] prize
+[0:02] People
+[0:03] है oe
+[0:03] fey it
+[0:06 - 0:09] Water, fiber, vitamins,
+[0:06 - 0:09] minerals, and volume
+[0:07] Lip
+[0:08] Nee
+[0:08] itaminsy
+[0:09] volume
+[0:10] isn
+[0:12] Nobody;
+[0:13] mean श्र
+[0:16] trawber \
+[0:18] Saree
+[0:18] Pia
+[0:18] हर ८
+[0:18 - 0:20] Eatimoneifruit
+[0:19] MOS
+[0:20] etm
+[0:21] friend
+[0:22] Thy

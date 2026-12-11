@@ -1,0 +1,24 @@
+# model: ggml-large-v3
+========================================================================
+[42] https://www.instagram.com/reel/DY2JRdpxdPA/
+STATUS: OK
+DURATION: 0:05   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] I'm more than rude, nothing to lose
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Day ॥ offCurcti
+[0:00] wate ०
+[0:01] Day 1 of Cutting
+[0:01] At Pa)
+[0:01] Dae
+[0:02] fom,
+[0:02 - 0:05] —“Thisimeal prep
+[0:03] Sere
+[0:03] stuffs
+[0:04] Stuffisleasy
+[0:05] uffiis@asyj
+[0:05] Pek
+[0:05] irs

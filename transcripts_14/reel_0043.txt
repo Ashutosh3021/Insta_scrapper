@@ -1,0 +1,35 @@
+# model: ggml-large-v3
+========================================================================
+[43] https://www.instagram.com/reel/DY0_IsMxcEQ/
+STATUS: OK
+DURATION: 0:20   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] LeBron has missed more shots than anyone in NBA history.
+[0:03 - 0:04] And yet people still call him the GOAT.
+[0:04 - 0:06] So why are you scared to fail?
+[0:06 - 0:08] The people who win the most usually miss the most
+[0:08 - 0:10] because they're willing to keep taking that shot.
+[0:10 - 0:13] You can't build a great life while avoiding every mistake,
+[0:13 - 0:15] every loss, and every embarrassing moment.
+[0:15 - 0:17] Missing doesn't make you a failure.
+[0:17 - 0:18] Quitting does.
+[0:18 - 0:19] So take the shot.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 4८ tl
+[0:01] ots,
+[0:02] BA ig
+[0:03] histay,
+[0:04] , पक "Wee
+[0:05] ‘Sere.
+[0:06] 19112,
+[0:10] that,
+[0:11] 288
+[0:11] can't
+[0:12] (while
+[0:12] y ye
+[0:13] take}
+[0:14] ever
+[0:17] failure

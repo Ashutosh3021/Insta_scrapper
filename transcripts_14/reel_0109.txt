@@ -1,0 +1,83 @@
+# model: ggml-large-v3
+========================================================================
+[109] https://www.instagram.com/reel/DXccII2Dydt/
+STATUS: OK
+DURATION: 0:39   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 24 of cutting as university student, let's go.
+[0:03 - 0:05] Started the day with oats, recipe posted,
+[0:05 - 0:06] quick banana in the car,
+[0:06 - 0:08] did some flashcards while I walked to campus,
+[0:08 - 0:11] met up with bro to have a tiny amount of caffeine and carbs.
+[0:11 - 0:14] This marks our third week of lifting, so please be nice.
+[0:14 - 0:16] Today we both hit a 135 bench for the first time.
+[0:16 - 0:18] At this point, we were both extremely tired,
+[0:18 - 0:20] but you will never catch us skipping cardio.
+[0:20 - 0:23] So we hopped on the stairs, had a Ohlone protein shake,
+[0:23 - 0:25] some studying, look at bro's arms,
+[0:25 - 0:27] came home to this beautiful salad with some fruit,
+[0:27 - 0:29] fully locked in for a study sesh.
+[0:29 - 0:30] Two exams left.
+[0:30 - 0:31] What do y'all know about kofta tabrizi?
+[0:31 - 0:33] It's essentially a stuffed Persian meatball.
+[0:33 - 0:35] One more study sesh for the night,
+[0:35 - 0:37] ending off the day with pineapple and strawberries.
+[0:37 - 0:39] Check back tomorrow for day 25.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:02] Day 24 of Cutting
+[0:01] दे हल
+[0:01 - 0:02] Uni Student.Diet
+[0:03] 218
+[0:03] race
+[0:04] oats,
+[0:05] ८ Se
+[0:05] 274
+[0:06] Pea
+[0:07] (las
+[0:07] 3105
+[0:07] र्ढ ‘9
+[0:08] wei
+[0:08] 2 >टआा
+[0:08] pus
+[0:08] hex
+[0:10] 226
+[0:10] Racy
+[0:10] tiny,
+[0:10] ec ae Suc
+[0:11] Pal
+[0:11] —ca जानना
+[0:12] ion
+[0:13] li ls
+[0:14] Lite
+[0:14] ‘waa
+[0:15] vs9
+[0:16] first
+[0:17] 258
+[0:18] extre'
+[0:25] eed
+[0:25] है के
+[0:26] pies.
+[0:26] जड़ा
+[0:27] + gar. कक
+[0:27] हर ऊ
+[0:27] ets
+[0:27] ५8०8.
+[0:27] Las
+[0:27] हैः
+[0:28] study.
+[0:30] MAN
+[0:30] all
+[0:32] essentiall
+[0:34] >उर+ २७-- >न्‍काा
+[0:35] दक्ष
+[0:36] Fast~
+[0:36] किम
+[0:37] hed,
+[0:38] के आज हि
+[0:38] क्र
+[0:38] a! ता day 25 tonight
+[0:39] pete
+[0:39] y illpostaay2stanigh

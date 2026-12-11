@@ -1,0 +1,53 @@
+# model: ggml-large-v3
+========================================================================
+[54] https://www.instagram.com/reel/DYpoTKmxzDr/
+STATUS: OK
+DURATION: 0:20   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] ordinary actions won't lead to extraordinary results you can't do what everyone else is doing
+[0:04 - 0:08] and expect a life that looks different at some point you have to choose the harder option wake
+[0:08 - 0:13] up earlier stay consistent put your phone down do the boring work when nobody's watching because
+[0:13 - 0:17] average habits create average outcomes and if you want something most people don't have
+[0:17 - 0:20] you have to be willing to do the work that most people won't
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 7 goog
+[0:00] sai 4
+[0:00] aad
+[0:00] mana ry
+[0:00 - 0:02] AVERAGE HABITS
+[0:01] _“ alk
+[0:02] AVERAGE RESULTS
+[0:02] Sake
+[0:03] aia:
+[0:03] can't
+[0:03 - 0:06] AMTERAG
+[0:04] doing
+[0:05] faut
+[0:05] Rat
+[0:05 - 0:10] AVIERAG
+[0:06] RESULIS
+[0:06] asa
+[0:06] a ea
+[0:07] the
+[0:09] pak
+[0:09] woe
+[0:09] stay
+[0:10] pal,
+[0:10] 7 pay
+[0:11] प्र
+[0:12] nobody:
+[0:14] habits:
+[0:15] utcomes
+[0:16] want
+[0:17] AVIERAG
+[0:17] pas
+[0:18] fig?
+[0:18] poe
+[0:18] Med
+[0:19] rh sah?
+[0:19] © work
+[0:20] AVERAGE RESULTS
+[0:20] pooh

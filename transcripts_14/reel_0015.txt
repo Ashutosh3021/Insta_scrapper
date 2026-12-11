@@ -1,0 +1,73 @@
+# model: ggml-large-v3
+========================================================================
+[15] https://www.instagram.com/reel/DaJXnbPhsOS/
+STATUS: OK
+DURATION: 0:23   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] You might be taking your vitamins wrong.
+[0:02 - 0:09] Vitamin A supports vision and immunity, D supports bones and muscle, E protects your cells, and K supports blood clotting and bone health.
+[0:09 - 0:13] They're fat soluble, meaning your body absorbs them better with dietary fat.
+[0:13 - 0:20] That fat combines with bile to form tiny carriers called missiles, which shuttle the vitamins through your gut so they can actually be absorbed.
+[0:20 - 0:23] Send this to someone who needs to take their vitamins.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] wre
+[0:00] | बज छह छह न
+[0:00] Wee
+[0:01] FAT SOLUB
+[0:01] baaBaES
+[0:01] Lae ~
+[0:01] ९१५७
+[0:02] i amin
+[0:02 - 0:09] IXONISION + IMMUNITY.
+[0:02 - 0:09] D: | BONES + MUSGLE:
+[0:02 - 0:09] E: ANTIOXIDANT,
+[0:02 - 0:09] <K: CLOTTING + BONES:
+[0:03] 24७
+[0:03] MISION)
+[0:04] aes
+[0:04] born
+[0:05] Ele}
+[0:06] ene
+[0:06] ote:
+[0:06] ७५३७०
+[0:07] and)
+[0:08] bl 7
+[0:08] ४७४७
+[0:10] luble;
+[0:10 - 0:13] PAIR WITH FATS
+[0:11] eae
+[0:11] “body
+[0:14] ०-80
+[0:14 - 0:16] Mane
+[0:14 - 0:19] iain ston
+[0:14 - 0:20] FAT-SOLUBLE VITAMIN ABSORPTION
+[0:15] Made
+[0:15] Gh मैं
+[0:15] ‘is त्र
+[0:15] | form
+[0:16] ६, 86
+[0:16 - 0:18] Deary rat
+[0:16 - 0:18] १९-७७
+[0:17] Mine
+[0:17] ann er
+[0:17] कु मैं
+[0:17] : 31114 ९-
+[0:18] Mee
+[0:18] i- ६8887
+[0:18] your’
+[0:18] ote
+[0:19] Mane
+[0:19] Gh मैं-
+[0:19] actually
+[0:19] tie,
+[0:20] tay
+[0:20] Men
+[0:20] ani tin
+[0:20] ०- बे
+[0:20] absorbed
+[0:21] who;
+[0:21 - 0:22] TAKE YOUR
+[0:21 - 0:22] VITAMINS

@@ -1,0 +1,78 @@
+# model: ggml-large-v3
+========================================================================
+[124] https://www.instagram.com/reel/DXGH92ikRze/
+STATUS: OK
+DURATION: 0:36   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 16 of cutting as a university student, let's go!
+[0:03 - 0:06] For breakfast, we had shrimp and rice with some peaches on the side.
+[0:06 - 0:08] Some exam grades dropped, so I had to hit a little celebration.
+[0:08 - 0:12] Fueled up for the lift today with some sweets and a little pre-workout shake.
+[0:12 - 0:14] Now that it's final season, I'll probably be lifting at the gym less,
+[0:14 - 0:16] but I'll still be there doing cardio every day.
+[0:16 - 0:18] Some people from my gym saw me posing last week,
+[0:18 - 0:22] and they saw me today and asked me if I was planning on competing in bodybuilding.
+[0:22 - 0:25] Although I don't plan to currently compete, that absolutely made my day.
+[0:25 - 0:29] Refueled with some potatoes, chicken kebabs, salad, guacamole, and a Coke Zero.
+[0:29 - 0:33] I was still hungry after that, so I devoured a chicken wrap with a Lani shake.
+[0:33 - 0:34] Flashcards to end off the night.
+[0:34 - 0:36] Check back tomorrow for day 17.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Mayel6 offCTttin
+[0:01] Dayal’ pyestting
+[0:01] Wni Stude
+[0:01] university
+[0:01] ill
+[0:02] AS 3)
+[0:02] 2, Let's
+[0:03] Day 18fCutting
+[0:03] Uni Student Diet
+[0:04] ल्‍त फटे
+[0:04] जज का
+[0:04] oP ae
+[0:04] Nod
+[0:04] gira Ti
+[0:04] नली
+[0:04] है 33% आना चतकतत -
+[0:05] bal
+[0:05] ७ DRY VAD el
+[0:05] oy. बा
+[0:05] es peaches &
+[0:05] pats
+[0:06] ome
+[0:08] celebrationé
+[0:09] > By ०
+[0:10] iweets
+[0:11] le. हू
+[0:15] still
+[0:16] digg
+[0:16] LaF
+[0:17] r So
+[0:18] posing
+[0:19] Wwe
+[0:21] ompeting
+[0:22] Although
+[0:23] 2 Se
+[0:23] 38 4००
+[0:23] currently,
+[0:24] ANU
+[0:24] 9.26
+[0:24] absolutely,
+[0:25] fuele
+[0:26] potatoes
+[0:27] रन ०
+[0:27] Kabobs,
+[0:28] guacamole;
+[0:31] wets
+[0:31] a et
+[0:33] Flashcards
+[0:34] कक the
+[0:34] ary
+[0:34] Po Ped
+[0:34] ben be de
+[0:34] , आओ ॑।य
+[0:35] tomorrow
+[0:35] ee oe ee

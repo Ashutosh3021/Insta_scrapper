@@ -1,0 +1,50 @@
+# model: ggml-large-v3
+========================================================================
+[20] https://www.instagram.com/reel/DZ1f5eHRlNj/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] You can't buy your health.
+[0:01 - 0:03] You can buy all the nice clothes, nice cars,
+[0:03 - 0:06] and all the stuff that makes life look good from the outside.
+[0:06 - 0:09] But if your body feels terrible, none of it hits the same.
+[0:09 - 0:10] You could have all the problems in the world,
+[0:10 - 0:14] but once you have a health problem, suddenly you now only have one problem.
+[0:14 - 0:18] So take care of yourself now, because money could buy back a lot of things,
+[0:18 - 0:20] but it can't buy back years of neglect.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] OU CAN'T
+[0:00] matt ae
+[0:00] Vacant
+[0:00 - 0:02] YY HEALTH
+[0:01] "geYou
+[0:02] lothes,
+[0:04] 11 31(€5
+[0:04] / TSS
+[0:06] OU CAN'T
+[0:06] mat am!
+[0:06 - 0:18] \.BUY HEALTH
+[0:07] teri bl
+[0:08 - 0:11] 0 CAN'T
+[0:09] at am
+[0:09] ico.
+[0:09] uld
+[0:11] hay,
+[0:12] problem,
+[0:13] (AS tm
+[0:13] =o ea
+[0:15] CAN'T
+[0:15] a आाणण
+[0:16] now
+[0:16] mre
+[0:17] =a आफ.
+[0:17] buy,
+[0:18] ए CAN'T
+[0:18] things
+[0:19] Gelins
+[0:19] शहर
+[0:20] CAI
+[0:20] lect

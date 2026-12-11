@@ -1,0 +1,49 @@
+# model: ggml-large-v3
+========================================================================
+[103] https://www.instagram.com/reel/DXm03wZAVYf/
+STATUS: OK
+DURATION: 0:18   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] if you feel bloated after eating eat this you always see me eating pineapple and no it's not
+[0:04 - 0:09] what you think pineapple contains bromelain a group of digestive enzymes it helps break down
+[0:09 - 0:14] protein into amino acids so your body digests big meals easier that means less heaviness less
+[0:14 - 0:18] bloating and better gut comfort try this after your next big meal and tell me how you feel
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] eating;
+[0:02] 3 ys
+[0:02] i से
+[0:03] pineapple
+[0:03] हि aN
+[0:06] rere
+[0:06] mY ims
+[0:06] went
+[0:06] Ee A
+[0:06] contains
+[0:07] ofe
+[0:07] a ‘es
+[0:08] 14 3
+[0:08] enzymes
+[0:08] ‘ck ae e.
+[0:09] Pre
+[0:09] protein
+[0:10] acids
+[0:11] 22७७ tan
+[0:11] digests
+[0:12] tas
+[0:12] easier
+[0:13] oe eee
+[0:13] less
+[0:13] ey Ai
+[0:13 - 0:14] Lass bloating 7
+[0:13 - 0:14] Easier digestion छह.
+[0:14] rere
+[0:14] = oom!
+[0:14] can ।
+[0:14] bloat
+[0:15] Sat
+[0:15] comfort
+[0:16] wre
+[0:17] Se en nears et roe we SVEN,

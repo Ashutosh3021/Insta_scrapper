@@ -1,0 +1,34 @@
+# model: ggml-large-v3
+========================================================================
+[9] https://www.instagram.com/reel/DabQM0AyVuv/
+STATUS: OK
+DURATION: 0:06   SPOKEN LANGUAGE: ru
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] Субтитры сделал DimaTorzok
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ~ Awe
+[0:00 - 0:03] प्र Live,,Laugh;Love,
+[0:01] aS 5
+[0:01] $ eRe
+[0:01 - 0:03] KOOBIDER
+[0:02] 33६०.
+[0:02] SS sy
+[0:02] ea सिर
+[0:02] aon
+[0:02] = Fo हर
+[0:04] — Laugh, Love;
+[0:04] ela कट
+[0:04] हु हट 2०६
+[0:05] ee 9.
+[0:05] Liveskaugh® Woves
+[0:05] : ROOEIDES
+[0:05] 229
+[0:05] Be 25
+[0:05] न्ऊः
+[0:06] धक्का > mat
+[0:06] KOQOBIDER ¥
+[0:06] ५ के
+[0:06] or ay

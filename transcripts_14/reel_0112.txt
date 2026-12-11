@@ -1,0 +1,200 @@
+# model: ggml-large-v3
+========================================================================
+[112] https://www.instagram.com/reel/DXXvstQD-du/
+STATUS: OK
+DURATION: 0:37   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Meals like this help me lose 100 pounds.
+[0:02 - 0:04] This is my chocolate peanut butter overnight oats.
+[0:04 - 0:05] Let me show you how to make it.
+[0:05 - 0:08] Start with mixing your blended oats, sweetener, salt,
+[0:08 - 0:10] chocolate protein powder, powdered peanut butter,
+[0:10 - 0:11] and chia seeds.
+[0:11 - 0:14] Add your yogurt and water, then mix it into a thick base.
+[0:14 - 0:15] All the measurements will be in the caption.
+[0:15 - 0:17] While that sets in the fridge,
+[0:17 - 0:18] we're gonna make a quick chocolate spread
+[0:18 - 0:21] using cocoa powder and sugar-free maple syrup.
+[0:21 - 0:23] Optionally, you can add a powdered peanut butter drizzle
+[0:23 - 0:23] on top.
+[0:23 - 0:25] First, pour the chocolate spread on top,
+[0:25 - 0:27] then smooth it out with a spoon.
+[0:27 - 0:29] After, you could add your peanut butter drizzle on top.
+[0:29 - 0:31] Let that sit in the fridge overnight.
+[0:31 - 0:33] Final product, check out the macros.
+[0:33 - 0:35] High-protein filling and tastes like dessert.
+[0:35 - 0:37] Save this recipe and share it with your friends because...
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 11090 ॥0108911/ 68
+[0:01] 100\Ibs
+[0:01] Hepes
+[0:01] Belen
+[0:01] 100)
+[0:02] Helped
+[0:02] com
+[0:02] rails
+[0:02] This
+[0:03] peanut
+[0:03] Ve ०
+[0:03 - 0:15] TAYLOR,
+[0:04] | aes
+[0:04] oats
+[0:04] oft
+[0:04] Ses
+[0:05] ei Se
+[0:05] ep, a
+[0:05] tees
+[0:05] re a
+[0:05] 225,
+[0:06] al Py
+[0:06] mixing
+[0:06] क्र
+[0:06] ety
+[0:07] oats,
+[0:07] 428.
+[0:07] aay.
+[0:08] salt,
+[0:09] ४2५
+[0:09] powder
+[0:09] fa ac ae
+[0:10] aad
+[0:10] peanut
+[0:10] ihe
+[0:10] 1202]
+[0:10] fake
+[0:10] Ras
+[0:12] and
+[0:12] 1.12
+[0:12] hid
+[0:13] क्न्क
+[0:13] into
+[0:13] ith.
+[0:14] All
+[0:14] Teg
+[0:14] é; oF
+[0:14] Me sod
+[0:15] cor
+[0:16] that
+[0:18] Spee Sane जल २
+[0:18] wae
+[0:19] Tae.
+[0:19] ai le,
+[0:19] Bon
+[0:19] fees
+[0:19] yeas
+[0:19] Tee
+[0:19] yw pt a
+[0:19] T:YLOR-
+[0:19] ५३९८
+[0:19] nis,
+[0:19] MES
+[0:19 - 0:20] see
+[0:20] छोर.
+[0:20] Ges
+[0:20] Sarit
+[0:20] Bes
+[0:20] Ses
+[0:20] free
+[0:20] 290; १८
+[0:21] — हाय
+[0:21] % one
+[0:22] ae aire a
+[0:22] Says
+[0:22] ‘eS : श्र
+[0:22] een
+[0:22] Cae
+[0:22] lered
+[0:22] TYLOR.
+[0:22 - 0:23] bees
+[0:23] fee
+[0:23] igs
+[0:23] epee:
+[0:23] ZIe)
+[0:23] ह अके |
+[0:24] Seu
+[0:24] bot
+[0:24] Soak
+[0:24 - 0:26] eee!
+[0:25] bra
+[0:25] AES
+[0:25] SRN.
+[0:26] ere
+[0:26] POs
+[0:26] aN कर
+[0:26] te! Seg
+[0:26] eis
+[0:26] bbe
+[0:27] Sane
+[0:27] Bae.
+[0:27] hey
+[0:27] 22७
+[0:28] bee
+[0:28] thin
+[0:28] “your
+[0:28] tee,
+[0:28] ४258४.
+[0:28] Pay
+[0:28] WAL
+[0:28] Wes
+[0:28] जुट
+[0:29] Se as
+[0:29] क्र
+[0:29] Same~
+[0:29] ० ale
+[0:29] en y
+[0:29] wie
+[0:30] the
+[0:30] oer
+[0:30] ito
+[0:30] oie
+[0:30] sue.
+[0:30] 539
+[0:30] estar
+[0:30] CAB
+[0:31] अल. 8,
+[0:31] (६१03:
+[0:31] 4००
+[0:31] (Calor
+[0:31] giProt
+[0:31] Car
+[0:31] Fina’
+[0:31] mat
+[0:31] ts 3
+[0:31] bans
+[0:31] Diy
+[0:31] ork
+[0:32] लक के
+[0:32] ent
+[0:32] Ello
+[0:32] lpr
+[0:32] nbs?
+[0:32] Check
+[0:33] Pre
+[0:33] imi
+[0:33] ४१20
+[0:33] macros
+[0:33] ugh
+[0:33 - 0:34] arbs|
+[0:33 - 0:35] lorie:
+[0:34] See
+[0:34] ~ इन्हें:
+[0:34] ०० 5
+[0:34] Prot
+[0:34] 31661
+[0:34] ate
+[0:34] filling
+[0:34] a ae
+[0:34] tae
+[0:34] say
+[0:35] teal
+[0:35] 3 81
+[0:35] 1016॥6७
+[0:35] 46\giCarbs|
+[0:35] dessert
+[0:35] hag,
+[0:35] baat
+[0:36] _ recipe
+[0:37] because

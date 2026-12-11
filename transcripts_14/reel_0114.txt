@@ -1,0 +1,88 @@
+# model: ggml-large-v3
+========================================================================
+[114] https://www.instagram.com/reel/DXUODk8kQIJ/
+STATUS: OK
+DURATION: 0:36   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] Most people think cinnamon is just a topping, but studies show compounds in cinnamon may help your muscles take up more glucose.
+[0:05 - 0:11] In lab and animal studies, cinnamon improved signaling pathways linked to glucose transport, including AMPK and GLUT4.
+[0:11 - 0:15] That matters because GLUT4 helps move glucose from your blood into your muscle cells.
+[0:15 - 0:18] But here's the honest part. The human data is more mixed.
+[0:18 - 0:23] Some human trials and newer meta-analyses show modest improvements in fasting glucose and glucose control,
+[0:23 - 0:26] especially in people with prediabetes or type 2 diabetes.
+[0:26 - 0:29] So no, cinnamon is not magic. It will not cancel out a bad diet,
+[0:29 - 0:33] but adding it to oats, yogurt, or smoothies is an easy habit that may help.
+[0:33 - 0:36] If you want the studies I referenced, I'll put the PMIDs in the caption.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] People
+[0:00 - 0:05] Cinnamoniincneases:
+[0:00 - 0:05] glucose uptake?
+[0:01] M3 just
+[0:02] studies
+[0:02] pintore ट.
+[0:02] ay. 6}
+[0:03] 4 हि
+[0:03] cinnamon
+[0:04] muscles
+[0:04] pay
+[0:05] glucose
+[0:06] animal
+[0:06] parse &
+[0:07] eee
+[0:07] ets
+[0:07] ०4 improved
+[0:07] 0002:
+[0:08] ly es
+[0:08] “pathways
+[0:08] m4 Ss
+[0:09] 6 ऋटा न
+[0:11] GLUT4
+[0:12] because
+[0:13] move
+[0:14] blood
+[0:14] rong
+[0:16] See
+[0:18] ब्लड
+[0:18] mixed
+[0:19] (loo ©
+[0:19] and
+[0:19 - 0:26] कु linproved fastingjglucose|+
+[0:19 - 0:26] glucose control
+[0:20] | <न्‍क्ो 2
+[0:20] analyses
+[0:20] 6026 Ng Hi
+[0:20] att
+[0:21] improvements
+[0:22] glucose
+[0:22] mie 4
+[0:23] - Brawl fasting|glucose|+
+[0:23] control
+[0:24] Peay
+[0:24] people
+[0:24] &600/०2७- ८
+[0:24] eff
+[0:25] cad
+[0:25] meg
+[0:26] a el
+[0:26] प्र
+[0:26] diabetes
+[0:27 - 0:33] he Addto\yourmeals
+[0:28] not
+[0:29] A diet,
+[0:30] lato de | a
+[0:31] a का.
+[0:31] ss (हर
+[0:31] 4०००७ ८.
+[0:32] easy
+[0:32] 2७७४००७ &
+[0:33] my em!
+[0:33] help
+[0:33] omg 43
+[0:34] 2 ee)
+[0:34 - 0:36] PMIDs injcaption ®
+[0:35] a \ the
+[0:35] #७४४००७ ८
+[0:36] caption

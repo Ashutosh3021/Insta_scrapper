@@ -1,0 +1,27 @@
+# model: ggml-large-v3
+========================================================================
+[17] https://www.instagram.com/reel/DaBwQH9PYma/
+STATUS: OK
+DURATION: 0:07   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] You breathe it down like New York's deep, girl
+[0:03 - 0:07] I never see you cry like love's ender
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] a lifits
+[0:00] PS oe
+[0:00] Bye
+[0:00 - 0:02] icarrots>
+[0:01] llifitleare
+[0:01] 10222
+[0:01] any
+[0:03] ero
+[0:04] Pre
+[0:04] ift
+[0:04] ‘alerot >>>
+[0:04] Pee!
+[0:05] iJ a
+[0:06] lift carrot >>>
+[0:06] ११८

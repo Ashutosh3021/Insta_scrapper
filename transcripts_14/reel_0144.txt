@@ -1,0 +1,75 @@
+# model: ggml-large-v3
+========================================================================
+[144] https://www.instagram.com/reel/DWp7nr6kSVZ/
+STATUS: OK
+DURATION: 0:35   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 5 of cutting as a university student, let's go!
+[0:02 - 0:06] Started off the morning with some ground turkey and rice, grapes, and banana peppers.
+[0:06 - 0:09] Got caffeinated with a double shot of espresso for the gym sesh.
+[0:09 - 0:09] Yummy!
+[0:09 - 0:12] The usual posing room was taken, so we switched it up.
+[0:12 - 0:15] A lot of room for improvement, but I think my posing is slowly coming along.
+[0:15 - 0:17] You already know we had to do flashcards on the treadmill.
+[0:17 - 0:21] Refueled with the usual oats, fruits, carrots, roasted chickpeas, and a ginger ale zero.
+[0:21 - 0:24] I had a massive paper due, so I had to lock in.
+[0:24 - 0:26] Then we had this chicken and potato stew with some rice.
+[0:26 - 0:28] Finally finished up that paper.
+[0:28 - 0:32] My favorite part of the day, we had this lemon coconut ninja creamy ice cream.
+[0:32 - 0:33] Do I drop the recipe?
+[0:33 - 0:34] So good.
+[0:34 - 0:35] Check back tomorrow for day 6.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] vas
+[0:01] une
+[0:02] bat
+[0:02] i Tae
+[0:02] tos
+[0:02] Shy,
+[0:02] Sag
+[0:02] a ak
+[0:02] ey हैं
+[0:02] ५९४
+[0:03] कक 5
+[0:03] क्र
+[0:03] nah
+[0:03] Cae
+[0:03] wit’ i
+[0:03] be) a
+[0:04] SSS
+[0:05] hana
+[0:06] bit
+[0:06] ‘caffeinated >=
+[0:09] iB: हा
+[0:11] foe
+[0:13] but
+[0:15] Treacy
+[0:16] icy
+[0:17] Refueled
+[0:18] wi! Mm’ od \
+[0:18] pul
+[0:19] alia
+[0:20] met ge=
+[0:20] eee
+[0:21] i. ब्रा.
+[0:21] 1 १४७०५
+[0:21] DRY.
+[0:21] Nha
+[0:25] MAAS 1
+[0:27] finished
+[0:28] AaVORIt
+[0:29] स्का कक
+[0:29] ५5७
+[0:29] Len
+[0:30] a EC hee.
+[0:30] Pa = ee
+[0:30] a ae
+[0:30] mon
+[0:31] Cre
+[0:32] drop
+[0:33] a की.
+[0:33] recipe?
+[0:34] है; 11

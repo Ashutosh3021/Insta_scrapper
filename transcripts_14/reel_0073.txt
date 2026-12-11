@@ -1,0 +1,66 @@
+# model: ggml-large-v3
+========================================================================
+[73] https://www.instagram.com/reel/DYVRzDpB1n0/
+STATUS: OK
+DURATION: 0:26   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] creatine is not just for muscle high doses of creatine have been shown to offset the effects
+[0:04 - 0:09] of sleep deprivation it may help with reaction time memory and mental performance after a night
+[0:09 - 0:15] of no sleep however the typical five gram dose won't cut it in a 2024 study subjects were taking
+[0:15 - 0:20] 0.35 grams per kilogram of body weight to offset sleep deprivation this does not replace poor
+[0:20 - 0:24] sleep habits this is strictly for the occasional bad night of sleep send this to a friend who
+[0:24 - 0:25] averages four hours of sleep
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ree
+[0:00] gy ALUMAX: ४
+[0:00] lapaimfuel?!
+[0:00] Tea
+[0:01] Pts |
+[0:01] Creati
+[0:01] = brainifuel?!
+[0:02] Lan
+[0:02 - 0:04] आए कट
+[0:03] ATI gg
+[0:03] क्र
+[0:04] a Bm!
+[0:05] \ re ee
+[0:05] Tag
+[0:05] ees
+[0:05] deprivation
+[0:06] Reis
+[0:06 - 0:09] Focus
+[0:06 - 0:09] Memory
+[0:06 - 0:09] WP Reactiontime
+[0:07] ass
+[0:07] imemony,
+[0:08] rman,
+[0:08] perto'
+[0:10] at ta’
+[0:10] lowever
+[0:12] a! tm.
+[0:12] Wont
+[0:13] हैं
+[0:13] 2024
+[0:13 - 0:18] ~0.35g/kg bodyweight
+[0:14] subject:
+[0:15] A me,’
+[0:17] A lt.
+[0:17] weight;
+[0:18] SSE ee
+[0:18] Gang,
+[0:18] Sleep) f
+[0:19 - 0:22] Don't become)
+[0:19 - 0:23] dependent)
+[0:20] RIE
+[0:20] a ms
+[0:20] T ant
+[0:21] am ताक
+[0:21 - 0:23] [011 become
+[0:22] iw, asional
+[0:25] PMIDs in\caption,
+[0:25] 1 tai
+[0:25] hours)
+[0:25] she

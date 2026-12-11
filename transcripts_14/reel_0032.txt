@@ -1,0 +1,70 @@
+# model: ggml-large-v3
+========================================================================
+[32] https://www.instagram.com/reel/DZMU8Ofxpul/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:07] Superfoods are not real that word is basically just nutrition marketing but nutrient dense foods are real and these three are slept on number one kiwis
+[0:07 - 0:14] 75% more vitamin C than an orange gram for gram and it also has fiber which is great for digestion number two sardines
+[0:14 - 0:20] Protein omega-3s vitamin D b12 and calcium if you eat the bones number three eggs
+[0:20 - 0:26] Cheap protein packed with choline B vitamins and actually filling send this to friend who needs more nutrients in their diet
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 11207:
+[0:00] The Power of
+[0:00 - 0:01] » SUPERFOODS = MARKETING)
+[0:00 - 0:02] eee,
+[0:01] word
+[0:02] Superf
+[0:02] RKETING
+[0:02] } SURERFOODS = MA
+[0:02] nutrition)
+[0:03] Sie
+[0:03] sS A
+[0:03] But
+[0:03 - 0:06] = 3 NUTRIENT
+[0:03 - 0:06] DENSEROODS
+[0:04] lee
+[0:05] YAK)
+[0:05] Sei”
+[0:05] a: vam
+[0:05] thes
+[0:06] / Lt ea >
+[0:07] jeminc #Fer
+[0:07] Dam,’
+[0:07 - 0:09] wre
+[0:08] ear ee
+[0:08 - 0:12] Vitamin C + Fiber
+[0:09] sae
+[0:09] [se जब
+[0:10] Bee ae
+[0:10] A tm,
+[0:11] cee
+[0:12] ल्‍ «रू
+[0:13] pees
+[0:13] ste
+[0:13 - 0:18] Omega-3 + Protein
+[0:14] OPE tre
+[0:14] foi
+[0:14] Protein
+[0:14] Omega-3 +
+[0:14] रहे
+[0:15] on कत्ा
+[0:16] eee
+[0:16] on फत्ा
+[0:17] ‘aie?
+[0:17] Bi2
+[0:18] Sou
+[0:18] an कक्ा
+[0:18] =sS> hf
+[0:19] Number
+[0:20] vee
+[0:21 - 0:22] 00224
+[0:21 - 0:22] Choline + Protein
+[0:21 - 0:23] protein
+[0:22] ies
+[0:24] Pad
+[0:26] (ee र्ए व
+[0:26] their

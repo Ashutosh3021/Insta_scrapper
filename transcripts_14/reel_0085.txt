@@ -1,0 +1,99 @@
+# model: ggml-large-v3
+========================================================================
+[85] https://www.instagram.com/reel/DYAeZmvRKYz/
+STATUS: OK
+DURATION: 0:31   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] who are not electrolyte deficient, you're getting marketed to.
+[0:03 - 0:05] If you train in an air-conditioned gym and barely sweat,
+[0:05 - 0:09] you probably don't need a $40 salty water packet.
+[0:09 - 0:11] Most people already get enough sodium from their diet.
+[0:11 - 0:13] To be honest, usually too much.
+[0:13 - 0:15] Electrolytes matter when you're actually losing them.
+[0:15 - 0:19] Heat, long cardio, endurance training, or if you're a really heavy sweater.
+[0:19 - 0:22] For a normal lift, drink plenty of water beforehand.
+[0:22 - 0:23] If you want potassium, keep it simple.
+[0:23 - 0:27] Have a banana 60 to 90 minutes before training and you're set.
+[0:27 - 0:29] Stop buying a supplement for a problem you don't have.
+[0:29 - 0:31] Send this to a friend overspending on electrolytes.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 2 tm,
+[0:01] Col a
+[0:01] a af
+[0:01] deficient
+[0:02] S14
+[0:02] या पक
+[0:02] may
+[0:03] tholytes)
+[0:03] mY) ti’
+[0:03] you
+[0:03 - 0:05] No‘sweat:
+[0:03 - 0:05] Noineed fortelec
+[0:04] No meed forlelectnaly)
+[0:04] <a> अप
+[0:04] onditioned
+[0:04 - 0:05] ites;
+[0:05] troly)
+[0:05] Coin
+[0:05] 1 barel
+[0:06] (aril oN
+[0:07] Noineed for electrolytes
+[0:08] aN it,’
+[0:08] ल्‍्अ
+[0:09] aii
+[0:09] people
+[0:09 - 0:12] ‘Sodium
+[0:10] meee
+[0:10] Sodium inane!
+[0:10] (i as
+[0:11] CaS
+[0:11] wy ime,’
+[0:12] crc
+[0:12] a) ane,
+[0:12] usuall
+[0:13] all
+[0:13] You
+[0:13] ulane losin
+[0:13] igithrem)
+[0:13] AS) ee’
+[0:13] Electrolyte
+[0:13 - 0:15] only
+[0:14] yourare\lo:
+[0:14] eel
+[0:14] Bij
+[0:14] (grit cm
+[0:14] a> eT
+[0:15] arellosing)
+[0:16] aah |
+[0:16] LAS
+[0:16] la i,
+[0:16] # ५4५
+[0:16] card
+[0:16 - 0:17] lone
+[0:16 - 0:19] More lst =
+[0:17] ROAR
+[0:17] a iim,
+[0:18] really)
+[0:19] Sweat
+[0:21] wat
+[0:24] >>. ७७७७७
+[0:24] banana
+[0:25] minutes
+[0:26] ‘ training
+[0:27] Save)youn
+[0:27] CaS
+[0:27] i. buying
+[0:27 - 0:28] 11016)!
+[0:28] seca
+[0:28] 5३१"
+[0:29] नमक Te TT
+[0:29] GY ome,
+[0:29] Send
+[0:30] —— aaa
+[0:30] ae in’
+[0:30] overspend
+[0:31] lial
+[0:31] electrolyt

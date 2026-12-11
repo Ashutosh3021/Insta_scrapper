@@ -1,0 +1,106 @@
+# model: ggml-large-v3
+========================================================================
+[146] https://www.instagram.com/reel/DWkdF-SETGK/
+STATUS: OK
+DURATION: 0:46   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] day three of cutting as a university student. Let's get into it. Started off the morning with
+[0:03 - 0:07] some creamy oats, banana, blueberries, powdered peanut butter, chocolate protein powder, then
+[0:07 - 0:12] absolutely drowned it in sugar-free maple syrup. Started making my pre-workout concoction for the
+[0:12 - 0:16] upper body lift. I don't usually drink pre-workout, but today I felt like it. Calm little pump check
+[0:16 - 0:22] after the lift. Looking absolutely juicy right now. Oh my. Look at the fat. Damn. I'm done glazing.
+[0:22 - 0:26] Then we hit the treadmill. Absolutely devoured this strawberry ice cream afterwards. So scrumptious.
+[0:26 - 0:31] Oh my. After we snacked on a little bit of roasted chickpeas, dialed in on some more schoolwork. Then
+[0:31 - 0:37] for dinner, we had some rice, salad, some bossa fish, and couldn't forget that Coke Zero. Treated
+[0:37 - 0:41] ourselves to a nice little fruit parfait. Second study session, super locked in. Ended off the
+[0:41 - 0:45] night by preparing my ninja creamies for the upcoming week. Check back in tomorrow for day
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] जान
+[0:00] है. aS
+[0:01] जल पे | है.
+[0:01] iversity
+[0:02] Ail.
+[0:03] ets
+[0:03] i जा
+[0:03] the
+[0:04] oats,
+[0:05] I ws:
+[0:05] Rae
+[0:05] Pes
+[0:06] bes
+[0:07 - 0:08] ONS
+[0:08] mR OS
+[0:08] drowned
+[0:09] x काल
+[0:09] eae अं
+[0:09] ee. ae)
+[0:09] ane
+[0:09] 0० कर
+[0:09] Suga
+[0:09] =iee)
+[0:10] (22646
+[0:10] Bae
+[0:10] se 28
+[0:10] pogo
+[0:10] Pee
+[0:10] 29225
+[0:10] e Piet
+[0:11] concoction
+[0:12] body,
+[0:13] Cldlil¢
+[0:15] Des
+[0:16] the
+[0:17] lute
+[0:18] right
+[0:18] 20 ECON |
+[0:20] back!
+[0:22] हाल aaa
+[0:22] ome
+[0:22] hit ©
+[0:23] 309
+[0:24] हमे
+[0:24] Rod
+[0:25] afterwards
+[0:26] Serum
+[0:26] ptious
+[0:28] oe pit
+[0:28] ache
+[0:28] Kon
+[0:28] nome J
+[0:28] a पी
+[0:28] Bee
+[0:28] है रे snacked ९
+[0:29] fae
+[0:29] SS उल
+[0:29] सदी
+[0:29] 5 ७ Ss
+[0:29] 8*० १
+[0:29] é है है
+[0:29] 22८5० »
+[0:30] ET aS
+[0:30] some
+[0:32] hit
+[0:33] aw 4
+[0:33] dew.
+[0:34] = basa
+[0:35] “arn
+[0:35] 2 ar
+[0:35] RS ae
+[0:35] 2 Ss
+[0:37] Sat
+[0:37] fat
+[0:37] UuFSeIVeS
+[0:39] study
+[0:39] mo 3
+[0:40] Sup
+[0:41] ont
+[0:42] awe
+[0:43] nae,
+[0:43] PD ०.५. (2
+[0:43] ithe
+[0:43] 58४7
+[0:44] aed
+[0:44] check

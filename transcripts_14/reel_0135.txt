@@ -1,0 +1,128 @@
+# model: ggml-large-v3
+========================================================================
+[135] https://www.instagram.com/reel/DW5HxAqEeeX/
+STATUS: OK
+DURATION: 0:46   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 11 of cutting as a university student.
+[0:02 - 0:03] Let's go.
+[0:03 - 0:03] It's 7 a.m.
+[0:03 - 0:05] I just pulled up to the parking lot.
+[0:05 - 0:07] I'm about to go eat my oats before the 8 a.m. lecture.
+[0:07 - 0:07] Come on now.
+[0:07 - 0:09] I know y'all see that.
+[0:09 - 0:09] Glistening.
+[0:09 - 0:12] It's my favorite part of the day.
+[0:12 - 0:14] No one does it like me.
+[0:14 - 0:15] Lecture done.
+[0:15 - 0:18] I slammed a second banana and this Americano.
+[0:18 - 0:19] Ready for this leg day.
+[0:19 - 0:22] Honestly, I'm really sore, but let's get it done.
+[0:22 - 0:24] Here's me training for the day 30 glute spread.
+[0:24 - 0:26] I'm really trying to go back to repping out my old numbers,
+[0:26 - 0:28] but the lower in weight I go, the harder it becomes.
+[0:28 - 0:30] The usual flashcard and treadmill.
+[0:30 - 0:32] Straight jujitsu kabob.
+[0:32 - 0:35] Had that with this massive salad and this massive plate of fruits.
+[0:35 - 0:36] We eating real good.
+[0:36 - 0:39] Made more flashcards for my genetics class.
+[0:39 - 0:42] Had to treat ourselves with this lemon cheesecake ninja creamy ice cream.
+[0:42 - 0:43] Doesn't get much better.
+[0:43 - 0:44] So gassed.
+[0:44 - 0:45] Check back tomorrow for day 12.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 1 of Cuttin
+[0:01] Dayaitoneutting
+[0:01] Student:
+[0:02] Dayalttor cutting
+[0:02] StudentiDiet
+[0:02] Let’
+[0:03] gam
+[0:04] / een
+[0:04] 13 pulled
+[0:05] inn.
+[0:05] about
+[0:06] 19 before
+[0:06] Gea
+[0:07] fod
+[0:07] २७८ पु
+[0:07] Come
+[0:08] ieee
+[0:08] nil *
+[0:08] fie
+[0:08] Fue
+[0:09] pa at 5.
+[0:10] Bee
+[0:10] ney
+[0:10 - 0:11] XYSET OIA
+[0:11] eae
+[0:11] 9७. २
+[0:11] ॥ used to pray for times like this]
+[0:11] Tigh
+[0:11] 88५४२.
+[0:11] ly favorite
+[0:12] MMMMM
+[0:14] like
+[0:14] प्र
+[0:15] done
+[0:16] second
+[0:16] Wid
+[0:17] and
+[0:17] XYSETOSIA
+[0:18] Jor
+[0:18] 2 बा]
+[0:18] aad
+[0:18] XVETOSA
+[0:19] this
+[0:20] a itm,"
+[0:20] Honestly,
+[0:22] ‘Here's:
+[0:23] the
+[0:24] spread
+[0:25] ० है|
+[0:25] के ८
+[0:25] aye)
+[0:25] ——back
+[0:25] ee, छा
+[0:26] ~—old
+[0:27] a eee
+[0:27] ite
+[0:27] —weight
+[0:28] becomes
+[0:29] Wp 2
+[0:29] lasheard
+[0:30] tld
+[0:30] y~ Ja
+[0:31] ate
+[0:32] SON
+[0:32] Had
+[0:33] a का
+[0:33] la SSIVC!
+[0:37] प्र
+[0:37] 141898
+[0:37] CLA"
+[0:37] poral a al
+[0:37] ry a
+[0:37] Aas SSNS
+[0:38] 33:5088
+[0:38] GIGZ
+[0:38] tics
+[0:39] eG न
+[0:39] Pere ट्
+[0:39] ३७७३०.
+[0:39] io me
+[0:39] Puy
+[0:39] wae
+[0:39] abe
+[0:40] ऋ# ee
+[0:40] 2 ve
+[0:40] ate
+[0:40] ES / f
+[0:41] ES bern
+[0:41] 5 कै
+[0:41] Ninja
+[0:42] eon
+[0:45] for

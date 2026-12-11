@@ -1,0 +1,108 @@
+# model: ggml-large-v3
+========================================================================
+[139] https://www.instagram.com/reel/DWxyC19EcgC/
+STATUS: OK
+DURATION: 0:48   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 8 of cutting as a university student, let's go!
+[0:02 - 0:06] Started off the day with the classic oats, grapes, and strawberries.
+[0:06 - 0:07] The oats are super filling.
+[0:07 - 0:09] I made some flashcards before the treadmill session.
+[0:09 - 0:11] We made the usual double shot of espresso.
+[0:11 - 0:13] I went to go stock up on the essentials.
+[0:13 - 0:16] I don't know why the people at Costco were giving me the weirdest looks.
+[0:16 - 0:18] I tried the strawberry shortcake flavor, honestly mid.
+[0:18 - 0:22] This is the longest in a while I've gone without rest days, so I left two in the tank.
+[0:22 - 0:24] I was exhausted, but we hit the usual flashcards.
+[0:24 - 0:27] Came back home to the salad with sliced turkey breast and strawberries.
+[0:27 - 0:31] Then for the star of the show, straight chicken kebabs.
+[0:31 - 0:34] This is what I was saving my entire day's worth of calories for.
+[0:34 - 0:37] If you know you're gonna binge crazy at night, make sure you eat less during the day.
+[0:37 - 0:40] Look at how juicy that is, oh my.
+[0:40 - 0:42] I'm not gonna lie, I ate way too many of these.
+[0:42 - 0:44] Kebab is forever number one in my heart.
+[0:44 - 0:46] Look at the sides too, too good.
+[0:46 - 0:48] Check back tomorrow for day nine.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Taal
+[0:01] university,
+[0:02] ea a
+[0:02] के कब
+[0:03] 1038.
+[0:04] La r
+[0:04] Fhe
+[0:04] Keg
+[0:06] Nee
+[0:06] UR Pen
+[0:06] है 0७
+[0:07] ट्रक
+[0:07] filling
+[0:08] flash
+[0:08] cards
+[0:09] वन २९
+[0:09] ‘treadmill
+[0:09] Ree ow
+[0:10] 1 EE
+[0:10] wast
+[0:10] i का.
+[0:13] essentials
+[0:15] pe a
+[0:15] BSS
+[0:15] bar
+[0:15] were
+[0:15] te ne
+[0:15] gira d eS has
+[0:16] looks’
+[0:17] penis ¢
+[0:18] 723
+[0:18] lady
+[0:18] honestly
+[0:19] longest
+[0:19] ३३ 9३ ३ हर
+[0:20] ४८ y
+[0:20] _ gone
+[0:21] ‘dhe
+[0:21] left
+[0:21] 7 प्
+[0:21 - 0:23] Lai
+[0:22] was
+[0:23] ihe
+[0:24] ards;
+[0:26] के cif
+[0:26] हैँ
+[0:26] liced
+[0:27] Straw
+[0:27] les
+[0:28] for
+[0:28] liu ¢
+[0:30] baa]
+[0:30] 4 7५ कं
+[0:30] ५ ४१
+[0:30] ३1 a Maes ¢
+[0:30] कारण,
+[0:30] 31 ad
+[0:33] ani
+[0:34] Pa i
+[0:35] iyi "ad
+[0:37] ue a
+[0:39] a Sh
+[0:41] op है ry
+[0:41] WS “आर
+[0:41] bv f
+[0:41] Me a”
+[0:42] है ५
+[0:42] , these
+[0:45] wae
+[0:45] 805
+[0:45] yy Sone
+[0:45] BS a
+[0:46] ७ हे”
+[0:46] Too
+[0:46] ला ही
+[0:47] tomorrow
+[0:47 - 0:48] Niet
+[0:48] Wis
+[0:48] Mes Zs

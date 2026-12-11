@@ -1,0 +1,23 @@
+# model: ggml-large-v3
+========================================================================
+[53] https://www.instagram.com/reel/DYp8D6CSX_a/
+STATUS: OK
+DURATION: 0:06   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] was walking and walking but but this time it was all really beautiful somehow and i felt
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] ill
+[0:01] 4 és
+[0:03] ३३४५
+[0:04] auti
+[0:04] ७४५७
+[0:05] 11४६
+[0:05] Hie
+[0:06] ag “८
+[0:06] ine
+[0:06] igs
+[0:06] oat
+[0:06] gal -

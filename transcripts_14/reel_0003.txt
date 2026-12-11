@@ -1,0 +1,64 @@
+# model: ggml-large-v3
+========================================================================
+[3] https://www.instagram.com/reel/DaoYrEbvdsG/
+STATUS: OK
+DURATION: 0:17   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] If you want to instantly feel stronger, listen up.
+[0:02 - 0:03] I'm about to put you onto some free game.
+[0:03 - 0:05] Pop a Jolly Rancher mid-workout.
+[0:05 - 0:08] This will activate the carb receptors in your oral cavity,
+[0:08 - 0:09] which will signal your brain
+[0:09 - 0:11] and reduce the rate of perceived exertion,
+[0:11 - 0:13] increase central motor drive,
+[0:13 - 0:15] and allow you to push your sets harder.
+[0:15 - 0:16] Try this out.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] P RENGTH i
+[0:00] ee am,’
+[0:01] Fas
+[0:01] STRENGTH HACK
+[0:01] a जाम
+[0:01] stronger
+[0:02] bal
+[0:02] Fass HOw
+[0:02] है. 5115
+[0:02] THIHACK
+[0:02 - 0:04] aa em
+[0:04] MO En,
+[0:04] ese
+[0:04] Sy aN
+[0:05] a का.
+[0:05] ल्‍ न
+[0:05] WOK
+[0:05 - 0:07] STRENGTH HACK
+[0:06] acti =a
+[0:06 - 0:07] ee ime
+[0:07] iad
+[0:07] recep
+[0:07] tor
+[0:08] eas
+[0:08] ACK
+[0:08] , TRENGTHH
+[0:08 - 0:09] SOD
+[0:09] eid
+[0:09] ae em
+[0:09 - 0:16] कै STRENGTH HACK
+[0:10] कै STRENGTH ems
+[0:10] ES मम.
+[0:11] Ria
+[0:12] {x ra
+[0:12] ads
+[0:12] Ce mee
+[0:12] central
+[0:13] ated
+[0:13] Chia, >
+[0:14] #* STRENGTH ems
+[0:15] किक
+[0:15] eS im,’
+[0:15 - 0:16] Fads
+[0:16] ACK
+[0:16] Tia

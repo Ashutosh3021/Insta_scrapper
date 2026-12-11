@@ -1,0 +1,91 @@
+# model: ggml-large-v3
+========================================================================
+[96] https://www.instagram.com/reel/DXw5_K7xaiz/
+STATUS: OK
+DURATION: 0:40   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 32 of cutting as a university student, let's go.
+[0:03 - 0:05] Started the day off with some oats and honeydew melon.
+[0:05 - 0:06] Got ready for my meeting.
+[0:06 - 0:08] Look at the tricep.
+[0:08 - 0:11] Finished the meeting down some espresso and a Rice Krispie.
+[0:11 - 0:12] We linked up with the homie to hit a lift.
+[0:12 - 0:14] It's been two years since we last saw each other,
+[0:14 - 0:16] so I'm glad we got to meet up again.
+[0:16 - 0:19] On a side note, I've been having an identity crisis.
+[0:19 - 0:20] Now that I'm done my last final,
+[0:20 - 0:22] am I still considered a university student?
+[0:22 - 0:24] I mean, I'm still gonna continue to learn
+[0:24 - 0:26] and study throughout the summer,
+[0:26 - 0:27] but I don't know what I should call the series.
+[0:27 - 0:29] I don't know, let me know what you think in the comments.
+[0:29 - 0:31] Downed a protein shake after the lift.
+[0:31 - 0:33] Headed over to the mall to do some shopping.
+[0:33 - 0:35] Came back home to my favorite leftovers,
+[0:35 - 0:36] gourmet sabzi and salad.
+[0:36 - 0:38] Ended off by hanging with some friends.
+[0:38 - 0:40] Check back tomorrow for day 33.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] y. 32. of if
+[0:00] Lay
+[0:01] ke 2 of CUtting
+[0:01] _univers
+[0:01 - 0:03] Uni Student Diet
+[0:02] iting
+[0:02] ye Day, 32 of CT
+[0:02] तु Diet
+[0:02] Let's
+[0:03] 30020.
+[0:03] Vy, % of CUtting
+[0:04] ee ae
+[0:05] a a2
+[0:05] ydew
+[0:06] yall
+[0:06] lil
+[0:07] lay
+[0:07] iif
+[0:08] ish
+[0:09] ere,
+[0:09] ies
+[0:10] ne t
+[0:11] हु ५
+[0:11] linked
+[0:12] hit
+[0:13] N है)
+[0:13] 1५४
+[0:16] afd
+[0:17] 277
+[0:17] Powe
+[0:17] been
+[0:18] ee SAY
+[0:18] identity,
+[0:20] final
+[0:21] onside
+[0:22] ALL 7”
+[0:22] 7 aN
+[0:22] hiversity
+[0:24] ontinue
+[0:25] ४७७ CZ
+[0:25] Cay
+[0:25] study;
+[0:26] ७ “\ 0s
+[0:27] i! “V0
+[0:27] cea
+[0:27] Las |
+[0:27] the
+[0:28] Nee
+[0:29] omments
+[0:30] rere
+[0:30] ae सु
+[0:30] protein
+[0:31] > ony
+[0:33] shopping
+[0:34] वक्त
+[0:35] NEY
+[0:35] leftovers’
+[0:38] neg
+[0:38] friends
+[0:39] ie é

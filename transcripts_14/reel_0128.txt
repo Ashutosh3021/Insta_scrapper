@@ -1,0 +1,139 @@
+# model: ggml-large-v3
+========================================================================
+[128] https://www.instagram.com/reel/DXBU0gEEd4d/
+STATUS: OK
+DURATION: 0:44   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] OZempic and GLP-1s can help with weight loss, but they're not the perfect solution to obesity.
+[0:04 - 0:09] Because if someone just eats less of the same junk diet, they don't fix the real problems.
+[0:09 - 0:14] You can lose weight, but still miss out on the protein, fiber, vitamins, and minerals that your body actually needs.
+[0:14 - 0:18] That is where low energy, fatigue, muscle loss, and poor health habits can creep in.
+[0:18 - 0:23] And if you never learned portion control, food quality, and a healthy routine, what happens when you stop the drug?
+[0:23 - 0:26] A lot of people regain weight because the medication lowered appetite, but never built the habits.
+[0:26 - 0:29] Don't get me wrong though, GLP-1s are not useless.
+[0:29 - 0:30] They can be a great tool.
+[0:30 - 0:37] But if you want long-term results, you still need high protein meals, more whole foods, movement, and a better relationship with food overall.
+[0:37 - 0:39] The shot can help you lose weight.
+[0:39 - 0:41] Your habits are what help you keep it off.
+[0:41 - 0:42] GLP-1s can lower appetite.
+[0:42 - 0:44] They don't replace the lifestyle.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Ozempic
+[0:00 - 0:04] Ozempic isn't enough
+[0:01] a lia"
+[0:03] ao tm
+[0:03] ल्‍ न
+[0:03] ८८2
+[0:03] solution
+[0:04] ‘wil
+[0:04] a २22०.
+[0:04] 006
+[0:04] ity
+[0:04] AYSST OSA
+[0:05 - 0:08] Less food
+[0:05 - 0:08] Better nutrition
+[0:06] a tm’
+[0:06] a> eH
+[0:07] 2 2७०.
+[0:08] Ae, mS
+[0:08] real
+[0:08] YET SIA
+[0:09] mt iS
+[0:09] XAT SIA
+[0:09] i Le a
+[0:09 - 0:13] Need: protein, fiber, vitamins,
+[0:09 - 0:13] minerals)
+[0:10] जग्गा =~,
+[0:11] it ec
+[0:11] oom]
+[0:11] prote
+[0:11] XVET SIA
+[0:11] ‘pent
+[0:12] vitaméns,
+[0:13] actually
+[0:13] XY OSA
+[0:14] U os
+[0:14] That
+[0:14 - 0:17] Low enengy, fatigue; muscle loss,
+[0:14 - 0:17] poor habits
+[0:15] a Bm
+[0:15] energy
+[0:15] oa ia®
+[0:16] “eo 4
+[0:16] कि i loss
+[0:17] a te’
+[0:17] habits
+[0:18] a Dn
+[0:18 - 0:22] What happensiafter?
+[0:19] portion
+[0:19 - 0:20] XYSETOSIA
+[0:20] qual
+[0:21] aS le
+[0:21] routine,
+[0:21] आद्राऊ॥
+[0:22] li) lm,
+[0:22] fas
+[0:22] stop
+[0:23] aaa down
+[0:23] at Via
+[0:23] people
+[0:23] हा. prey
+[0:23 - 0:26] Habits built
+[0:24] है कर down,
+[0:24] ५४2
+[0:24] i164
+[0:25] A के
+[0:25] 4 FN
+[0:25 - 0:26] Apt down)
+[0:26] 1 <os
+[0:26] uilt
+[0:26] AXYSET OSA
+[0:26 - 0:27] a) 2००]
+[0:27] ame tomy
+[0:27] get
+[0:27 - 0:30] Tool, not magic
+[0:28] a tm
+[0:29] हैँ
+[0:29] useless
+[0:30] oo a ee eee
+[0:30] ae) im,
+[0:30] Aw “aaa
+[0:30] XYSETOSIA
+[0:31] a tm’
+[0:31] long-term
+[0:31 - 0:37] Protein + whole foods/+ movement
+[0:31 - 0:37] + habits
+[0:32] OO ts
+[0:32] ह | 4६
+[0:33] 2; tm
+[0:33] Nee
+[0:34] ae em
+[0:34] whole
+[0:35] a im
+[0:35] move
+[0:35] ment
+[0:36] ops
+[0:36] dg aw’
+[0:36] relati nship
+[0:37] ei आकर...
+[0:37] overa
+[0:38] are eee
+[0:38] , Fas
+[0:38 - 0:44] They.don't replace lifestyle
+[0:39] illo
+[0:39] Your
+[0:39 - 0:40] XVSET OSA
+[0:40] a ३७०००]
+[0:40] das
+[0:41] cas |
+[0:42] a, tm’
+[0:42] lower,
+[0:43] टैँ
+[0:43] ब्य
+[0:43] They
+[0:43] AUT) a
+[0:43 - 0:44] a lm!
+[0:44] lifestyle

@@ -1,0 +1,121 @@
+# model: ggml-large-v3
+========================================================================
+[106] https://www.instagram.com/reel/DXitr3vkdzM/
+STATUS: OK
+DURATION: 0:41   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 27 of cutting as a university student, let's go.
+[0:02 - 0:05] Started with rice, chicken kebab, and a banana.
+[0:05 - 0:06] Wasted no time, got straight to studying.
+[0:06 - 0:08] Then it was time to fuel up for the lift,
+[0:08 - 0:10] so we had some green and gold kiwis
+[0:10 - 0:11] with some caramel chocolate.
+[0:11 - 0:13] We got to constructing the pre-workout concoction.
+[0:13 - 0:14] Super good flavor.
+[0:14 - 0:16] Today we hit an upper body lift.
+[0:16 - 0:18] Look at the pump, I know y'all see that.
+[0:18 - 0:20] The quote-unquote strategical refeed worked.
+[0:20 - 0:22] We hopped on to do treadmill flashcards.
+[0:22 - 0:24] Yet another strategic refeed.
+[0:24 - 0:27] We had guac, salsa, and this entire tray of nachos.
+[0:27 - 0:28] Yes, entire.
+[0:28 - 0:30] Way too many study sessions today.
+[0:30 - 0:31] I have two more finals left.
+[0:31 - 0:34] I got hungry, so I created this absolute masterclass
+[0:34 - 0:36] of a white chocolate banana baked oats.
+[0:36 - 0:39] I promise after my next final, I'll post the recipe.
+[0:39 - 0:40] Check back tomorrow for day 28.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Coie
+[0:00] aA A,
+[0:00] cok
+[0:01] ore
+[0:01] utting
+[0:01] enti
+[0:01] ersity,
+[0:01] Frys
+[0:02] gos
+[0:02] 4 * Laws -
+[0:03] yak
+[0:04] kabob
+[0:06] Z ho =
+[0:07] जिस.
+[0:07] was
+[0:08] lift,
+[0:09] ree
+[0:10] psn J
+[0:11] choc
+[0:12] त ‘constructing ."
+[0:12] oF 9
+[0:13] concoction
+[0:14] als
+[0:15] ७1०
+[0:15] re oe 4
+[0:15] hit
+[0:16] Vases
+[0:16] Look
+[0:18] 21०
+[0:18] aba
+[0:18] 222६५
+[0:18] BOY
+[0:18] मध्य
+[0:18] quote-unquot
+[0:19] ४92
+[0:19] Yass
+[0:19] . strategical
+[0:20] LJ d
+[0:21] ee & 4
+[0:22] =a Se
+[0:22] ब्रज
+[0:22] flashcards
+[0:23] — eta
+[0:23] ates:
+[0:24] हट efee
+[0:25] She
+[0:25] ५७०
+[0:25] Deed उन!
+[0:26] ite.
+[0:26] Se te
+[0:26] ¥ wa है
+[0:27] rea:
+[0:27] 4 eS
+[0:27] nachos
+[0:28] ot ay)
+[0:28] रे as
+[0:28] mek st
+[0:29] | many
+[0:31] fina
+[0:32] Ren,
+[0:32] eae
+[0:32] was
+[0:32] 2:५५
+[0:32] bas
+[0:32] BC See:
+[0:32] mai
+[0:32] PAS =
+[0:32] ै को
+[0:33] Bese
+[0:33] 01०.
+[0:33] ees
+[0:33] anf
+[0:33] sae
+[0:33] ‘pee
+[0:33] ite
+[0:33] fs absolute
+[0:34] masterclass
+[0:35] ing,
+[0:35] att
+[0:35] chotolate
+[0:35] wit
+[0:35] ‘ads
+[0:36] ४२3 4 के
+[0:36] baked
+[0:36] sire
+[0:37] ४8४५७ _
+[0:37] det
+[0:37] promise
+[0:39] tor
+[0:40] AAS

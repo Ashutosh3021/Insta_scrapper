@@ -1,0 +1,50 @@
+# model: ggml-large-v3
+========================================================================
+[75] https://www.instagram.com/reel/DYSo9_9hJhH/
+STATUS: OK
+DURATION: 0:32   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] You need both probiotics and prebiotics, but what's the difference?
+[0:03 - 0:05] Probiotics are good bacteria that live in your gut.
+[0:05 - 0:08] Think yogurt, kefir, kimchi, and sauerkraut.
+[0:08 - 0:10] Prebiotics are the food that feeds them.
+[0:10 - 0:13] Think bananas, oats, garlic, onions, and beans.
+[0:13 - 0:16] This matters because a healthy gut can help with digestion,
+[0:16 - 0:19] bowel movements, bloating, immune function, and even cravings.
+[0:19 - 0:20] But here's the problem.
+[0:20 - 0:24] Most people eat almost zero foods that actually feed healthy gut bacteria.
+[0:24 - 0:27] You could buy all the supplements in the world,
+[0:27 - 0:29] but if your diet sucks, your gut probably does too.
+[0:30 - 0:32] Send this to a friend who's bloated.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] both
+[0:00 - 0:01] किन
+[0:00 - 0:13] Probiotics
+[0:01] prob,
+[0:02] ‘d वा
+[0:03] baad bacteria
+[0:04] Good bacteria
+[0:05 - 0:06] peed bacteria
+[0:06] YOgurt;
+[0:07 - 0:13] Food for'bacteria
+[0:08] a eS
+[0:08] sSauerkir
+[0:09] क्र
+[0:11] banan
+[0:14] 2621.
+[0:14 - 0:19] Both are essential
+[0:16] yi 3
+[0:16] igesti
+[0:17] ray
+[0:19] FaVINGS,
+[0:20] हैँ
+[0:20 - 0:24] Your gut bacteria
+[0:20 - 0:24] are starving
+[0:21] => खरंऊ
+[0:23] fit
+[0:25 - 0:29] Can't fix.with
+[0:25 - 0:29] | supplements
+[0:31] 100०

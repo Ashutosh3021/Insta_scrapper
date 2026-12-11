@@ -1,0 +1,35 @@
+# model: ggml-large-v3
+========================================================================
+[56] https://www.instagram.com/reel/DYmuuATx3pI/
+STATUS: OK
+DURATION: 0:07   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] All night long, baby, slow down the sound
+[0:03 - 0:07] I just wanna feel your body right next to mine
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] BSE
+[0:00] Ba Ff
+[0:00] है xy
+[0:00 - 0:01] tell lilovelkabob?
+[0:01] eee
+[0:01] Howico
+[0:01] 11000
+[0:02] How
+[0:02] Bola ३
+[0:03] fy FF
+[0:03] 4 है|
+[0:03] फ्ि
+[0:04] kabob
+[0:04] enjoyen:
+[0:04] के "4
+[0:04] Sau
+[0:04] Wass
+[0:05] Average kabob
+[0:05] basis
+[0:05] ree a 4
+[0:06] VFR
+[0:07] kabob
+[0:07] है 46

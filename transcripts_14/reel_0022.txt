@@ -1,0 +1,36 @@
+# model: ggml-large-v3
+========================================================================
+[22] https://www.instagram.com/reel/DZwM57eRhFZ/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] running is the most overrated way to lose fat running undoubtedly burns more calories per minute
+[0:05 - 0:10] but at the cost of more impact leg fatigue and recovery demands this will hurt your lifts and
+[0:10 - 0:15] daily activity walking or incline walking is easy to recover from and more sustainable this
+[0:15 - 0:20] allows you to maintain strength in a calorie deficit and prevent muscle loss send this to
+[0:20 - 0:21] someone who needs to hit a treadmill
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] WALKING
+[0:00] nni
+[0:01] overrated
+[0:02] WAL
+[0:02] lose
+[0:02] tii
+[0:03] undoubtedly,
+[0:04] cabories
+[0:05] inutes
+[0:07] leg
+[0:09] This
+[0:10] lifts
+[0:11] activity
+[0:14] from
+[0:15] wih
+[0:16] maint.
+[0:17] ya जन
+[0:17] calori
+[0:18] prem
+[0:19] क्र
+[0:21] treadmill

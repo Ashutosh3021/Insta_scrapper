@@ -1,0 +1,42 @@
+# model: ggml-large-v3
+========================================================================
+[12] https://www.instagram.com/reel/DaT89twxH-k/
+STATUS: OK
+DURATION: 0:20   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] You've heard of antioxidants, but nobody explains why they're actually important.
+[0:04 - 0:09] Oxidative stress is when reactive oxygen species overwhelm your body's defenses and damage cells.
+[0:09 - 0:11] Some oxidative stress is normal.
+[0:11 - 0:17] To avoid excess oxidative stress, sleep well, eat berries, colorful vegetables, nuts, and cocoa.
+[0:17 - 0:20] Send this to someone who needs more antioxidants in their diet.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] wie
+[0:00] hear
+[0:01] a gam
+[0:01 - 0:02] fee OXIDANTS
+[0:01 - 0:03] ANTIOXIDANTS?!
+[0:02] plai
+[0:06] o_o. x
+[0:07] Gos
+[0:08] defenses:
+[0:10] Oxidative
+[0:13] acc
+[0:13] ‘stress
+[0:13] \ stu
+[0:14] ate
+[0:14] i है ॥/ ५
+[0:15] \a es
+[0:16] os 7
+[0:17] nh p~,
+[0:17] Send
+[0:17 - 0:18] ~ DIFFERENT ANTIOXIDANTS
+[0:17 - 0:19] COLOURFUL FOOD =
+[0:18] coh
+[0:19] Doel
+[0:19] है. ०-3 ANTIOXIDANTS
+[0:19] el gm
+[0:19] xidan
+[0:20] diet

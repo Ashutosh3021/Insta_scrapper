@@ -1,0 +1,62 @@
+# model: ggml-large-v3
+========================================================================
+[58] https://www.instagram.com/reel/DYkur3sSsq_/
+STATUS: OK
+DURATION: 0:28   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Your salad is making you fat a bowl of lettuce isn't the problem
+[0:03 - 0:09] It's when you drown it in ranch croutons bacon and cheese that healthy salad can turn into a calorie-dense meal real quick
+[0:09 - 0:14] Avoid creamy dressings and instead opt for a low-calorie brand or just make your own
+[0:14 - 0:19] Keep the volume high with lettuce cucumbers tomatoes peppers and add a lean protein source
+[0:19 - 0:24] So you're actually filled salads are elite for staying full but the toppings make it or break it
+[0:24 - 0:28] Send this to a friend who has a salad with their ranch and not a salad with some ranch
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] राख
+[0:00 - 0:01] LAD SCAM?
+[0:02] 1०1
+[0:02] lettuce
+[0:02 - 0:06] Choose toppings
+[0:02 - 0:06] wisely /
+[0:04] ei afl
+[0:05] Cue
+[0:05] routons,
+[0:06] 4 ad
+[0:06] heese ©
+[0:07] | 0॥ calorie
+[0:07] Sal
+[0:07 - 0:09] Healthy
+[0:09] 1 2 भी
+[0:09] real a id
+[0:10] are key
+[0:10] 7 मे
+[0:10] crea
+[0:10 - 0:14] low calorie dressings
+[0:11] Instea’
+[0:12 - 0:13] e key,
+[0:13] बन क्री
+[0:13] rand) ७
+[0:14] are key
+[0:14] own
+[0:15] ७०५
+[0:15] high
+[0:16] ucumb:
+[0:17] cal
+[0:17] peppe
+[0:17 - 0:20] Volume + Protein
+[0:18] prot
+[0:20] bid
+[0:20] led
+[0:21] aye
+[0:21] elit
+[0:22] ull
+[0:22 - 0:23] Toppings make
+[0:22 - 0:23] or break it
+[0:23] ais
+[0:24] 2 “है
+[0:24] end
+[0:25] has)
+[0:26] ranch
+[0:27] / ॥ salad —

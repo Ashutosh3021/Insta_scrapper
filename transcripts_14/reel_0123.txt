@@ -1,0 +1,99 @@
+# model: ggml-large-v3
+========================================================================
+[123] https://www.instagram.com/reel/DXIB280Emao/
+STATUS: OK
+DURATION: 0:36   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Protein got all the hype, but fiber might be the real fat loss cheat code.
+[0:03 - 0:06] Fiber keeps you full, helps you snack less, and makes a calorie deficit way easier.
+[0:06 - 0:12] It also slows digestion, so your blood sugar levels are more stable and you get fewer cravings and energy crashes.
+[0:12 - 0:16] It can also lower cholesterol, improve gut health, and keep you regular too.
+[0:16 - 0:17] But here's where people mess it up.
+[0:17 - 0:22] They go from zero fiber to a ton of fiber overnight, then wonder why their stomach feels terrible.
+[0:22 - 0:23] Please don't do that.
+[0:23 - 0:30] Add it slowly, drink more water, and build your meals around high-fiber foods like berries, potatoes, oats, beans, veggies, and chia seeds.
+[0:30 - 0:31] Think about it like this.
+[0:31 - 0:32] Protein helps you keep muscle.
+[0:32 - 0:34] Fiber helps you control hunger.
+[0:34 - 0:36] You need both for a successful diet.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Fiber=fatloss cheat code?
+[0:00] Protein
+[0:01] TEIN? Bf FIBER?
+[0:01] CDs
+[0:01] AUT OSA
+[0:02] CD88
+[0:02] ae em
+[0:02] A XN
+[0:02] fat
+[0:02] कं i.
+[0:03] a ins
+[0:03] Fiber
+[0:03] XYETOSIA
+[0:03 - 0:06] More full
+[0:03 - 0:06] Less snacking
+[0:05] and)
+[0:06] YET OSA
+[0:07] ‘also
+[0:07] KET SIA
+[0:08] a; ao
+[0:08 - 0:09] XYWETDSIA
+[0:10] ime
+[0:10] हैँ
+[0:11] RN; २०!
+[0:11] YYSAT OIA
+[0:12] ma) ta’
+[0:12] किक + ली
+[0:12 - 0:15] W Cholesterol
+[0:12 - 0:15] W Gut Health
+[0:12 - 0:15] WP Digestion
+[0:13] Dos
+[0:13 - 0:14] XBT OSA
+[0:14] a पा.
+[0:14] ealth,
+[0:15] XYSETOSIA
+[0:18] gus
+[0:18] zero
+[0:18 - 0:21] Mistake: toomuch too fast:
+[0:19] NET OSA
+[0:20] Vou”
+[0:20] ove
+[0:20] ght,
+[0:20] | XYET OSA
+[0:21] a mes
+[0:21] mach
+[0:21] a sto
+[0:22] Please
+[0:23] wet
+[0:23] mt) it
+[0:23] जी के
+[0:23] Add
+[0:23] की (७
+[0:23 - 0:29] Drink water,
+[0:23 - 0:29] ‘Add slowly,
+[0:23 - 0:29] Build anound fiber foods
+[0:24] “यह 22७०
+[0:25] meals
+[0:25 - 0:27] XYSETOSIA
+[0:26] fiber.
+[0:27] pene
+[0:28] XOET-OAIA
+[0:29] and
+[0:30] i Yams
+[0:30] about
+[0:31] ogo
+[0:31] at) itn
+[0:31] Protein
+[0:32] am ia)
+[0:32] muscle
+[0:33] Fiber,
+[0:33] 199 ॥
+[0:34] h niger
+[0:34 - 0:35] XYSETOSIA
+[0:35 - 0:36] Youneed BOTH
+[0:36] GY lle,
+[0:36] diet
+[0:36] XT OSA

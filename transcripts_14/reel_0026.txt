@@ -1,0 +1,38 @@
+# model: ggml-large-v3
+========================================================================
+[26] https://www.instagram.com/reel/DZjfui0xMN6/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] You don't have to be great to start, but you have to start to be great.
+[0:03 - 0:05] Nobody begins as the finished product of themselves.
+[0:05 - 0:09] The first time doing anything should feel uncomfortable and filled with doubt.
+[0:09 - 0:12] But you don't build confidence by waiting until you're ready.
+[0:12 - 0:16] You build it by starting before you feel ready and getting better as you go.
+[0:16 - 0:18] So stop waiting to be perfect.
+[0:18 - 0:21] Start messy, start scared, but just start.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] vie
+[0:00 - 0:01] START
+[0:01] vig
+[0:01] lia
+[0:05 - 0:06] START
+[0:06] we ३९
+[0:07] ile
+[0:07] oh we
+[0:08] Zomfortable
+[0:09] aie
+[0:09] bef.
+[0:11] | 775
+[0:11] hed
+[0:12] पका जाट
+[0:12] 118 309
+[0:13] tarting
+[0:14] ser
+[0:15] 1 hs
+[0:20 - 0:21] JUST START
+[0:21] ७ पर
+[0:21] tart

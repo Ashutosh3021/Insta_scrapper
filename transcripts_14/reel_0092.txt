@@ -1,0 +1,47 @@
+# model: ggml-large-v3
+========================================================================
+[92] https://www.instagram.com/reel/DX24DWORyWZ/
+STATUS: OK
+DURATION: 0:24   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Your elbow sleeves added 20 pounds to your ego and not your bench.
+[0:03 - 0:07] They let you touch weight your joints and tendons haven't actually earned.
+[0:07 - 0:11] You might be strong enough to move it, but proper tendon adaptations take time.
+[0:11 - 0:15] This places your elbows, shoulders, and rotator cuff into a vulnerable position.
+[0:15 - 0:18] That's how people ego lift themselves straight into injury.
+[0:18 - 0:22] If you need elbow sleeves just to survive the weight, the weight is too heavy.
+[0:22 - 0:24] Send this to a friend to prevent a serious injury.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 7 willy,
+[0:02] a tm,
+[0:03] /benc
+[0:04] Touch
+[0:04 - 0:06] Muscles #joints/tendons
+[0:05] yes
+[0:05] and!
+[0:06] havenit WS
+[0:07] baat
+[0:07] Wou
+[0:07 - 0:10] Muscles adapt fast
+[0:07 - 0:10] Tendons adapt slow,
+[0:08] igh
+[0:10] lid, *
+[0:10] adap:
+[0:11] his;
+[0:12] elbows
+[0:13] Fh FO aetna
+[0:13] ep L
+[0:13] and
+[0:15] Neil
+[0:15] positio
+[0:16] eg ae
+[0:16 - 0:18] Ego lifting = injuries
+[0:18] =a खछ
+[0:19] sleeves
+[0:19 - 0:21] Drop your. ego
+[0:20] SUFVIVE)
+[0:22] Send
+[0:23] prevent

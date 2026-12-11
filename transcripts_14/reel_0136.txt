@@ -1,0 +1,108 @@
+# model: ggml-large-v3
+========================================================================
+[136] https://www.instagram.com/reel/DW2swVLkfAB/
+STATUS: OK
+DURATION: 0:35   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] Day 10 of cutting as a university student.
+[0:01 - 0:02] Let's go.
+[0:02 - 0:05] Starting off the morning with chicken, potatoes, rice,
+[0:05 - 0:05] and some cantaloupe.
+[0:05 - 0:08] Had my pre-workout stack before the upper body lift
+[0:08 - 0:08] with the homie.
+[0:08 - 0:10] Had to wear the one-piece pump cover.
+[0:10 - 0:11] New chapter, peak.
+[0:11 - 0:13] Here's me using good lighting to LARP.
+[0:13 - 0:14] Shout out to bro behind the camera
+[0:14 - 0:15] telling me where to stand.
+[0:15 - 0:17] The cut is slowly showing.
+[0:17 - 0:18] I can't wait to look back on this footage
+[0:18 - 0:20] when I'm deeper into the cut.
+[0:20 - 0:21] The usual treadmill and flashcards.
+[0:21 - 0:23] Look at these oats.
+[0:23 - 0:24] I'm telling you, these are the best oats.
+[0:24 - 0:26] Went through two genetics lectures.
+[0:26 - 0:29] Had this massive salad with my homemade garlic sauce.
+[0:29 - 0:30] Recorded a different video.
+[0:30 - 0:33] Ending off the night with this massive bowl of fruits
+[0:33 - 0:33] and some egg whites.
+[0:33 - 0:35] See you tomorrow for day 11.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Day 0
+[0:00] स्ज
+[0:01] Day iO af
+[0:01] Cutting
+[0:01] Uni Sauget
+[0:01] iver
+[0:02] Dayil0 o
+[0:02] Students)
+[0:02] i शृ
+[0:02] Ero
+[0:02] Tey
+[0:03] Gin
+[0:04] ne OT
+[0:04] wad
+[0:04] pota
+[0:04] Pal
+[0:04] ere =
+[0:04] wax *
+[0:05] ९६८२
+[0:06] Kasey
+[0:06] 35 Swe
+[0:06] SR नह,
+[0:06] iene
+[0:06] iS Ae
+[0:06] Fist
+[0:06] ees
+[0:06] pte 2
+[0:07] ३ ०५
+[0:07] a os
+[0:07] oe oe,
+[0:07] Cae?
+[0:07] ८.०३
+[0:07] ५३ १३
+[0:07] के आई
+[0:07] tte,
+[0:07] Fae
+[0:07] efore
+[0:07] Se ae
+[0:07] fos क्र
+[0:07] jae
+[0:08] with
+[0:09] Kal}
+[0:09] Swear
+[0:10] cover
+[0:10] om at
+[0:11] aI ३
+[0:11] peak
+[0:12] good
+[0:14] camera
+[0:19] deep
+[0:20] कह eT!
+[0:20] fisua
+[0:21] है cae,
+[0:22] a ak
+[0:23] lling
+[0:24] best
+[0:24] yoo
+[0:24] ye 4
+[0:24] aft
+[0:25] प्र
+[0:25] 068
+[0:25] XXX
+[0:25] poe
+[0:26] AS ES
+[0:26] ctures
+[0:27] 4 massives
+[0:28] क्र
+[0:29] जा अल
+[0:29] atk
+[0:29] ice
+[0:29] Cod
+[0:29] 72 कर
+[0:30] श्र
+[0:30] video
+[0:32] ae bowl

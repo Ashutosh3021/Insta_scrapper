@@ -1,0 +1,95 @@
+# model: ggml-large-v3
+========================================================================
+[145] https://www.instagram.com/reel/DWnj6i4kXpE/
+STATUS: OK
+DURATION: 0:47   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day four of cutting as a university student, let's go!
+[0:02 - 0:05] Started off the day with some ground turkey and rice, grapes,
+[0:05 - 0:06] banana peppers, and a Coke Zero.
+[0:06 - 0:09] Then we made a double shot of espresso for the leg day.
+[0:09 - 0:12] Fun fact, before the lift, I dropped 90 pounds on my left toe.
+[0:12 - 0:14] Honestly, I just wanted to turn back and go home, but we had to get it done.
+[0:14 - 0:17] On a side note, please train glutes, please!
+[0:17 - 0:19] Look at me training to mild discomfort.
+[0:19 - 0:21] We did some hinges towards the end of the workout,
+[0:21 - 0:24] but I had to drop the load a lot because my toes were aching.
+[0:24 - 0:27] Look at the range of motion though, shiiiiiit!
+[0:27 - 0:29] If you're not programming some type of hinge, what are you doing, bro?
+[0:29 - 0:31] Come on, it's 2026, lock in!
+[0:31 - 0:33] Had to hit the flashcards on the treadmill.
+[0:33 - 0:37] To refuel from the lift, we had some oats, roasted chickpeas, and a Persian dish.
+[0:37 - 0:39] Then I locked in to do some research for this paper.
+[0:39 - 0:42] We treated ourselves to this caramel banana ninja creamy.
+[0:42 - 0:43] I underreacted.
+[0:43 - 0:45] Finally, we finished up with some more studying.
+[0:45 - 0:46] Check back tomorrow for day five.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] hiversity
+[0:03] श्र —
+[0:03] with
+[0:05] ban
+[0:05] $ Fike
+[0:05] vay
+[0:06] POWER
+[0:06] ५१४ १००७
+[0:06] Ree पे
+[0:06] aa ft
+[0:07] hot * 2h
+[0:08] ive
+[0:09] \ il ia
+[0:09] ligt
+[0:09] S facit,<
+[0:11] १: है
+[0:11] rat
+[0:11] 3“ ००एा०45५:
+[0:12] foe
+[0:13] eae
+[0:15] iA गलत ™\
+[0:16] ene
+[0:18] cme
+[0:18] ining
+[0:19] “—-discomfo
+[0:20] end
+[0:21] tage
+[0:21] had
+[0:22] S be,
+[0:22] ees /”
+[0:22] lot
+[0:23] wh bag
+[0:23] were
+[0:25] Sug
+[0:25] Wl a
+[0:26] <t Gi
+[0:27] Vee
+[0:27] Yi 4
+[0:27] » you're
+[0:27 - 0:29] Bey
+[0:28] aN a5
+[0:28] type
+[0:29] bro?
+[0:30] bay,
+[0:30] 2026
+[0:32] me ud
+[0:32] flashcards:
+[0:33] See
+[0:33] treadmill
+[0:34] from
+[0:34] ene, Se
+[0:35] w= ate
+[0:35] oats
+[0:36] inks
+[0:36] ब्लड
+[0:36] hic
+[0:36] peas
+[0:36] 0000 -
+[0:37] 5. अल
+[0:39] paper
+[0:40] rselves
+[0:41] ams
+[0:41] banana
+[0:43] leh
+[0:46] 7 AD

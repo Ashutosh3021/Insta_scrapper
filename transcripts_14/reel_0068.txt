@@ -1,0 +1,80 @@
+# model: ggml-large-v3
+========================================================================
+[68] https://www.instagram.com/reel/DYalLY7yFnA/
+STATUS: OK
+DURATION: 0:26   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] These three tips would have saved me years of garbage progress.
+[0:03 - 0:06] Number one, soreness does not mean growth. Progress means growth.
+[0:06 - 0:09] Track your lifts and beat your numbers with clean form.
+[0:09 - 0:12] Number two, stop changing exercises every week.
+[0:12 - 0:15] Pick movements that you enjoy and get brutally strong at them with perfect
+[0:15 - 0:18] technique over time. Number three, protein matters,
+[0:18 - 0:21] but training creates a signal. Eat enough, sleep enough,
+[0:21 - 0:24] and prioritize your recovery to actually grow.
+[0:24 - 0:26] Send this to a friend who trains hard, but looks the same.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] LON
+[0:00 - 0:01] Siliips | Wish:
+[0:00 - 0:02] new Sooner,
+[0:01] ae acd
+[0:01] हैं
+[0:01] saved
+[0:02] Silips |
+[0:02] garbage
+[0:03] ee a
+[0:03] ber,
+[0:03 - 0:07] Soreness)
+[0:03 - 0:08] Growth =~
+[0:04] perrse
+[0:04] 81858
+[0:04] PO mm.
+[0:04] ८5०] »
+[0:05] oe को
+[0:05] i fi
+[0:05] Togres
+[0:06] A tim,
+[0:06] growitl
+[0:07] ae ie,
+[0:08] Sol
+[0:08] JESS)
+[0:09] ४० ८.
+[0:09] AHN
+[0:09 - 0:11] ‘Stop Program)
+[0:09 - 0:11] ~ Hopping
+[0:10] Ama) ee.’
+[0:10] = रख ७»
+[0:10] च्ड्भ
+[0:10] ave
+[0:11] eas
+[0:12] 5559
+[0:12] aa, Al
+[0:12 - 0:13] ७10]?
+[0:12 - 0:14] Hop|
+[0:14] Stop Pro
+[0:14] ७) ig
+[0:15] las
+[0:15] with,
+[0:15] pr 3
+[0:17] eres
+[0:17] Ae ee!
+[0:17] Mon
+[0:17] three,
+[0:17 - 0:21] » Signal
+[0:17 - 0:21] Reco) ven)
+[0:18] as pos
+[0:18] matters,
+[0:19] pe rss
+[0:19] jE COVERY,
+[0:19] =a tk
+[0:19] fy =n
+[0:21] Ace
+[0:21] ae im,
+[0:22] covery
+[0:23] Vartan
+[0:23] actua
+[0:24] की Ss
+[0:25] हीं

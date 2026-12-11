@@ -1,0 +1,16 @@
+# model: ggml-large-v3
+========================================================================
+[13] https://www.instagram.com/reel/DaQ4L-cyOPS/
+STATUS: OK
+DURATION: 0:08   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:08] Oh, yeah, yeah, yeah, yeah, yeah, yeah, yeah, yeah.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] i an
+[0:00] eat
+[0:01] meal
+[0:01] क्र
+[0:04] Seg

@@ -1,0 +1,89 @@
+# model: ggml-large-v3
+========================================================================
+[130] https://www.instagram.com/reel/DW-jBHxkd3w/
+STATUS: OK
+DURATION: 0:36   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] day 13 of cutting as a university student let's go best way to start off the day chicken kebab
+[0:05 - 0:10] watermelon and ginger l0 made a double shot of espresso and i enjoyed that with a banana before
+[0:10 - 0:14] the lift my training clips didn't record so i took this video for y'all before i head to bed first
+[0:14 - 0:18] time ever posting my legs you know the drill flash cards on the treadmill the most delicious oats
+[0:18 - 0:23] ever with some watermelon and cantaloupe my mom baked these lemon and orange sweets but you guys
+[0:23 - 0:27] know i would never cheat on my diet i'm on a cut of course i slammed four made and reviewed some
+[0:27 - 0:32] flash cards devoured a shawarma bowl so good had another study sesh ending off the night
+[0:32 - 0:36] with caramel cinnamon toast crunch ice cream check back tomorrow for day 14.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Dewvalkevor Cuttin
+[0:00] 7 ae
+[0:01] Day 13 010॥
+[0:01] ied
+[0:01] niversity
+[0:01 - 0:03] Uni Student Dies
+[0:02] ) Daye?
+[0:02] Stucleme
+[0:02] Wey
+[0:03] Pay erica
+[0:03] Cut
+[0:03] A nw
+[0:03] १६ 4
+[0:03] Sah
+[0:03] nos
+[0:04] Sune:
+[0:04] hieken
+[0:04] 4, eeu:
+[0:05] STi.
+[0:06] wie
+[0:07] Rw re
+[0:07] Kio
+[0:08] SSeS
+[0:09] ua, i
+[0:10] inh i
+[0:12] WSN
+[0:13] SAY
+[0:14] WAY
+[0:15] SAV
+[0:16] NS EE -ल्‍
+[0:16] कार
+[0:17] 9 = hal
+[0:17] tread
+[0:17] mill
+[0:18] <o wy
+[0:18] rok
+[0:19] fia
+[0:19] « MER
+[0:19] som
+[0:19] wat
+[0:20] OM geet
+[0:21] ioe
+[0:23] me) a
+[0:23] know;
+[0:25] ° eos
+[0:26] e plas
+[0:26] lamme:
+[0:27] LD, 'y
+[0:27] reviewed
+[0:28] “259,
+[0:28] Po all
+[0:28] cards
+[0:29] २ मद,
+[0:29] १: है
+[0:29] lawanm
+[0:29] act
+[0:29] कील
+[0:30] #77 ९
+[0:30] wha
+[0:30] Ge ies
+[0:30] रह 11]
+[0:31] व थ अं
+[0:31] het ५ 22
+[0:31] AE le की
+[0:32] Endi
+[0:32] 4 9 Wa 2
+[0:32] he as
+[0:33] rs wer
+[0:33] wey
+[0:33] pr mel
+[0:35] Pe: | ke

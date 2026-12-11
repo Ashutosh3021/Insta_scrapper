@@ -1,0 +1,22 @@
+# model: ggml-large-v3
+========================================================================
+[50] https://www.instagram.com/reel/DYu1a79PP40/
+STATUS: OK
+DURATION: 0:08   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:08] We'll see you next week.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Stop overthinking
+[0:01] Stop का Raat
+[0:02] 5 5 ninking
+[0:02] 33030 न
+[0:04] Ey et
+[0:05] Fo ee
+[0:06] aot
+[0:07] mga
+[0:07] Kes
+[0:07] pone
+[0:08] Sine

@@ -1,0 +1,57 @@
+# model: ggml-large-v3
+========================================================================
+[8] https://www.instagram.com/reel/DaduP5MhEmN/
+STATUS: OK
+DURATION: 0:17   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] Your appetite has input lag.
+[0:01 - 0:05] If you still feel hungry after eating your meal, wait 10 minutes.
+[0:05 - 0:10] This gives your stomach and gut the chance to stretch and release hormones like CCK, GLP-1, and PYY,
+[0:10 - 0:12] which signal to your brain that you're full.
+[0:12 - 0:15] If you still feel hungry after that, feel free to eat a little.
+[0:15 - 0:17] Share this with a friend that can't stop eating.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 10) MIN FAT,
+[0:00] LOSS|METHOD
+[0:00] was
+[0:00] ae 9
+[0:00] appetite
+[0:01] a eS
+[0:01] input
+[0:01] cei |
+[0:02] a के
+[0:02] Sail]
+[0:03] | (eon ७७०८
+[0:03] ome
+[0:03] बगल हू
+[0:03 - 0:04] IRULENESS SIGNALS
+[0:03 - 0:04] ARE DELAYED
+[0:04] हज ७
+[0:04] moon! 1g
+[0:04] eid
+[0:05] Sen
+[0:05] rsa em
+[0:05] iihis
+[0:05 - 0:08] ange eu
+[0:06] "ng (७५०
+[0:06 - 0:07] SS aes
+[0:07] र्स्ता
+[0:08] owe
+[0:09] 04 gten
+[0:09] thon
+[0:09] Sen
+[0:09] ome
+[0:10] Edn
+[0:10] ied
+[0:13] Lhd
+[0:13] aS i
+[0:13 - 0:15] ‘SMMEE HUNGRY?
+[0:13 - 0:15] EAT MORE
+[0:14] wey
+[0:15] नमः
+[0:15] pee:
+[0:15] Pdi
+[0:15] little

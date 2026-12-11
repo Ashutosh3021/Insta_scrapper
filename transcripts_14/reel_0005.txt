@@ -1,0 +1,42 @@
+# model: ggml-large-v3
+========================================================================
+[5] https://www.instagram.com/reel/DajUnI9xSn6/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Give people honest and sincere appreciation.
+[0:02 - 0:06] I don't understand why some people think harsh criticism will make anyone better.
+[0:06 - 0:09] Most of the time, it just makes both people feel worse.
+[0:09 - 0:14] People are far more likely to grow when they feel respected, noticed, and encouraged.
+[0:14 - 0:17] Now that doesn't mean you give people insincere flattery.
+[0:17 - 0:18] Be honest, but be kind.
+[0:18 - 0:21] You might be surprised how much better people respond.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] aie
+[0:00] @® people
+[0:00 - 0:02] ARPREGIATIONIIS
+[0:00 - 0:20] UNDERAPPRECIATIED)
+[0:01] YAIg
+[0:01] TAP
+[0:01] PR SCVAUION ES
+[0:01] sincere,
+[0:03 - 0:04] NP PRSCVATON IS
+[0:05 - 0:20] APRPRECIATIONIIS)
+[0:06] etter
+[0:08] 1017२ 15७॥/01॥ 011॥ 3
+[0:10] CADPR APP RECT
+[0:11] feel
+[0:12] 441)
+[0:13] NPS CVAUION IS
+[0:14] DING ERAR PRE CIATED
+[0:14] doesn't
+[0:15] , people
+[0:16] flattery
+[0:16] pom?
+[0:17] honest,
+[0:18] kind
+[0:19] CIA
+[0:19] surprised

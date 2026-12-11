@@ -1,0 +1,67 @@
+# model: ggml-large-v3
+========================================================================
+[107] https://www.instagram.com/reel/DXgFKtvkcGN/
+STATUS: OK
+DURATION: 0:25   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 26 of cutting as a university student, let's go.
+[0:03 - 0:05] Started off with the leftover Persian meatballs,
+[0:05 - 0:06] some yogurt and grapes.
+[0:06 - 0:09] Had a little fruit bowl to fuel up the study session.
+[0:09 - 0:10] We made a lot of flashcards today.
+[0:10 - 0:12] We had to treat ourselves
+[0:12 - 0:13] with a strawberry shortcake ninja creamy.
+[0:13 - 0:14] Super good.
+[0:14 - 0:16] You already know, flashcards on the treadmill.
+[0:16 - 0:19] Had this incredible Persian noodle soup called Asharishti.
+[0:19 - 0:20] For dessert, we had more ice cream.
+[0:20 - 0:22] This was the Fruit Loops flavor.
+[0:22 - 0:23] Ended off with a study sesh.
+[0:23 - 0:25] Check back tomorrow for day 27.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] ik 8-9
+[0:01] university”
+[0:01 - 0:02] Unit
+[0:03] a Sa
+[0:03] eR, a
+[0:03] Nee
+[0:03] sel G2
+[0:03] $a OO ७
+[0:03] eee
+[0:04] Bag
+[0:04] 10 (0)
+[0:06] eye W/
+[0:07] O42
+[0:07] fruit
+[0:09] made
+[0:10] 19512
+[0:10] प्र
+[0:11] treat
+[0:11] Noe
+[0:12] —— आशा
+[0:12] trawberry
+[0:12] 12427 Mm
+[0:13] 6 ih
+[0:13] 9५1
+[0:14] jae
+[0:14] igood
+[0:15] 60 37
+[0:16] 50 su
+[0:17] 95 RD,
+[0:17] own
+[0:17] eineredi
+[0:17] Bice
+[0:17] mee
+[0:18] gree ,
+[0:18] le og t
+[0:18] called
+[0:19] esh
+[0:20] ice
+[0:21] Bef oe s A
+[0:21] Froot
+[0:22] Ended गे
+[0:23] ene
+[0:24] tomorr

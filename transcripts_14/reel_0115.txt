@@ -1,0 +1,75 @@
+# model: ggml-large-v3
+========================================================================
+[115] https://www.instagram.com/reel/DXS0ju8EUJC/
+STATUS: OK
+DURATION: 0:34   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 21 of cutting as a university student, let's go.
+[0:02 - 0:05] First final exam today, so we had to fuel up
+[0:05 - 0:07] with some strawberries and oats on the way there.
+[0:07 - 0:11] Post-game interview, that exam was super easy.
+[0:11 - 0:14] Sub one hour, you know, I'm glad I didn't study too much
+[0:14 - 0:16] and like overstress about it, really good.
+[0:16 - 0:18] Came home and had some Persian meat patties
+[0:18 - 0:20] with some roasted chickpeas and potatoes.
+[0:20 - 0:21] Peaches for dessert.
+[0:21 - 0:23] Headed to the gym to do my flashcards on the treadmill.
+[0:23 - 0:26] Came home to this beautiful mango orange creamsicle
+[0:26 - 0:27] ninja creamy.
+[0:27 - 0:28] The macros are unbeatable, come on now.
+[0:28 - 0:30] One of my favorite flavors of all time.
+[0:30 - 0:31] Do I drop the recipe?
+[0:31 - 0:33] Check back tomorrow for day 22.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] few
+[0:00] 21 जज
+[0:01] eyelet
+[0:01] UnitStudent
+[0:01] university:
+[0:01] bill
+[0:02] laf Cursing _—
+[0:02] Uni
+[0:02] Letis
+[0:04] 5 ge
+[0:05] 50112
+[0:06] Recipejposted!
+[0:06] ‘oats
+[0:12] nour
+[0:13] glad
+[0:14] a ol
+[0:14] much
+[0:15] © ess
+[0:16] som
+[0:16] good
+[0:17] 908
+[0:18] es 22t
+[0:19] PK 4a
+[0:19] Ne A
+[0:19] de Fi
+[0:21] dessert *
+[0:23] Zn ae
+[0:24] 22668॥0188
+[0:24 - 0:26] 26'g Protein
+[0:24 - 0:26] 1g Carbs
+[0:25] हूं
+[0:25] “०, के
+[0:25] 0019
+[0:25] mango
+[0:25 - 0:26] 226)Calonies)
+[0:26] Dar
+[0:26] reamsicle
+[0:27] Cie
+[0:27] ie ne
+[0:27] t ee 4
+[0:27] ७८105
+[0:27] ह 2४९ ३३९
+[0:28] # हम ie
+[0:28] ६९६०
+[0:28] Gome
+[0:28] क्र
+[0:29] काने 05
+[0:29] ott
+[0:30] हे wall

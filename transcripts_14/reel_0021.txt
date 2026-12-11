@@ -1,0 +1,66 @@
+# model: ggml-large-v3
+========================================================================
+[21] https://www.instagram.com/reel/DZy0MEpRZCa/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] A fruit before your workout won't cut it.
+[0:02 - 0:05] Fructose uses the GLUT5 transporter, which replenishes liver glycogen.
+[0:05 - 0:10] Glucose enters the blood where it uses the GLUT4 transporter to support muscle glycogen.
+[0:10 - 0:13] You need to take advantage of both transporters to maximize carb absorption.
+[0:13 - 0:18] But the majority of your pre-workout meal should come from fast-digesting glucose-based carbs.
+[0:18 - 0:20] Send this to someone eating a banana pre-workout.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] rie.
+[0:00] Baer or
+[0:00 - 0:04] FRUCTOSE Ss
+[0:01] 93333
+[0:01] OSI
+[0:01] |LUCOSE
+[0:01] workout
+[0:02 - 0:05] LIVER GLYCOGEN
+[0:03] URS)
+[0:03 - 0:04] fer:
+[0:04] EUS)
+[0:04] hich
+[0:05] FRUCTOSE ७9 GLUT
+[0:06] 1 ay
+[0:06 - 0:07] GLUCOSE
+[0:06 - 0:07] GLUT4 ® museue
+[0:07 - 0:09] EOOD)
+[0:08] fere-
+[0:08] Samet (७055 ® BLOOD
+[0:08] GLUT4 BM
+[0:08] dee
+[0:08] isponter,
+[0:08 - 0:09] CRE}
+[0:09] GHUEOSE Se
+[0:09] GLUT4 छ
+[0:09] sng
+[0:09] Support:
+[0:10] €INCLUDE'BONH
+[0:11] E BOMH
+[0:11] © inc
+[0:12] fere~
+[0:12] न ०८०
+[0:12] 1 saa
+[0:12] ing
+[0:12] transporters
+[0:13] INCLUDE 8 0॥1
+[0:14] majonity,
+[0:14 - 0:18] PRIORITIZE FAST
+[0:14 - 0:18] DIGESTING GL
+[0:15] ASI
+[0:15] OSs
+[0:15] ime
+[0:15] pre=work i.
+[0:16] FAS
+[0:16] COSERS
+[0:17] lucose-based
+[0:18] ill
+[0:18] ७७३६
+[0:18] carbs
+[0:19] hed

@@ -1,0 +1,46 @@
+# model: ggml-large-v3
+========================================================================
+[16] https://www.instagram.com/reel/DaHfbLRRY0w/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Don't get me wrong, having goals is great, but you need to stop telling people if you
+[0:03 - 0:04] want to actually achieve them.
+[0:04 - 0:08] Every time we talk about our goals, we get a hit of dopamine, and this tricks our brain
+[0:08 - 0:13] into thinking we're actually actively achieving them, which causes complacency.
+[0:13 - 0:15] You need to put your head down and get to work.
+[0:15 - 0:17] Then, let the results speak for themselves.
+[0:17 - 0:21] You can do it, and if no one believes in you, just know I believe in you.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 107? TALKING
+[0:00] Ved
+[0:00] eas
+[0:00 - 0:21] START WORKING
+[0:01 - 0:21] STOP TALKING
+[0:02] ८६८
+[0:02] ito” 4
+[0:03] ere
+[0:03] eal
+[0:04] chia
+[0:04] bal
+[0:08] ५489 2
+[0:08] thicks)
+[0:09] thinking
+[0:10] A om
+[0:10] EXOUNZANY
+[0:11] किन
+[0:11] ऐ कै
+[0:12] 2-48
+[0:13] ween
+[0:13] ency
+[0:16] a am
+[0:16] Tihen'
+[0:17] {ior ज
+[0:18] Coe
+[0:18] Nou
+[0:19] fee!
+[0:19] 2A none
+[0:21] rad

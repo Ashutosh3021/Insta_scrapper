@@ -1,0 +1,72 @@
+# model: ggml-large-v3
+========================================================================
+[62] https://www.instagram.com/reel/DYgcyEiRgAP/
+STATUS: OK
+DURATION: 0:40   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Ranking gym supplements, let's go!
+[0:02 - 0:04] F-tier, stim-free pre-workout.
+[0:04 - 0:07] You're removing the main ingredient with the most benefit, which is caffeine.
+[0:07 - 0:09] D-tier, BCAAs.
+[0:09 - 0:12] If you're eating enough protein, these have negligible effect.
+[0:12 - 0:13] C-tier, beetroot powder.
+[0:13 - 0:16] It's not trash, but for pumps, I'd rather have citrulline or glycerol.
+[0:16 - 0:18] B-tier, electrolytes.
+[0:18 - 0:21] Great if you sweat a lot, but most people lift in an air-conditioned gym
+[0:21 - 0:23] and don't do cardio-intensive movements.
+[0:23 - 0:24] A-tier, caffeine.
+[0:24 - 0:28] It significantly increases performance and would be higher,
+[0:28 - 0:30] but tolerance and dependence can creep up fast.
+[0:30 - 0:32] S-tier, omega-3 fish oils.
+[0:32 - 0:37] They're amazing for heart health, triglycerides, brain health, eye health, and inflammation support.
+[0:37 - 0:39] Send this to a friend who should supplement trend.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] त्श्छ्ः
+[0:00] cay
+[0:01] Gym Supplement
+[0:01] Tier List
+[0:01] च्ज
+[0:04] wre
+[0:04] हैं
+[0:05] ingredient
+[0:06] a am,
+[0:06] a उतर
+[0:06] ४55
+[0:06] benefit
+[0:10] चित
+[0:11] A com
+[0:11] शशि
+[0:11] neglig
+[0:13] powd
+[0:16] श्थ
+[0:17] trolyites
+[0:19] चार
+[0:19] fa ams,
+[0:20] Sih a 2
+[0:22] dio-int
+[0:24] Es 2 \
+[0:24] eatreiie )
+[0:26] form
+[0:27] Grid cm
+[0:27] » eS al
+[0:27] 3110
+[0:28] at ae
+[0:28] & ewe
+[0:29] {LAN
+[0:29] pendence
+[0:31] 992
+[0:32] 1 or
+[0:33] हुं
+[0:34] a ee
+[0:34] sa सा
+[0:36] a te.”
+[0:36] Dig
+[0:37] 55० ने
+[0:37] (20 j
+[0:38] iad
+[0:38] हनन
+[0:38] f ता |
+[0:39] Supple:

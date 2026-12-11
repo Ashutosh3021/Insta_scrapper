@@ -1,0 +1,118 @@
+# model: ggml-large-v3
+========================================================================
+[90] https://www.instagram.com/reel/DX5JFNaBCP9/
+STATUS: OK
+DURATION: 0:29   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 35 of cutting as a student, let's go.
+[0:02 - 0:04] Started the day off with cream of rice,
+[0:04 - 0:05] mangoes, and whey drip.
+[0:05 - 0:06] Devoured some sour gummies
+[0:06 - 0:08] and made the magical pre-workout shake.
+[0:08 - 0:10] The outdoor gym is finally open,
+[0:10 - 0:12] so we had to catch some vitamin D.
+[0:12 - 0:14] I swear I could never be in a bad mood
+[0:14 - 0:14] when the sun is out.
+[0:14 - 0:16] Right now, the cut's going pretty slow,
+[0:16 - 0:17] but we're gonna ramp it up.
+[0:17 - 0:18] Flash cards on the treadmill.
+[0:18 - 0:20] Refueled with chicken and rice and chickpeas.
+[0:20 - 0:22] Baked some cookies with my mom.
+[0:22 - 0:23] Devoured a fruit bowl.
+[0:23 - 0:25] Then we went to go bake, but this time with friends.
+[0:25 - 0:27] I didn't cheat on the cut.
+[0:27 - 0:28] Check back tomorrow for day 36.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] if 6 of Cuttin
+[0:01] Day 35,0F Cu
+[0:01] pas
+[0:01 - 0:02] Student Diet
+[0:02] Day domi Gu
+[0:02] ing
+[0:03] iat,
+[0:03] uti
+[0:03] Day,
+[0:03] 110 211
+[0:04] oor
+[0:04] + ae Sta
+[0:04] ae AE
+[0:04] ase
+[0:04] 322
+[0:04] Bes
+[0:04] aN TeN
+[0:05] The क#
+[0:05] = 4 Ma
+[0:05] adrip)
+[0:06] on 1९
+[0:08] eager |
+[0:09] ४2२९
+[0:09] Mee
+[0:10] ane
+[0:10] Nit
+[0:10] abs
+[0:10] COLE
+[0:10] dbo
+[0:10] 494
+[0:11] ॥ Ale
+[0:11] biol
+[0:11] BEBE all
+[0:11] Lvs & 4
+[0:11] anh
+[0:12] nae
+[0:12] dre
+[0:12] ull
+[0:12] 38888 4!
+[0:12] Bae
+[0:12] 81717
+[0:13] WIT
+[0:13] ral
+[0:13] 18९
+[0:14] गा] 7
+[0:14] GREBE al
+[0:14] Bey
+[0:14] gee
+[0:14] < किला:
+[0:14 - 0:16] 11111]
+[0:15] LALLA
+[0:15] MINT
+[0:15] Bae
+[0:15] Malt
+[0:15] ७ 8 8 8४ alli
+[0:15] eee
+[0:15] WAS
+[0:15] ithe
+[0:16] LATLALE
+[0:16] पता
+[0:16] 188)
+[0:16] ral
+[0:16] “slow;
+[0:17] 534७
+[0:18] a नह
+[0:18] ४७४ |
+[0:19] doi
+[0:19] scl
+[0:19] Saf
+[0:19] रेट
+[0:19] Tw 1 ‘Vel
+[0:19] ate
+[0:20] ach
+[0:20] chick
+[0:21] Pad
+[0:21] O57,
+[0:21] > विद —
+[0:21] cookies AS
+[0:22] CAD
+[0:22] Devouredae
+[0:22] Titi 6 | A
+[0:23] Fy i
+[0:23] है, b
+[0:25] Se rt stem,
+[0:26] ys nit
+[0:26] Pillshay
+[0:27] coal
+[0:27] Vatejalmost20)
+[0:27] Wee
+[0:28] day

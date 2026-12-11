@@ -1,0 +1,58 @@
+# model: ggml-large-v3
+========================================================================
+[36] https://www.instagram.com/reel/DZDlQ0UyxbW/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Here are five high-protein snacks that aren't protein bars.
+[0:02 - 0:04] One, Greek yogurt with berries.
+[0:04 - 0:06] Two, cottage cheese with fruit.
+[0:06 - 0:08] Three, boiled eggs.
+[0:08 - 0:10] Four, a can of tuna or salmon.
+[0:10 - 0:12] Five, edamame if you want a plant-based option.
+[0:12 - 0:14] Protein bars are fine when you're busy,
+[0:14 - 0:16] but if you rely on them and you're still hungry,
+[0:16 - 0:17] you might need more.
+[0:17 - 0:19] Remember, protein with fiber is key.
+[0:19 - 0:21] Send this to a friend who only eats protein bars.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] vee
+[0:01] snac
+[0:02] rer
+[0:02] protein
+[0:02] ss 1.
+[0:03] 1! Greek yogurt + berries
+[0:04] bern
+[0:06] Nee
+[0:07] सकल |
+[0:07] Boiled)’ )
+[0:08] सह 7
+[0:08 - 0:11] 1. Greek yogurt + berries’
+[0:08 - 0:11] 2. Cottage cheese '+ fruit
+[0:08 - 0:11] 3. Boiled eggs.
+[0:08 - 0:11] 4. Canned tuna/salmon'
+[0:10] A me,
+[0:10] wel
+[0:10 - 0:11] 9) = 5.Edamame
+[0:11] you
+[0:12] 1५८७
+[0:12] option
+[0:13] wre
+[0:13 - 0:15] Protein bars won't usually,
+[0:13 - 0:15] keep youifull
+[0:14] HAN
+[0:14] but
+[0:16] mights:
+[0:17] Protein|+ Fiber
+[0:17] PO am
+[0:18] iia
+[0:18] Wit hi
+[0:19] key,
+[0:19] Hea)
+[0:19] «33. चल
+[0:21] 0022,
+[0:21] Pro:
+[0:21] tel

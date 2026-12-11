@@ -1,0 +1,106 @@
+# model: ggml-large-v3
+========================================================================
+[120] https://www.instagram.com/reel/DXLkErpEVPB/
+STATUS: OK
+DURATION: 0:44   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 18 of cutting as a university student, let's go.
+[0:03 - 0:05] Today is the last day of classes,
+[0:05 - 0:06] which means this is the last time
+[0:06 - 0:09] I'm gonna be here at 7 a.m. eating my oats.
+[0:09 - 0:10] Look at that.
+[0:10 - 0:12] Recipe is up on the page.
+[0:12 - 0:14] Just as good every time.
+[0:14 - 0:14] Peak breakfast.
+[0:14 - 0:17] Last class finished, then we had to carve up
+[0:17 - 0:18] and have some caffeine in the car.
+[0:18 - 0:21] Had a full body lift, intra-workout carbs.
+[0:21 - 0:22] Here's me LARPing with good lighting
+[0:22 - 0:24] so I could get enough motivation
+[0:24 - 0:26] to finish off the last part of the lift.
+[0:26 - 0:27] We're starting to look juicy though.
+[0:27 - 0:29] Man, if only I learned how to pose though.
+[0:29 - 0:31] Forgot to record the treadmill flashcards.
+[0:31 - 0:34] Refueled with potatoes, asparagus, ground chicken,
+[0:34 - 0:35] and so much fruit.
+[0:35 - 0:36] Studied for my final on Friday.
+[0:36 - 0:39] Ended off the night with one of my new favorite flavors.
+[0:39 - 0:41] Fruit Loops ice cream.
+[0:41 - 0:42] Low calorie, high protein.
+[0:42 - 0:44] Check back tomorrow for day 19.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] अड्डा
+[0:00] 22208
+[0:01] (2०४
+[0:01] 24८
+[0:01] 4४६९५
+[0:01] niversity|=
+[0:02] ee ee
+[0:02] LOG)
+[0:02] ari
+[0:02] Let
+[0:03] jie
+[0:03] eRe
+[0:03] assy,
+[0:03] skinasho
+[0:05] emis
+[0:05] means
+[0:06] last
+[0:06] QS कम
+[0:07] skintoD®
+[0:07] ihere
+[0:08] Eating
+[0:08] _— SSS
+[0:09] ५४7
+[0:09] ०००७
+[0:10] that
+[0:10] 4७७०७ ff
+[0:11] Ne g
+[0:13] bes
+[0:13] stianooe |
+[0:13] very
+[0:14] atid
+[0:15] (कि. है
+[0:16] ete
+[0:16] gil
+[0:16] inished, —
+[0:17] I’ ic
+[0:19] — जूओे
+[0:19] 4 om ze}
+[0:19] Poem)
+[0:19] fully
+[0:19] wore >
+[0:20] प्र
+[0:20] = Intro”
+[0:20] awe bt डक.
+[0:21] ees
+[0:21] ~ Tee
+[0:21] sued ul
+[0:22] good
+[0:23] POR
+[0:23] Reh
+[0:23] eno
+[0:24] Some
+[0:24] finish
+[0:25] (ree)
+[0:25] part
+[0:26] starting
+[0:27] juicy
+[0:30] record
+[0:31] flash
+[0:32] + potaites;
+[0:33] कु पक
+[0:33] a@spatiag us,
+[0:37] जी री
+[0:37] a. 2a
+[0:38] ७७५४.
+[0:39] ९ करण
+[0:39] पिता ०
+[0:40] pits.
+[0:40] = ण्ण्छ B
+[0:41] lorie,
+[0:42] protein
+[0:43] MOnKOW

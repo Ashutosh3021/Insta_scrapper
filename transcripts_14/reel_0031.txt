@@ -1,0 +1,17 @@
+# model: ggml-large-v3
+========================================================================
+[31] https://www.instagram.com/reel/DZOZ-DBx0iD/
+STATUS: OK
+DURATION: 0:06   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[no speech detected - music or sound only]
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] —— your head
+[0:01] It’s allin your head
+[0:02] SAN
+[0:03] eas
+[0:04] लि in your head
+[0:05] It’s allin your head

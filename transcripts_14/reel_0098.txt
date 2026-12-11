@@ -1,0 +1,120 @@
+# model: ggml-large-v3
+========================================================================
+[98] https://www.instagram.com/reel/DXuQJBSkeuv/
+STATUS: OK
+DURATION: 0:46   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 31 of cutting as a university student, let's go.
+[0:02 - 0:05] Started the day off with hash browns and eggs,
+[0:05 - 0:06] carved up with a ton of dried mangoes.
+[0:06 - 0:08] Then we made the espresso for today's lift.
+[0:08 - 0:10] We linked up with the homie to hit some legs.
+[0:10 - 0:13] You are so welcome for this beautiful angle of my set.
+[0:13 - 0:15] Honestly, this was a really solid leg day.
+[0:15 - 0:16] I haven't had a good leg day in a while.
+[0:16 - 0:18] Popped on the treadmill to do flashcards,
+[0:18 - 0:20] came home to chicken and rice, a salad, and honeydew melon.
+[0:20 - 0:23] Pre-exam interview, I basically studied nothing
+[0:23 - 0:25] for this exam, but despite that, I'm not nervous
+[0:25 - 0:27] because I've been doing flashcards
+[0:27 - 0:28] since the beginning of the course,
+[0:28 - 0:30] so there's not much else I could do.
+[0:30 - 0:32] I'm really excited to be finally done after this.
+[0:32 - 0:34] That exam was absolute light work.
+[0:34 - 0:37] Shout out flashcards, and we're finally free.
+[0:37 - 0:41] To celebrate, we had my absolute favorite Persian dish,
+[0:41 - 0:42] gourmet sabzi with lamb.
+[0:42 - 0:44] It doesn't get much better than this.
+[0:44 - 0:46] Check back tomorrow for day 32.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] oF Cuttin
+[0:01] lanl
+[0:01] Day él of Cutting
+[0:01] nrstuden
+[0:02] 0010)
+[0:02] Let's
+[0:02] y ao:
+[0:02 - 0:04] क्र
+[0:03] Jes
+[0:03] Pes
+[0:03] ad or
+[0:04] ५ 302 3“ भ्न
+[0:04] Myre
+[0:04] ४४% bane
+[0:04] browns
+[0:05] arbed k
+[0:09] apm
+[0:09] ies
+[0:10] tts
+[0:10] 27१०५
+[0:10] LAS
+[0:11] 7 हुए
+[0:11] elcome
+[0:13] one:
+[0:14] pet
+[0:14] abe!
+[0:14] ign
+[0:15] ANE
+[0:15] had
+[0:16] 220
+[0:16] acs
+[0:18] mes
+[0:18] wed
+[0:18] Kee
+[0:18] Mal:
+[0:18] + कि gies
+[0:18] we e-%
+[0:19] ice;
+[0:21] 1 ५९, =
+[0:21] Pre-exam |
+[0:22] हॉट
+[0:24] but
+[0:25] not
+[0:26] Cause
+[0:27] ashcards
+[0:28] course
+[0:29] ce i.
+[0:29] है 1
+[0:33] ७-3 आओ
+[0:34] yest
+[0:34] 161६0
+[0:35] out
+[0:38] og. eh
+[0:38] Ste
+[0:38] Fas)
+[0:38] ae “Pap
+[0:38] vee
+[0:38] rate
+[0:38] eps
+[0:38] eft,
+[0:38] “4 ne
+[0:38] 2% wm,
+[0:39] _ ini
+[0:39] absolute
+[0:39] ica)
+[0:39] a al
+[0:40] किन
+[0:40] a है 2
+[0:40] eS गले
+[0:40] Yeh
+[0:40] Sen
+[0:40] sit
+[0:40] 51११७
+[0:40] Ryn
+[0:40] Crs
+[0:41] Was
+[0:41] Ale
+[0:41] a te
+[0:41] गाए
+[0:41] 01116
+[0:41] ९३७.
+[0:41] पा y
+[0:42] Tamb
+[0:43] aid
+[0:43] get
+[0:44] a me,
+[0:45] Yw'y ®
+[0:45] ३. 5० “2

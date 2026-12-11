@@ -1,0 +1,61 @@
+# model: ggml-large-v3
+========================================================================
+[48] https://www.instagram.com/reel/DYxCwuex0GZ/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Learning new things will make you feel dumb, but that doesn't mean you're getting worse.
+[0:03 - 0:05] That means your brain is being challenged.
+[0:05 - 0:06] The beginning will always feel awkward.
+[0:06 - 0:09] You'll ask basic questions, make mistakes, and feel behind.
+[0:09 - 0:12] But that uncomfortable feeling is where growth happens.
+[0:12 - 0:14] You're not dumb because you don't understand it yet.
+[0:14 - 0:16] You're getting smarter because you're willing to learn it.
+[0:16 - 0:18] So don't quit just because you feel confused.
+[0:18 - 0:20] Confusion is part of the process.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ana
+[0:00] GROWTH
+[0:00] 8 की
+[0:00] joe
+[0:00] i es
+[0:00] new
+[0:01] pues
+[0:01] 1661
+[0:02] 200 00
+[0:04] ing
+[0:05] mae
+[0:05] The
+[0:06] CONFUSION
+[0:06] awkward
+[0:07] basic
+[0:07 - 0:08] 00000
+[0:08] ets
+[0:08] make
+[0:09] GROW
+[0:09] behind
+[0:10] for
+[0:10] table
+[0:10 - 0:11] CONFUSION
+[0:11] 4 re:
+[0:11] किक 7 7०
+[0:12] ODN
+[0:12] happens
+[0:13] 20०0
+[0:13] becaus
+[0:13 - 0:20] GROWTH . है
+[0:14] 00020
+[0:14] yet
+[0:15] 5209२)
+[0:15] 4 Sa
+[0:16] GONE TON >
+[0:16] learn;
+[0:17] 20000
+[0:17] quit ७
+[0:18] ०0७१७
+[0:18] BROTH
+[0:19] sis
+[0:20] CONFUSION

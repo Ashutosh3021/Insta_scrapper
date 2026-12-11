@@ -1,0 +1,95 @@
+# model: ggml-large-v3
+========================================================================
+[99] https://www.instagram.com/reel/DXrd0qnkQqR/
+STATUS: OK
+DURATION: 0:29   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Recipes like this help me lose 100 pounds.
+[0:02 - 0:04] These white chocolate banana baked oats taste like dessert
+[0:04 - 0:06] and won't ruin your weight loss goals.
+[0:06 - 0:09] Ingredients, full recipe and macros are all in the caption.
+[0:09 - 0:10] This recipe is super simple
+[0:10 - 0:12] and works great with overripe bananas.
+[0:12 - 0:13] Just mix up everything and throw it in the oven
+[0:13 - 0:15] at 350 for 25 minutes.
+[0:15 - 0:17] Bake it longer if you want it more cakey
+[0:17 - 0:20] or keep it around 25 if you want that soft gooey texture.
+[0:20 - 0:22] This is an easy high protein meal
+[0:22 - 0:24] that you could eat for breakfast, lunch, dinner or dessert
+[0:24 - 0:26] and keep on track with your fat loss goals.
+[0:26 - 0:27] You gotta try this.
+[0:27 - 0:29] Save this and share with your friends because
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] cic
+[0:00] TOOIBWeigh
+[0:00] tax
+[0:00 - 0:03] » 45ig)Protein
+[0:01] Ser
+[0:01] १०९
+[0:01] ‘Pees
+[0:01] 45 gh
+[0:01] eis
+[0:01] foe
+[0:01] हैः
+[0:01 - 0:02] 100)Ib Weightloss Meals
+[0:02] ati
+[0:02] These
+[0:03] OOO
+[0:03] toss|Meals
+[0:03] banana
+[0:04] like
+[0:05] RON
+[0:05] way
+[0:05] 23.3
+[0:06] Ingredients,
+[0:07] LOR
+[0:07 - 0:09] recipe
+[0:08] ar yy
+[0:08] Fal
+[0:08] Leo
+[0:08] tes
+[0:08] २५७
+[0:10] Elite}
+[0:11] overripe
+[0:11] TYLOR.
+[0:12] mix
+[0:13] idl
+[0:14] 350
+[0:15] 4 op
+[0:15] fee
+[0:15] minutes
+[0:16] you
+[0:19] २७३०
+[0:19] और है.
+[0:19] rey
+[0:19] RS 5
+[0:19] soft
+[0:20] tle.
+[0:20] pax
+[0:20] vail
+[0:20] Gary
+[0:20] iat
+[0:20] Alig >>
+[0:20] igi
+[0:21] ort
+[0:21] iit
+[0:21] 29)Calo
+[0:21] protein
+[0:22] aor,
+[0:22] tyr
+[0:22] lacnt
+[0:22] hp. 7
+[0:22] 5290
+[0:22] Sal
+[0:22] Sey
+[0:22] seat
+[0:22] Gerth.
+[0:23] lunch
+[0:25] sige
+[0:25] track
+[0:26] pAy:
+[0:29] Vere
+[0:29] ecause

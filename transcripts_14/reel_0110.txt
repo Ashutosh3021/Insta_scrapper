@@ -1,0 +1,26 @@
+# model: ggml-large-v3
+========================================================================
+[110] https://www.instagram.com/reel/DXZqeyBEevo/
+STATUS: OK
+DURATION: 0:12   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Five, four hours, we're just getting started.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:04] Average STIEM majors.
+[0:02] a STEM majors:
+[0:02] arr
+[0:03] gen
+[0:03] Css
+[0:05] Gar | Sia} ‘
+[0:06 - 0:10] Average|STEM 118
+[0:08] बरी oe
+[0:08] fig
+[0:09] 6 रच
+[0:09] 1858
+[0:10] eis
+[0:10] whew
+[0:11] i STEM majors:
+[0:12] Average STEM majors:

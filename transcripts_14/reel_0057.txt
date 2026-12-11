@@ -1,0 +1,42 @@
+# model: ggml-large-v3
+========================================================================
+[57] https://www.instagram.com/reel/DYlkBZwx311/
+STATUS: OK
+DURATION: 0:18   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] The only fair thing about life is that it's unfair to everyone.
+[0:02 - 0:06] Everyone has their own struggles, their own setbacks, their own problems they don't talk about.
+[0:06 - 0:08] So don't waste your whole life asking, why me?
+[0:08 - 0:10] Ask, what can I do with what I have?
+[0:10 - 0:14] Because you don't control every card you're dealt, but you do control how you play them.
+[0:14 - 0:17] Life isn't fair, but don't let that stop you from reaching your goals.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] क्र
+[0:00] |७॥ 160
+[0:01] ac Se
+[0:01 - 0:04] a NeLGAIR
+[0:02] om “es
+[0:02] everyone”
+[0:04] sees
+[0:04] EEF
+[0:04] setbacks;
+[0:05] y. TLEAIR
+[0:05] problems
+[0:06] ISNELEA
+[0:06] BAZ
+[0:10] have?
+[0:11] PAZ
+[0:11] control
+[0:12] dealt
+[0:13] श्र
+[0:13] गर्ल
+[0:14] है १
+[0:14] them
+[0:15] fair,
+[0:15] IIh
+[0:16] stop
+[0:17] goals
+[0:17] ill

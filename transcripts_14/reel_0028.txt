@@ -1,0 +1,36 @@
+# model: ggml-large-v3
+========================================================================
+[28] https://www.instagram.com/reel/DZagAOqxBu7/
+STATUS: OK
+DURATION: 0:19   SPOKEN LANGUAGE: -
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[no audio track in this video]
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] जया
+[0:00] pee
+[0:00 - 0:19] STAY. KIND
+[0:01] 4 és
+[0:01] of person
+[0:02] “people? (
+[0:02] है fal
+[0:03] ngs
+[0:03] {can
+[0:06] (all
+[0:09] 222
+[0:09] 14५99
+[0:09] fini,
+[0:10] rin
+[0:11] eople
+[0:12] with
+[0:12] will
+[0:14] yourself
+[0:15] stan
+[0:15] tly
+[0:15] dain ५
+[0:16] en ergy,
+[0:17] प्र
+[0:17] fren
+[0:18] ‘you

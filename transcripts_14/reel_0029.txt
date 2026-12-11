@@ -1,0 +1,34 @@
+# model: ggml-large-v3
+========================================================================
+[29] https://www.instagram.com/reel/DZVMisOxtcz/
+STATUS: OK
+DURATION: 0:10   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] If I see a light flashing
+[0:02 - 0:05] It fills me where I'm coming home
+[0:05 - 0:10] If I see a mile away
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] जप था
+[0:00 - 0:04] sale bee
+[0:00 - 0:04] mas
+[0:00 - 0:04] पक क करी
+[0:00 - 0:04] adie
+[0:00 - 0:06] juicy,
+[0:01 - 0:03] ance bil
+[0:01 - 0:04] ores
+[0:02] lore
+[0:05] cai आओ |
+[0:05] नयी
+[0:05] Les
+[0:05] Y ses
+[0:06] area
+[0:07] cai beni
+[0:07] mat
+[0:07] call
+[0:07 - 0:09] \juicyzand/strength)
+[0:08] 11160 11110 614
+[0:08] Les
+[0:09] vee

@@ -1,0 +1,120 @@
+# model: ggml-large-v3
+========================================================================
+[30] https://www.instagram.com/reel/DZTXQXwPPZT/
+STATUS: OK
+DURATION: 0:26   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Stop getting scammed over these three gym supplements.
+[0:02 - 0:03] Number one, ashwagandha.
+[0:03 - 0:07] It gets sold as a test booster, but the benefits are small and temporary.
+[0:07 - 0:09] Fix your sleep, stress, and nutrition first.
+[0:09 - 0:10] Number two, collagen.
+[0:10 - 0:15] Great for skin and joints, but it's not a muscle-building protein like whey because it's low in leucine.
+[0:15 - 0:17] Number three, stim-free pre-workout.
+[0:17 - 0:19] Caffeine is the main performance booster.
+[0:19 - 0:23] If you train at night, get a real pump product with citrulline or glycerol.
+[0:23 - 0:25] Send this to a friend looking for the next magic supplement.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Tie
+[0:00] aie
+[0:00] Aas
+[0:01] $ 226 2
+[0:02] Magic testosterone booster ४
+[0:02] i ‘as
+[0:02] Numbe
+[0:03] Magic testosterone 42080, 4
+[0:03] Ss ge
+[0:03] Ashwa
+[0:03] gandha
+[0:04] eee
+[0:04] agi
+[0:04] sold
+[0:04 - 0:05] हज booster
+[0:04 - 0:07] Ashwagandha |
+[0:05] eee ern
+[0:05] 15 Sie
+[0:05] tary
+[0:05 - 0:06] Magic कि पी booster
+[0:06] ५1123
+[0:06] mall
+[0:07] zen
+[0:07] a ee
+[0:07] RHE S128
+[0:07] /च om
+[0:07 - 0:08] 1680 testosterone booster >
+[0:08] 15 52
+[0:08] aifiaeon
+[0:08] हित
+[0:08] Aes
+[0:08] YX fj
+[0:09] BME siz8
+[0:09] gic (707९ booster
+[0:09] firs
+[0:10] fie
+[0:10] Build 1020५
+[0:10] ल्‍ ०
+[0:10] 1४0,
+[0:10 - 0:15] Skin + joint health @
+[0:11] tell
+[0:11] 4७७७४
+[0:11] Great,
+[0:11 - 0:15] Build muscles
+[0:12] sill
+[0:12] Vie
+[0:12] 3३७
+[0:12 - 0:13] am तन-नना।
+[0:13] uilding
+[0:13] Ve i>
+[0:14] AB gm
+[0:14] ca 56 |
+[0:14] i Ie Fa
+[0:15] ili»
+[0:15] as me.
+[0:15] है. 1
+[0:15] leu
+[0:15] icine:
+[0:16] EX SHARD
+[0:16] | SIT
+[0:16] Seve
+[0:16] set ke
+[0:16] Seip ae
+[0:16] three®
+[0:17] SS a
+[0:17] 162
+[0:17] SHR
+[0:17] Mo आह
+[0:17] A Overpriced pump mix
+[0:17] ल्‍ल
+[0:17] ४४०1160
+[0:17] हैँ
+[0:18] 00218 “७ pump mix
+[0:18] [AS ee
+[0:18] Penn)
+[0:18] the
+[0:19] 4 एड pump mix
+[0:19] ee Cm,
+[0:19] ooste
+[0:19 - 0:20] mM JITO,
+[0:20] 70101
+[0:20] <sS o>
+[0:21] MOUNTS
+[0:21] mp mix
+[0:21] 7224
+[0:21] Ps pu
+[0:21] <a छा
+[0:21] / pam
+[0:22] SHR
+[0:22] 22 /2/ 025 7५101
+[0:22] SS (gm,
+[0:22] _ silly,
+[0:22] mullinge
+[0:23] See
+[0:23] \7 le
+[0:23] ou न
+[0:23] ७५०
+[0:24] will
+[0:24] for
+[0:25] agic¢:

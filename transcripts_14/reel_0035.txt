@@ -1,0 +1,71 @@
+# model: ggml-large-v3
+========================================================================
+[35] https://www.instagram.com/reel/DZEVTStRlpe/
+STATUS: OK
+DURATION: 0:24   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Your life isn't miserable, your perspective is.
+[0:02 - 0:04] You have full control over your perspective.
+[0:04 - 0:07] The same day can feel like a burden or a blessing.
+[0:07 - 0:09] The same setback can feel like a punishment
+[0:09 - 0:10] or a lesson to learn from.
+[0:10 - 0:13] I'm not saying life is all sunshine and rainbows,
+[0:13 - 0:15] but if you only focus on what's wrong,
+[0:15 - 0:17] you'll miss everything that's still good.
+[0:17 - 0:18] Change your perspective
+[0:18 - 0:20] and your life will start feeling different.
+[0:20 - 0:22] Sometimes the problem isn't your life,
+[0:22 - 0:24] it's the lens you're looking through.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] aS ४७७
+[0:00] life)
+[0:00 - 0:01] XWET SIA
+[0:00 - 0:23] CHANGE YOUR LENS
+[0:01] you
+[0:01] aad
+[0:02 - 0:05] AWET OSA
+[0:04] “या pe!
+[0:04] outed, Ss
+[0:06] Fowl
+[0:06] ल्‍ छः
+[0:06] AYSAT SIA
+[0:07] AYE DSA
+[0:08] all
+[0:08] Pam)
+[0:08] taal
+[0:08] XAT DSA
+[0:08 - 0:10] हैः
+[0:09] Ade
+[0:09] XVIITOS1A
+[0:10] A En,
+[0:11] XYSET DIA
+[0:12] and
+[0:13] =sS> a
+[0:13] XWETOSIA
+[0:14] aS ee
+[0:14] XYIET' DSA
+[0:15] ल्‍ छः
+[0:15] NT Ds
+[0:16] XYSET IIA,
+[0:17] A= am!
+[0:17] a st
+[0:17] AY OSA
+[0:18] A ae)
+[0:18] XT O51
+[0:19] a im!
+[0:19] feténtg
+[0:19] हें
+[0:19] XVET SIA
+[0:20] Peal
+[0:20] 3 ८४25,
+[0:21] Fil
+[0:21] NTT
+[0:22] ates
+[0:22] <a “SS
+[0:22] ATA
+[0:23] cil =)
+[0:23] ey खोज
+[0:23] AYT OIA

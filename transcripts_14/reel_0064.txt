@@ -1,0 +1,18 @@
+# model: ggml-large-v3
+========================================================================
+[64] https://www.instagram.com/reel/DYfNbs9R6Z3/
+STATUS: OK
+DURATION: 0:06   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:00] Let's go.
+[0:00 - 0:04] Let's go, let's go.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ions CTR
+[0:00] Sie
+[0:00] दे के है
+[0:00 - 0:05] Cutting Hack:
+[0:00 - 0:05] Get X, smoker
+[0:01] roe

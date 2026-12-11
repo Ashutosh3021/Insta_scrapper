@@ -1,0 +1,36 @@
+# model: ggml-large-v3
+========================================================================
+[77] https://www.instagram.com/reel/DYPi-lZx_nT/
+STATUS: OK
+DURATION: 0:18   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Stop sleeping on frozen fruits!
+[0:02 - 0:05] People act like frozen fruits and vegetables are less nutritious,
+[0:05 - 0:06] but that couldn't be further from the truth.
+[0:06 - 0:09] They're picked when they're fully ripe and immediately frozen
+[0:09 - 0:11] to preserve all vitamins and minerals.
+[0:11 - 0:15] They're also cheaper, pre-cut, convenient, and won't go bad after a week.
+[0:15 - 0:18] Send this to a friend that needs fruits and vegetables in their diet.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] det
+[0:01] तने
+[0:01] frozen
+[0:02 - 0:06] NOT less healthy,
+[0:03] & fem
+[0:06] hia
+[0:07] picked
+[0:07 - 0:11] Picked ripe + flashifrozen'
+[0:08] ब्लाक
+[0:08] ripe
+[0:11] minerals
+[0:12] eEzw
+[0:13] ite,
+[0:14] rine
+[0:14] bad
+[0:16] 1223
+[0:16] प्र
+[0:17] Vege
+[0:17] tables

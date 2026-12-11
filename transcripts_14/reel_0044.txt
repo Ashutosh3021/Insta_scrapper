@@ -1,0 +1,51 @@
+# model: ggml-large-v3
+========================================================================
+[44] https://www.instagram.com/reel/DY0e0Pivjea/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Green powders are a complete waste of money. Here's why.
+[0:02 - 0:08] Real vegetables have phytochemicals, which are antioxidants your body uses to fight inflammation and disease.
+[0:08 - 0:09] Processing destroys them.
+[0:09 - 0:14] You're also getting almost zero fiber, which means no gut benefits, no fullness, nothing.
+[0:14 - 0:18] I can promise you, the real vegetables and fruits are much cheaper and healthier for you.
+[0:18 - 0:21] Send this to a friend who refuses to eat vegetables.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] REEN' POWDERS
+[0:00] AREA SCAM
+[0:00 - 0:02] AGI
+[0:01] ARTE UDOINT RSE
+[0:01] \ Fae
+[0:02] i ‘nil
+[0:02] here's ‘
+[0:03] fis
+[0:04] che
+[0:05] eee
+[0:06] wre
+[0:06] sear
+[0:06] uses
+[0:06] है पे
+[0:07] fia on |
+[0:09] ae aN
+[0:10] ९ ५२ <:
+[0:10] ट्ढै
+[0:10] getting
+[0:10] 6 “हज
+[0:10 - 0:11] got
+[0:11] are
+[0:11] RES.
+[0:11] Laem
+[0:11] अम्मा
+[0:11] fiber;
+[0:12 - 0:13] tee :
+[0:12 - 0:13] ies
+[0:13] fullness;
+[0:14 - 0:18] BUY THE
+[0:14 - 0:18] REAL THING
+[0:17] cheaper | 1
+[0:18] शशि
+[0:18] you
+[0:19] who

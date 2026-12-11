@@ -1,0 +1,91 @@
+# model: ggml-large-v3
+========================================================================
+[141] https://www.instagram.com/reel/DWu2mvnEVKh/
+STATUS: OK
+DURATION: 0:40   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day seven of cutting as a university student, let's go.
+[0:02 - 0:04] Started off the morning with this massive bowl
+[0:04 - 0:06] of ground turkey and rice on some lettuce and spinach
+[0:06 - 0:08] with some ginger aljero and some grapes.
+[0:08 - 0:11] Made a double shot of espresso for today's lift.
+[0:11 - 0:13] I linked up with the homie to get some shoulders and arms.
+[0:13 - 0:15] The gym was super busy, so we both didn't wanna be there.
+[0:15 - 0:17] We tried to get it done as soon as possible.
+[0:17 - 0:19] You know we had to hit the usual cardio and flashcards.
+[0:19 - 0:21] Got back home and snacked on this boiled egg
+[0:21 - 0:23] before whipping up these beautiful oats
+[0:23 - 0:25] with some strawberries on the side.
+[0:25 - 0:26] Dialed in for a little study session.
+[0:26 - 0:28] Then I had this huge bowl of salad.
+[0:28 - 0:30] After we prepared some ninja creamies for the week,
+[0:30 - 0:32] let me know what recipes you guys wanna see.
+[0:32 - 0:34] Ending off the night with this high-protein,
+[0:34 - 0:36] low-calorie s'mores ninja creamy ice cream.
+[0:36 - 0:38] I promise the recipe's coming soon.
+[0:38 - 0:40] See you tomorrow for day eight.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] univefrst
+[0:04] Chi
+[0:04] ५4५
+[0:05] rice
+[0:05] wi 4
+[0:06] spin
+[0:06] vais
+[0:07] i ginger
+[0:08] Ate
+[0:08] we | ‘is
+[0:08] Ss Pp
+[0:09] hot
+[0:10] today's
+[0:12] shoulders
+[0:13] tye
+[0:13] Bal
+[0:13] gym
+[0:13 - 0:15] WES:
+[0:15] cry
+[0:15] want
+[0:16] 09-20४
+[0:17] “pos
+[0:17] sible
+[0:18] Peet
+[0:20] and
+[0:21] ANADA
+[0:21] Dry
+[0:23] 9, HR
+[0:26] so ee
+[0:27] 6 की
+[0:28] ree.
+[0:28] After
+[0:28] ate
+[0:29] Tai
+[0:29] Lol
+[0:29] Nin
+[0:29] Nai
+[0:29] 2 Ez |
+[0:29] ह्नि[
+[0:29 - 0:30] ROFE:
+[0:30] week.
+[0:30] ININA
+[0:30] NAL
+[0:31] recipes
+[0:32] Ending
+[0:33] sthi
+[0:34] 31189
+[0:34] low:
+[0:34 - 0:35] 5 > = 27/gProtein
+[0:34 - 0:36] 260 Calories
+[0:34 - 0:36] 1g Carbs)
+[0:35] “YgFat
+[0:35] aor Mi
+[0:36] wes
+[0:36] 400 Protein
+[0:36] aren
+[0:36] किक
+[0:36] a तक
+[0:36] Ice
+[0:37] 0०००
+[0:39] tomorno

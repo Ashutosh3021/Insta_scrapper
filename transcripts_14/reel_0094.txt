@@ -1,0 +1,67 @@
+# model: ggml-large-v3
+========================================================================
+[94] https://www.instagram.com/reel/DXzR0hFRj5f/
+STATUS: OK
+DURATION: 0:29   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 33 of cutting as a student, let's go.
+[0:02 - 0:04] Started the day off with an egg sandwich
+[0:04 - 0:05] and a bowl of fruits.
+[0:05 - 0:07] Slammed a few cookies and made some espresso
+[0:07 - 0:08] for the pre-workout.
+[0:08 - 0:10] I didn't realize until I looked at the footage
+[0:10 - 0:13] that the angle I recorded at was absolutely atrocious.
+[0:13 - 0:14] I'm sorry.
+[0:14 - 0:16] We were fully locked in for the leg day.
+[0:16 - 0:17] It was amazing.
+[0:17 - 0:19] Over 100 minutes of cardio today.
+[0:19 - 0:20] I did not devour this.
+[0:20 - 0:22] After that, we had some chicken and rice with some fruits.
+[0:22 - 0:25] For dinner, we had a massive chicken sandwich with a salad.
+[0:25 - 0:27] Ended off the night by doing some research.
+[0:27 - 0:29] Check back tomorrow for day 34.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ब्द्
+[0:00] car
+[0:00 - 0:01] Dey 38 of Cuttin
+[0:01] Student
+[0:01] ale
+[0:01] hong: '
+[0:01] ote
+[0:02] B30
+[0:02] fo fe)
+[0:04] sandwich
+[0:05] rrdg vt
+[0:06] ‘cookies हे
+[0:07] aed
+[0:07] esprésso
+[0:07] SAY
+[0:08] prs
+[0:08] श्र
+[0:10] footage
+[0:11] all
+[0:11 - 0:13] 1119 ॥
+[0:13] atijo
+[0:13] ClOUS)
+[0:14] ill
+[0:15] ite
+[0:15] Rex
+[0:16] all
+[0:16] itk
+[0:16] WES
+[0:17] Ove’
+[0:18] cardio
+[0:19] ee अंक
+[0:19] SOUR FUSION
+[0:20] Toe:
+[0:20] jA FUSION ACIDULEy
+[0:20] ime
+[0:20] ont
+[0:22] Powe ‘ft
+[0:25] die
+[0:25] lad
+[0:26] Dp व
+[0:28] tomorrow

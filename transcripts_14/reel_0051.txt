@@ -1,0 +1,70 @@
+# model: ggml-large-v3
+========================================================================
+[51] https://www.instagram.com/reel/DYsS51lvFWG/
+STATUS: OK
+DURATION: 0:28   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Your breakfast is setting you up for failure.
+[0:02 - 0:04] Here are three breakfast mistakes that keep you hungry.
+[0:04 - 0:06] One, breakfast is just coffee.
+[0:06 - 0:09] Try adding a fruit or even some protein powder into your coffee.
+[0:09 - 0:10] Trust me.
+[0:10 - 0:14] Two, no protein, which has a high thermic effect of food and will additionally keep you full.
+[0:14 - 0:18] Three, there's no fiber, which digests slower, so you'll be fuller for longer.
+[0:18 - 0:21] Fix your breakfast with protein, fiber, and a little healthy fat.
+[0:21 - 0:26] For example, Greek yogurt, berries, and chia seeds, or eggs with whole grain toast.
+[0:26 - 0:28] Send this to a friend that's hungry by 10 a.m.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] breakfast
+[0:00 - 0:01] 3 Breakfast Mistakes
+[0:00 - 0:01] ag Keeping You Hungry
+[0:01] क्क
+[0:02] ene me
+[0:02] é हैं
+[0:02] hae,
+[0:02 - 0:03] mre
+[0:04] ung)
+[0:05] eee
+[0:05] euro:
+[0:05] meme
+[0:05] / कार
+[0:05] न्ड्ड ५
+[0:05 - 0:17] 1. Coffee only,
+[0:06] mere
+[0:08] powder
+[0:09] Be ५
+[0:09] oli, =
+[0:09] iss
+[0:10] ot eal
+[0:10] were
+[0:10] 1 only
+[0:10 - 0:17] 2. No protein
+[0:11] fhe
+[0:11 - 0:12] rere
+[0:12] Sore
+[0:12] fective
+[0:13] excleli
+[0:13] tionally,
+[0:14] coe
+[0:14] lied!
+[0:14] ling
+[0:14] “Bhree:
+[0:14 - 0:15] were
+[0:14 - 0:17] 3. No fiber
+[0:15] era
+[0:15] — . 12७
+[0:15] “Miber, |
+[0:16] Ss Ba
+[0:17] as ९]
+[0:18 - 0:21] Rroteini+ Fiber + Healthy Fats
+[0:19] be J
+[0:23] ध््ड्फ
+[0:23] berries,
+[0:23 - 0:24] Gatien
+[0:24] 7 Tsceds)
+[0:25] rere
+[0:25] Quite
+[0:25 - 0:26] fis

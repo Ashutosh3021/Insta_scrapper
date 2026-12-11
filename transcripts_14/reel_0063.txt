@@ -1,0 +1,13 @@
+# model: ggml-large-v3
+========================================================================
+[63] https://www.instagram.com/reel/DYfmFmCBvRv/
+STATUS: OK
+DURATION: 0:05   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] We'll see you next time.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:04] Goal/physique
+[0:01] Pos

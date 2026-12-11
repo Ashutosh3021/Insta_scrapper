@@ -1,0 +1,114 @@
+# model: ggml-large-v3
+========================================================================
+[105] https://www.instagram.com/reel/DXk3Nn_kdMY/
+STATUS: OK
+DURATION: 0:55   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Stop scrolling if you're tired, sleeping badly, and always stressed.
+[0:03 - 0:05] This might be the supplement you actually need.
+[0:05 - 0:09] Magnesium might be the most underrated supplement for sleep, recovery, and overall health.
+[0:09 - 0:14] It helps with muscle function, nerve function, energy production, blood sugar control, blood pressure,
+[0:14 - 0:17] and it can also help you relax and sleep better.
+[0:17 - 0:20] And a lot of people don't get enough magnesium from food.
+[0:20 - 0:24] Why? Because the best magnesium foods aren't the foods most people eat enough of.
+[0:24 - 0:33] The most magnesium-dense foods are pumpkin seeds, chia seeds, almonds, cashews, spinach, black beans, edamame, whole grains, and dark chocolate.
+[0:33 - 0:36] So if you barely eat those foods, a supplement could make sense.
+[0:36 - 0:39] Best form of magnesium supplement to take is magnesium glycinate.
+[0:39 - 0:43] It's one of the better absorbed forms and usually easier on your stomach than magnesium oxide.
+[0:43 - 0:47] For sleep, take it at night around 30 to 60 minutes before bed.
+[0:47 - 0:50] A good starting dose is around 200 milligrams of elemental magnesium.
+[0:50 - 0:53] So if your sleep, recovery, or diet is off,
+[0:53 - 0:55] Magnesium is one of the first supplements worth looking at.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] scrolling
+[0:01 - 0:04] XYSET OSA
+[0:02] en om
+[0:02] XYSAT SIA
+[0:03] Aaa) एम]
+[0:03] an ८
+[0:05] oe nesium
+[0:05 - 0:09] Magnesium = Underrated
+[0:06] 4 ‘DSA
+[0:07] supplement
+[0:07 - 0:09] XYSET SIA
+[0:09] ealth
+[0:13] a> HA,
+[0:13] hod
+[0:13] hye
+[0:14] i पूएह०..
+[0:14] “blood
+[0:14] XYSIET SIA
+[0:15] Fao een scar te oO
+[0:15] XVSETOSIA
+[0:16] ‘cal
+[0:16] XRT OSA
+[0:17] आक्रा>/
+[0:17 - 0:19] Most diets are low
+[0:17 - 0:19] in magnesium
+[0:18] <asy
+[0:19 - 0:20] SET OSA
+[0:21 - 0:23] Hard to get magnesium
+[0:21 - 0:23] from your diet
+[0:22] tial
+[0:22] XYETOAA
+[0:23] jeople
+[0:23 - 0:28] XYSET SIA
+[0:24] की ताल
+[0:25] Ss Fy
+[0:26] XWET OSA
+[0:27] १६2
+[0:27] seeds
+[0:29] aie
+[0:29] EA A
+[0:33] Lew
+[0:33 - 0:34] XWSET OSA
+[0:33 - 0:35] Foods first
+[0:33 - 0:35] Supplement if needed
+[0:34] \ ert
+[0:34] ‘those
+[0:35] sup
+[0:35] lement
+[0:35] XYSATOSIA
+[0:36] 541५
+[0:36] Sen
+[0:36 - 0:39] Best pick: Magnesium Glycinate
+[0:38] a \ itm’
+[0:38] आफ्राऊझ/
+[0:39] Sige
+[0:39] ate
+[0:39 - 0:41] XYSET OSA
+[0:40] ees ५
+[0:40] Z ब्याह
+[0:40 - 0:43] gentle on stomach
+[0:41 - 0:43] Better absorbediand
+[0:42] Who}
+[0:42] YYSETDSIA
+[0:43] ब्: ७
+[0:43] YYIST OSA
+[0:44] YVSTIT OSTA
+[0:44 - 0:46] Take 30-60)min
+[0:44 - 0:46] before bed
+[0:45] Take 30-60 wa
+[0:45] a) lms
+[0:45] ghit
+[0:45] yyoaT OTA.
+[0:46] a lim
+[0:46] Pim
+[0:47] mt) tame!
+[0:47 - 0:50] Start with ~200 mg
+[0:48] Nee
+[0:48] dose
+[0:49] ams
+[0:49] mil है
+[0:49] XWET OA
+[0:50] किक
+[0:50 - 0:55] XYSAT OSA
+[0:51 - 0:53] XYSET SIA
+[0:51 - 0:55] A'supplement actually
+[0:51 - 0:55] worth your money
+[0:52] D> as
+[0:53] uy <j =f
+[0:54] naa

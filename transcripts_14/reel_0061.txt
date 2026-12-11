@@ -1,0 +1,44 @@
+# model: ggml-large-v3
+========================================================================
+[61] https://www.instagram.com/reel/DYhjXqgxBwc/
+STATUS: OK
+DURATION: 0:20   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] Go get some sunlight today.
+[0:01 - 0:03] Seriously, step outside for five minutes.
+[0:03 - 0:06] Let your brain remember it's not supposed to be living under a screen all day.
+[0:06 - 0:08] You don't need to fix your whole life in one afternoon.
+[0:08 - 0:13] Sometimes you just need some fresh air, sunlight, and a moment where you're not staring at a screen.
+[0:13 - 0:15] Your mood can change when your environment changes.
+[0:15 - 0:19] So before you overthink your entire life, go outside.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] lay
+[0:02] outside
+[0:04] it's
+[0:05] 5५22)
+[0:05] ing
+[0:05] ane
+[0:07] ales
+[0:07] » fix
+[0:08] हक जी
+[0:08] — se, One
+[0:09] oimetimas =
+[0:10] __fresh
+[0:10] 7 है
+[0:11] = sunlight, &-
+[0:12] not
+[0:12] क्री |
+[0:13] screen
+[0:14] PUL
+[0:14] ite change —t
+[0:15] 1 €हए
+[0:15] environment
+[0:16] efore
+[0:17] pos
+[0:17] entire
+[0:18] life
+[0:19] igs)
+[0:19] first

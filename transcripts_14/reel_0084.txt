@@ -1,0 +1,50 @@
+# model: ggml-large-v3
+========================================================================
+[84] https://www.instagram.com/reel/DYCrjFERRj-/
+STATUS: OK
+DURATION: 0:31   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Top 5 foods to get sexy and shredded for the summer.
+[0:02 - 0:04] Number 5, watermelon and berries.
+[0:04 - 0:07] Stupid amounts of volume for next to no calories.
+[0:07 - 0:08] Number 4, oats.
+[0:08 - 0:11] You can make them into a dessert or have them as a savory meal.
+[0:11 - 0:14] Number 3, giant salads with low-calorie dressing.
+[0:14 - 0:16] If you find a good dressing, it's game over.
+[0:16 - 0:18] Number 2, any kind of potatoes in the air fryer.
+[0:18 - 0:21] This duo is on par with Miami Braun and Wade.
+[0:21 - 0:24] Number 1, my goat, the ninja creamy.
+[0:24 - 0:28] And if you don't have one, just make a yogurt bowl, add some berries and cinnamon.
+[0:28 - 0:28] Thank me later.
+[0:28 - 0:31] Send this to a friend who desperately needs to cut.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:02] Top 5 Cutting Foods
+[0:01] त्र्छ्छःः
+[0:01] jer
+[0:01] bands
+[0:02] summer -
+[0:03 - 0:28] है, Watermelon + berries
+[0:04] tara
+[0:05] हैं |
+[0:08 - 0:28] 4. Oats
+[0:12] Sheuisy
+[0:12 - 0:28] 3. Salad + low-cal dressing
+[0:13] low=ca
+[0:13] lor
+[0:15] res
+[0:15] dre
+[0:15] 'SSIN
+[0:16] \ pert
+[0:16 - 0:28] 2. Potatoes
+[0:17] हाल
+[0:18] राह
+[0:18] हैं
+[0:20] \prt
+[0:20] par
+[0:22] ka 8.
+[0:22 - 0:28] 1. Ninja Creami/yogurt bow!
+[0:27] हैं
+[0:28] Sez

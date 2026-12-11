@@ -1,0 +1,26 @@
+# model: ggml-large-v3
+========================================================================
+[7] https://www.instagram.com/reel/DaeiBiqxVtS/
+STATUS: OK
+DURATION: 0:05   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] I'll see you next time.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] TiGHN
+[0:01] Yes
+[0:01] SAT RTT rae
+[0:02] Se ee aad
+[0:02] GARDIO,HACK:; ="
+[0:02] खा TTD
+[0:02] a0 9611
+[0:02 - 0:03] WATCH'WORLD'CUP
+[0:03] ge tae eat २०३१
+[0:03] Te AT
+[0:03] 30 9675 |
+[0:03] 399४:
+[0:03] pen)
+[0:04] मत पिन
+[0:04] 110६0

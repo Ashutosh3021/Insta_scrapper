@@ -1,0 +1,16 @@
+# model: ggml-large-v3
+========================================================================
+[4] https://www.instagram.com/reel/Dal8o8dxZAq/
+STATUS: OK
+DURATION: 0:06   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] I want to be where you are.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 4 KE
+[0:00] Pet
+[0:01] ३३६४
+[0:02] ba ae
+[0:06] Balance

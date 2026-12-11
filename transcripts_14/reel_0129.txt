@@ -1,0 +1,92 @@
+# model: ggml-large-v3
+========================================================================
+[129] https://www.instagram.com/reel/DXAmPrVEgUc/
+STATUS: OK
+DURATION: 0:47   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 14 of cutting as a university student, let's go.
+[0:03 - 0:05] Pulled up to the parking lot at 7 a.m. to eat some oats.
+[0:05 - 0:07] Best part of the day, oats.
+[0:07 - 0:09] I wish y'all could experience this with me.
+[0:09 - 0:12] After the 8 a.m., I locked in on a crazy amount of studying.
+[0:12 - 0:15] I had a lift later with bro, so I had to make sure I got my work done.
+[0:15 - 0:18] Here's me carving up so I don't get absolutely mobbed.
+[0:18 - 0:19] A little more caffeine.
+[0:19 - 0:21] Homie's preparing for his first bodybuilding show,
+[0:21 - 0:23] and I get to see the hard work he's putting in,
+[0:23 - 0:25] so it really does inspire me to push harder.
+[0:25 - 0:26] Shout out to bro for letting me try the pre.
+[0:26 - 0:28] Average STEM student physique.
+[0:28 - 0:29] This is our second month of training.
+[0:29 - 0:31] I had some leftover shrimp and rice.
+[0:31 - 0:33] Man, I was on campus all day today.
+[0:33 - 0:35] At this point, I had one more class to go.
+[0:35 - 0:36] Now we are heading back to the car.
+[0:36 - 0:38] We made sure to eat good today.
+[0:38 - 0:41] We had some burgers, fries, guac, and all the toppings.
+[0:41 - 0:44] I called this a refeed so I could feel better about myself.
+[0:44 - 0:45] Final study sesh.
+[0:45 - 0:47] Check back tomorrow for day 15.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] है (a
+[0:01] Cutting
+[0:02] Chest
+[0:02] Let's)
+[0:04] nt og
+[0:04] क्या
+[0:05] some
+[0:06] ant 4
+[0:07] ६४३०
+[0:08] 3 हर
+[0:08] could
+[0:08] Bn we
+[0:09] with
+[0:12] stud
+[0:12] ING
+[0:13] lift
+[0:15] fmisPie
+[0:15] की | चर:
+[0:16] Ganbi
+[0:16] ae स्थ्
+[0:16] col
+[0:17] a Zan
+[0:17] get
+[0:17] 3. शक आ
+[0:18] “ mogged
+[0:19] “caffeine
+[0:20] mri‘
+[0:20] for
+[0:20 - 0:22] XYSET DIA,
+[0:21] “EL show
+[0:22] Pree
+[0:22] SL hard
+[0:22] oe 3
+[0:23] Lav
+[0:23] ee Se
+[0:24] (oll
+[0:24] inspire
+[0:24] ica
+[0:25] yen
+[0:26] the
+[0:27] ely
+[0:27] x STEM
+[0:29] pel fies
+[0:31] pret
+[0:31] PAY
+[0:31] द्रव
+[0:31] कि जे
+[0:31] SoBe
+[0:31] Fic
+[0:32] nid
+[0:32] campus
+[0:32] ४ / Ne
+[0:33] ies
+[0:33] today;
+[0:34] had)
+[0:36] ह | छः
+[0:39] के -आ
+[0:39] — के अं
+[0:43] का 2

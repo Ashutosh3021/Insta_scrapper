@@ -1,0 +1,50 @@
+# model: ggml-large-v3
+========================================================================
+[83] https://www.instagram.com/reel/DYDNFihyZns/
+STATUS: OK
+DURATION: 0:30   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] Your coffee timing is trash.
+[0:01 - 0:03] If you chug coffee the second you wake up,
+[0:03 - 0:07] you're stacking caffeine on top of your natural morning cortisol spike.
+[0:07 - 0:08] Wait at least 90 minutes,
+[0:08 - 0:11] then use caffeine when your focus actually starts dipping.
+[0:11 - 0:15] For studying or lifting, have it 30 to 60 minutes before your session.
+[0:15 - 0:19] Also, stop intaking caffeine at least 8 hours before bed.
+[0:19 - 0:21] Caffeine has a half-life of 6 hours,
+[0:21 - 0:25] so your late afternoon coffee can still be in your system and hinder your deep sleep.
+[0:25 - 0:27] Caffeine is a tool. Stop abusing it.
+[0:27 - 0:30] Send this to a friend who drinks coffee at the worst time possible.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] one ee
+[0:00] (wy ae
+[0:00] COL
+[0:02] wre
+[0:02] ०16६८
+[0:03] WELG
+[0:04] tac
+[0:05] Beet
+[0:05] करा
+[0:06] RE ee
+[0:07] Wait
+[0:09] use
+[0:10] focus
+[0:14] bad |
+[0:16] 5 मं
+[0:16] ६59
+[0:18] हैं
+[0:20] RRs isa
+[0:20 - 0:22] ein
+[0:21] your
+[0:22] eine Hallie (-6 hours)
+[0:22] coffee, }
+[0:23] \ eee
+[0:23] (७४-५० (-6 hours)
+[0:23] हि a
+[0:23] system :
+[0:24] f(-6 hours
+[0:25] मरी
+[0:26] Stop

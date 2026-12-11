@@ -1,0 +1,72 @@
+# model: ggml-large-v3
+========================================================================
+[147] https://www.instagram.com/reel/DWheZ-zkrfV/
+STATUS: OK
+DURATION: 0:33   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] Day two of cutting as a university student. Let's get into it. For breakfast, we had some egg whites
+[0:05 - 0:11] with salt, pepper, and Italian seasoning topped with some salsa. I enjoyed that with some cheese,
+[0:11 - 0:17] fruits, and bread. We then reviewed some notes and made new flashcards. After we meal prepped
+[0:17 - 0:21] some ground turkey and rice, then divided that up for the rest of the week. Did an hour of cardio
+[0:21 - 0:26] to review my flashcards. We fueled with potatoes, chicken, grapes, salad, and a ginger ale zero.
+[0:26 - 0:30] Reviewed even more notes, but this time for another class. Ending off the night
+[0:30 - 0:33] with a mango orange creamsicle ice cream. Check back in tomorrow.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] Cut
+[0:01] ting
+[0:02] Student
+[0:03] Into
+[0:04] = कि हे
+[0:05] SP wiiges *
+[0:06] SAD exper. ‘
+[0:07] - सरकार: \
+[0:07] =e beasening W
+[0:07] & a me |
+[0:07] me है वह. 171
+[0:08] at with
+[0:08] wit
+[0:09] salsa
+[0:13] एज eR
+[0:14] tes
+[0:15] = flash
+[0:15] eee
+[0:15] oS >म4
+[0:16] "बैक;
+[0:16] herb Val
+[0:17] ground
+[0:19] tise
+[0:19] > न 2 आह
+[0:19] athes
+[0:21] halt
+[0:21] review
+[0:22] oy 217
+[0:22] Ot 9;
+[0:23] (potatoes,
+[0:24] ०: आह
+[0:24] grapes
+[0:25] Fs ire ‘Gr
+[0:25] apy
+[0:25] ७३०९४. _o.
+[0:26] Pact
+[0:26] ape
+[0:26] Zer Vien
+[0:27] ver
+[0:28] tinea
+[0:29] Coy!
+[0:29] हारा <>
+[0:30] moe 28
+[0:30] its, Sr
+[0:30] So Sw
+[0:30] 3००0५
+[0:30] ves
+[0:30] 1 wg |
+[0:30] Ret
+[0:31] creamsicle,
+[0:32] Pallh,
+[0:32] ५ 25७ है;
+[0:33] tomorrow.
+[0:33] oh, wi
+[0:33] mates

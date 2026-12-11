@@ -1,0 +1,49 @@
+# model: ggml-large-v3
+========================================================================
+[69] https://www.instagram.com/reel/DYYqDqJRIof/
+STATUS: OK
+DURATION: 0:32   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Don't count the days, make the days count.
+[0:02 - 0:04] You see, the time will pass either way.
+[0:04 - 0:06] And you could spend every day waiting for the perfect moment,
+[0:06 - 0:10] waiting for that motivation, waiting for life to finally feel easier.
+[0:10 - 0:13] Or you could take the day in front of you and actually do something with it.
+[0:13 - 0:15] It doesn't have to be anything crazy.
+[0:15 - 0:19] You could go for a walk, study for 30 minutes, call someone you love,
+[0:19 - 0:23] but just do one thing today that your future self will appreciate.
+[0:23 - 0:26] Because one day, you're going to look back and realize
+[0:26 - 0:29] your life wasn't built in years, it was built in days.
+[0:29 - 0:32] So stop just counting them and make today count.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] count
+[0:01 - 0:03] i ood
+[0:02] ys) is
+[0:03] pass
+[0:04] amy ou
+[0:05] waiting
+[0:06] bax:
+[0:06] moment
+[0:07] हैँ
+[0:07] motivati
+[0:08] _" waiting
+[0:12] and
+[0:13] er something
+[0:15] साख
+[0:15] crazy
+[0:16] 107
+[0:16] Pies
+[0:17] study
+[0:18] minutes,
+[0:19] love,
+[0:21] today
+[0:22] future
+[0:23] appreciate
+[0:24] day’
+[0:25] back
+[0:30] just
+[0:31] make
+[0:32] hall

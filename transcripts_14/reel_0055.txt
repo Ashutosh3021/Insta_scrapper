@@ -1,0 +1,64 @@
+# model: ggml-large-v3
+========================================================================
+[55] https://www.instagram.com/reel/DYnP1KaSFaK/
+STATUS: OK
+DURATION: 0:19   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] Stop blaming your discipline.
+[0:01 - 0:03] Here are three reasons you need more carbs, not caffeine.
+[0:03 - 0:06] One, you get brain fog halfway through the day.
+[0:06 - 0:08] Two, your workouts feel weak even with caffeine.
+[0:08 - 0:11] Three, you crave everything at night because you under-feel during the day.
+[0:11 - 0:13] You don't need to abuse caffeine.
+[0:13 - 0:17] Instead, try adding good carbs like oats, fruits, rice, potatoes, or sourdough.
+[0:17 - 0:19] Send this to a friend who thinks coffee is a meal.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ७ हैलो,
+[0:00] nF भर
+[0:00] blaming
+[0:00 - 0:03] YOU NEED MORE CARBS:
+[0:00 - 0:03] NOT CAFFEINE
+[0:01] i mS
+[0:01] FZ =a णत
+[0:02] a Bs
+[0:02] need
+[0:03] a ae!
+[0:04 - 0:11] 1. Brain fog
+[0:05] f fa
+[0:06] sie
+[0:06 - 0:11] 2. Weak workouts
+[0:07] feel
+[0:08] a li
+[0:08] Bee
+[0:08] caffeine
+[0:09] Aa am
+[0:09] crave
+[0:09] fe f
+[0:09 - 0:11] 3! Night cravings
+[0:10] aa Cl
+[0:10] oh ५
+[0:10] becau
+[0:11] duri
+[0:11] नशे
+[0:12] iv tm
+[0:12] aS sf
+[0:12] eed
+[0:12 - 0:17] Add\canbs'to
+[0:12 - 0:17] your'diet
+[0:13] AN tam!
+[0:13] #2 ०५५
+[0:13] (० ead
+[0:14] all जा हे
+[0:14] Leo
+[0:14] ‘anbs
+[0:15] a अदा
+[0:15] श्र ५
+[0:15] oat
+[0:16] tatoes:
+[0:18] aa i’
+[0:19] ES Cm
+[0:19] f tod, \
+[0:19] meal

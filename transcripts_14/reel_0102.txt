@@ -1,0 +1,62 @@
+# model: ggml-large-v3
+========================================================================
+[102] https://www.instagram.com/reel/DXn5_4KkTjP/
+STATUS: OK
+DURATION: 0:43   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 29 of cutting as a university student, let's go!
+[0:03 - 0:06] Starting the day off right with oats, grapes, and honeydew melon.
+[0:06 - 0:08] After studying, we had chicken and rice with a salad.
+[0:08 - 0:11] Pre-exam interview, I studied plenty this morning.
+[0:11 - 0:15] I only needed 50% on this exam to get an A in the course, so we should be set.
+[0:15 - 0:17] That final was some absolute BS.
+[0:17 - 0:18] I mean, we probably still dropped the A in the course,
+[0:18 - 0:22] but every single multiple choice question was a multi-select.
+[0:22 - 0:23] It was absolutely terrible.
+[0:23 - 0:25] After, we had a fruit bowl and some Persian-style yogurt.
+[0:25 - 0:26] Delicious!
+[0:26 - 0:29] I just ate way too much food, and I'm not gonna drive to the gym in this weather,
+[0:29 - 0:32] so what I'm gonna do instead is I'm gonna pace around my room,
+[0:32 - 0:35] kind of go up and down the stairs, do some flashcards at the same time.
+[0:35 - 0:39] This way, I can get my studying done, and I can maintain insulin sensitivity.
+[0:39 - 0:41] Ending off with a solid olivia sandwich.
+[0:41 - 0:43] Check back tomorrow for day 30.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] Day 20a
+[0:01] UnistudentDiets
+[0:01] |४९॥5७५
+[0:02] CEE
+[0:02] Fy Let
+[0:05] and
+[0:05] a on
+[0:06] Oey
+[0:06] PRY
+[0:06] @After
+[0:06] Ces
+[0:06] Kas
+[0:06] ati?
+[0:07] ins
+[0:07] fc] chickert
+[0:08] GPs am
+[0:08] = salad
+[0:08] Be oy
+[0:10] plenty
+[0:11] need
+[0:13] L 43४०
+[0:13] ४ 1-०७
+[0:15] Wve
+[0:16] absolute
+[0:17] obab!
+[0:18] the
+[0:20] multiple
+[0:22] solutely
+[0:23] Ra a
+[0:24] & २68
+[0:24] jand
+[0:27] ivy
+[0:28] aie
+[0:28] drive
+[0:30] tead

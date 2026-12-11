@@ -1,0 +1,68 @@
+# model: ggml-large-v3
+========================================================================
+[100] https://www.instagram.com/reel/DXqR_Aqkc5E/
+STATUS: OK
+DURATION: 0:29   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 30 of cutting as university student, let's go.
+[0:02 - 0:04] Started off with chicken and rice,
+[0:04 - 0:05] honeydew melon, and grapes.
+[0:05 - 0:08] Got straight to studying for my last final exam.
+[0:08 - 0:10] We carved up, also known as stuffing my face
+[0:10 - 0:11] with cookies and cake.
+[0:11 - 0:14] Then we made the pre-workout concoction for the lift today.
+[0:14 - 0:16] I'm sorry to say, but the day 30 glute spread
+[0:16 - 0:19] was all propaganda, it's not happening.
+[0:19 - 0:20] Did the usual flashcards on the treadmill.
+[0:20 - 0:23] Refueled with sweet potato, chicken, and a fruit bowl.
+[0:23 - 0:25] For dinner, we had tuna and rice with a salad.
+[0:25 - 0:27] Some studying to end off the night.
+[0:27 - 0:29] Check back tomorrow for day 31.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] _ Days
+[0:00] Olof Cuttin
+[0:01] coe
+[0:01] versity,
+[0:01 - 0:02] Day 30)
+[0:02] Uni Studen
+[0:02] go!lz
+[0:03] रे 2
+[0:03] ख्ष्ड
+[0:04] honeydew
+[0:05] Tapes
+[0:05] 7 pare
+[0:06] studying = के
+[0:07] last
+[0:08] carbed
+[0:10] face
+[0:12] sai
+[0:12] a ON
+[0:14] ' 1 I'm
+[0:15] A ae
+[0:16] _ ३ fo
+[0:16] “है आए
+[0:16] glu
+[0:17] YEA
+[0:17] propaganda
+[0:19] [21200
+[0:19] sua
+[0:20] ou हक
+[0:20] ॥ 468m
+[0:20] Sou
+[0:20] treadmill
+[0:21] a ad
+[0:23] same
+[0:23] oy SS
+[0:23] pea
+[0:23] Tay
+[0:23] For
+[0:24] tuna
+[0:25] pet २२
+[0:25] bans / 9 salad
+[0:26] fac
+[0:26] SS we
+[0:28] ail 4
+[0:28] Weep

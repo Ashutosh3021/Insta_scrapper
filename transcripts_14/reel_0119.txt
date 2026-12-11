@@ -1,0 +1,86 @@
+# model: ggml-large-v3
+========================================================================
+[119] https://www.instagram.com/reel/DXOC0MukRAw/
+STATUS: OK
+DURATION: 0:30   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 19 of cutting as a university student, let's go.
+[0:02 - 0:05] Started off the day by recording my oats recipe
+[0:05 - 0:06] that I posted yesterday.
+[0:06 - 0:07] Delicious.
+[0:07 - 0:09] I'm not gonna lie, today just felt like a filler episode.
+[0:09 - 0:11] I was just eating and studying all day.
+[0:11 - 0:13] You gotta fuel the body to fuel the mind.
+[0:13 - 0:15] I went into my first study session of the day,
+[0:15 - 0:16] I forgot to record.
+[0:16 - 0:18] Oh my, I ate a lot of fruit today.
+[0:18 - 0:20] Look at all the greens, holy.
+[0:20 - 0:21] Go get that fiber.
+[0:21 - 0:22] Flashcards on the treadmill.
+[0:22 - 0:25] Refueled with some fish, some salad,
+[0:25 - 0:27] and some rice on the side.
+[0:27 - 0:28] Last study sesh of the day.
+[0:28 - 0:30] Check back tomorrow for day 20.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Cuttin
+[0:00] १ चल
+[0:00] ann stat
+[0:01] 10110]
+[0:01] Day 10.
+[0:01] डा जा
+[0:02] 000
+[0:02] GEN)
+[0:02] ~ i Pie
+[0:02] Wise
+[0:03] अमन
+[0:03] शशि: ००० अाकाबाद
+[0:04] ieee
+[0:05] Recipe posted)
+[0:05] mg yr
+[0:06] posted ७]
+[0:06] wee
+[0:06] नं छत
+[0:06] ९३६०५.
+[0:07] hte ©
+[0:08] just
+[0:09] episode
+[0:10] Moi ks
+[0:11] . फ्कता
+[0:11] cud Chika Breestene
+[0:11] rani ali i
+[0:12] iF | body,
+[0:13] ind
+[0:14] ‘OOKIC)
+[0:16] aan
+[0:16] [ete स.
+[0:16] oy Bs
+[0:16] recor
+[0:18] ieee
+[0:18] हैः
+[0:19] ४ १0 ७७ आ f
+[0:19] a Bel
+[0:19] pid
+[0:19] 200५
+[0:19] पल ि
+[0:19] els
+[0:19] Golden Kiwis
+[0:19] OP ८
+[0:19] gar
+[0:19] ithe
+[0:20] Holy
+[0:21] oOo
+[0:22] Teena”
+[0:23] Whee: 2s,
+[0:23] Pas:
+[0:23] met:
+[0:23] pes
+[0:23] Ta. के
+[0:23] Fanta
+[0:24] हैः
+[0:24] Sms
+[0:25] Salad
+[0:26] ome
+[0:29] fi hl

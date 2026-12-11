@@ -1,0 +1,42 @@
+# model: ggml-large-v3
+========================================================================
+[1] https://www.instagram.com/reel/DauFD7nRfWb/
+STATUS: OK
+DURATION: 0:18   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] the ac is killing your gains let me explain if you're driving to the gym and it's a sunny day
+[0:04 - 0:09] let it be sunny enjoy that heat pull up to the gym with a light sweat going this will
+[0:09 - 0:13] make you feel better your joints will thank you and you'll have a little bit more explosive power
+[0:13 - 0:17] because your muscle tissue is already warm trust me try this out let me know how it goes
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] pore
+[0:01] y ४9107 USING AC
+[0:01] ai डिक...
+[0:01] yyoury
+[0:02] ४०८:
+[0:02] as i
+[0:02] STOP.USING AC
+[0:04] 2et
+[0:05] au J
+[0:07] ser
+[0:07] 8008 \\
+[0:08] है 07 USING AC
+[0:09] as om,
+[0:09 - 0:17] 7 ,STOP.USING AC
+[0:11] a an’
+[0:11] yous
+[0:12] ae aim
+[0:13] a ia
+[0:13] OWN
+[0:13] है 9
+[0:14] राज
+[0:14 - 0:16] 4g USING AC)
+[0:15] warm’
+[0:15] ved
+[0:15] r ae
+[0:16] at शक
+[0:17] aa सिम.
+[0:17] | 11160 ~

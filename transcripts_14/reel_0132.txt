@@ -1,0 +1,120 @@
+# model: ggml-large-v3
+========================================================================
+[132] https://www.instagram.com/reel/DW9F3DJEY_g/
+STATUS: OK
+DURATION: 0:41   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Not all fiber does the same thing. Soluble and insoluble fiber are different, and you need both.
+[0:04 - 0:09] Soluble fiber mixes with water and forms a gel. It helps slow digestion, supports steadier blood
+[0:09 - 0:14] sugar, and helps lower cholesterol. Insoluble fiber does not dissolve in water. It adds bulk
+[0:14 - 0:18] to your stool and helps keep digestion regular. So think of it like this. Soluble fiber helps
+[0:18 - 0:23] slow things down. Insoluble fiber helps move things through. Good soluble fiber foods are oats,
+[0:23 - 0:28] beans, chia seeds, apples, and berries. Good insoluble fiber foods are whole grains, bran,
+[0:28 - 0:32] nuts, seeds, and many vegetables. Most whole plant foods give you a mix of both,
+[0:32 - 0:37] so you don't obsess over separating them. Just eat more fruits, vegetables, beans,
+[0:37 - 0:41] and whole grains. Pro tip, increase fiber slowly with enough water or your stomach will hate you.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ges
+[0:00] oC सम
+[0:00 - 0:04] Notall fibermis the same
+[0:01] a eS
+[0:01] हैं
+[0:02] Notiall 1 6719 the same
+[0:02] a> ee
+[0:02] = insoluble
+[0:04] both
+[0:05] aw ims
+[0:05] 067
+[0:05 - 0:07] Soluble 5 16|
+[0:05 - 0:10] Slower digestion
+[0:05 - 0:10] Blood'sugar support
+[0:05 - 0:10] Cholesterol support
+[0:06] ७|0॥87 016910॥
+[0:06] 8|॥0008089"8७0000
+[0:06] a pe
+[0:06] ad as
+[0:06] "10115
+[0:06] tad
+[0:07] helps
+[0:08] a am
+[0:08] | «जी 1
+[0:08] supports
+[0:08 - 0:10] Soluble ='gel
+[0:09] gar,
+[0:10] oT A
+[0:11] aw pe
+[0:11] (174
+[0:11 - 0:15] Insoluble = bulk
+[0:11 - 0:15] Addsibulk
+[0:11 - 0:15] Helps regularity,
+[0:12] a) igs
+[0:12] SF <a
+[0:12] dissolve
+[0:12] toh
+[0:13] lise
+[0:13] Raa
+[0:14] stool
+[0:15] a im’
+[0:15] digestion
+[0:16] hink
+[0:16] taf
+[0:16 - 0:21] j Soluble =‘slows down
+[0:16 - 0:21] Insoluble = moves through
+[0:17] \soluble
+[0:17] TTI
+[0:18] \ helps
+[0:19] “७ ms
+[0:19] \down,
+[0:21] ugh
+[0:22] “० pe
+[0:22] 4 257
+[0:22 - 0:25] 7 Soluble: oats, beans, chialseeds,
+[0:22 - 0:25] apples, berries
+[0:23] a wi
+[0:24] ae pe
+[0:25] ‘and
+[0:26] gle sm’
+[0:26] solubl
+[0:26 - 0:30] 7 Insoluble: whole grains, bran,
+[0:26 - 0:30] nuts, seeds, veggies
+[0:27] 439 PS
+[0:27] foods
+[0:28] ७ pe
+[0:28] bran
+[0:29] “७ ins
+[0:29] RES,
+[0:29] UtS
+[0:29] श्र
+[0:30] “3 ew
+[0:30] vegetal
+[0:30] eta
+[0:30] bles
+[0:30] TIN
+[0:31] jplant
+[0:31 - 0:37] YOU NEED|BOTH
+[0:32] — ifm!
+[0:32] yor OA
+[0:33] aa om
+[0:33] bios
+[0:33] yen
+[0:33] l/h A
+[0:34] Paating
+[0:34] Bae,
+[0:35] 244
+[0:35] YOU |561 80॥॥
+[0:35] eat
+[0:35] tal
+[0:36] Asta
+[0:37] mal 9
+[0:38] 2८९
+[0:38] ७ mS
+[0:38] १४१
+[0:38 - 0:41] 7 Gojslow +dninkwater
+[0:39] fie
+[0:40] water
+[0:41] Wy 8
+[0:41] you
+[0:41] TIN

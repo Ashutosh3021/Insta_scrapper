@@ -1,0 +1,61 @@
+# model: ggml-large-v3
+========================================================================
+[52] https://www.instagram.com/reel/DYqnL0fxw2M/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Harsh truth. You probably don't need more muscle to look better. You need less fat.
+[0:03 - 0:06] The fastest way to make a visual change is fat loss.
+[0:06 - 0:10] Muscle matters, but building enough muscle to completely change your physique takes a long time.
+[0:10 - 0:14] If you already lift, losing fat can reveal all your hidden striations and vascularity.
+[0:14 - 0:18] Stop chasing more size when the real issue is that you can't even see any of your size.
+[0:18 - 0:21] Send this to a friend that desperately needs to cut.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] < foal
+[0:00] vay,
+[0:00] | Wire
+[0:01] ra om!
+[0:01] lon;t’
+[0:03] aoe
+[0:04] /06/ gm
+[0:04] fasregst
+[0:05] \ zee
+[0:05] Fatlossis faster
+[0:05] than|building muscle
+[0:05] lang
+[0:06] aaa
+[0:06] fon
+[0:06] eer
+[0:06 - 0:10] Muscle takes years
+[0:08] complete
+[0:09] physi
+[0:09] ique
+[0:10] eee
+[0:10] yates,
+[0:11] wean
+[0:11] ao tig,
+[0:11 - 0:14] Reveal what's
+[0:11 - 0:14] alneady there
+[0:12] Saas
+[0:12] Ae Br
+[0:12 - 0:14] लक न 7
+[0:13] 22०
+[0:13] Striations |
+[0:14] i Gn,
+[0:14] ivasculari
+[0:15] Line
+[0:16] \ gee
+[0:16] San
+[0:16] atatia slight
+[0:16] Calorie surplus when
+[0:16] bodyifat % is low
+[0:16] ass
+[0:17] Aw) or!
+[0:17] < cee
+[0:18] a te,’
+[0:19] Lk as
+[0:20] ars
+[0:20] desperately,

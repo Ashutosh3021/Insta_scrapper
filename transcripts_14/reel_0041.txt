@@ -1,0 +1,41 @@
+# model: ggml-large-v3
+========================================================================
+[41] https://www.instagram.com/reel/DY3nIOHRIGi/
+STATUS: OK
+DURATION: 0:22   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] A foolish man prays for an easier road, a wise man prays for stronger legs.
+[0:03 - 0:06] Because life is never going to stop being difficult, there will always be pressure,
+[0:06 - 0:09] setbacks, stress, and problems you didn't ask for.
+[0:09 - 0:12] So instead of only wishing everything was easier, start becoming someone who can handle
+[0:12 - 0:13] more.
+[0:13 - 0:17] Stronger mind, stronger discipline, stronger patience, stronger faith.
+[0:17 - 0:21] Because the goal isn't to avoid every hard road, the goal is to become strong enough
+[0:21 - 0:22] to walk it.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] हैं
+[0:00] [4 sana
+[0:00 - 0:22] YOU CAN
+[0:00 - 0:22] HANDLE MORES ae
+[0:01] asier=
+[0:02] करा
+[0:03] mr 2
+[0:03] 1९8०४ /
+[0:04] Ven
+[0:05] श्री
+[0:06] SSULE; |
+[0:07] mm 4
+[0:09] instead’ ;
+[0:09] क्र
+[0:10] me: SS
+[0:11] stant जज
+[0:14 - 0:16] stronger |
+[0:15] Gipline
+[0:16] be tht:
+[0:17] ang
+[0:19] haad
+[0:20] ais
+[0:21] enough |

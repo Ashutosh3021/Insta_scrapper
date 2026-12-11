@@ -1,0 +1,111 @@
+# model: ggml-large-v3
+========================================================================
+[34] https://www.instagram.com/reel/DZFu2jpRDdy/
+STATUS: OK
+DURATION: 0:31   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] David bars have fake macros, but not in the way you think.
+[0:02 - 0:07] Everyone sees 28 grams of protein and 150 calories and thinks there's no way.
+[0:07 - 0:09] The secret is EPG, a fat substitute.
+[0:09 - 0:11] Normal fat is 9 calories per gram.
+[0:11 - 0:16] EPG gives that soft, fatty texture with only about 0.7 calories per gram,
+[0:16 - 0:18] because your body doesn't absorb it in the same way.
+[0:18 - 0:21] That's also why these bars are super expensive.
+[0:21 - 0:24] David didn't just use EPG, they acquired the company behind it.
+[0:24 - 0:28] So the bars could taste more like candy while keeping the calories low and protein high.
+[0:28 - 0:30] Send this to a friend who lives off protein bars.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] wire
+[0:00] bers)
+[0:00 - 0:02] DAVID BAR| FAKE MACROS?!
+[0:01] Cros
+[0:01 - 0:02] rere
+[0:02] Ss 2
+[0:03] See
+[0:03] melee:
+[0:03] cals??
+[0:03] & g protein 150
+[0:04] ieee
+[0:04] hime
+[0:04] y £28 gprotein.. 150 cals??
+[0:04] r/ रह
+[0:04] ris
+[0:05] rere
+[0:05] IGG
+[0:05] 43 g protein. a cals?)
+[0:06] A e g C 5
+[0:06] है छ
+[0:07] mere
+[0:07] ~~ अऔज
+[0:07] an “Hs
+[0:08] pate beg
+[0:08] EPG
+[0:09] Secret ingredient: EPG
+[0:09] A; me
+[0:10] 1५017
+[0:10] jus
+[0:11] ories ¥
+[0:12] Fat: 8 cag
+[0:12] EPG: ~0.7 cal
+[0:12] i tam’
+[0:12] aS BS
+[0:13] coon
+[0:13] fatty”)
+[0:15] wit
+[0:15] Fat: cag
+[0:15] EPG: ~0.7 me
+[0:15] alories
+[0:16] 3४227
+[0:16] हित 0
+[0:16] 5 «६55
+[0:17] Fat: 0 03॥0
+[0:17] Ki ७०४४
+[0:17] A re’
+[0:17] doesnit
+[0:18] Fat: 0 041
+[0:18] EPG: ~0.7 cal/g
+[0:18] Aa Ym,
+[0:18] the
+[0:19] rere
+[0:19] Nes
+[0:19] cool
+[0:19] बिना: es _|
+[0:19] 06 Epa
+[0:19] j (ERG’s sole, 00002)
+[0:19] i! mes
+[0:19] sS सा
+[0:20] wre
+[0:20] बिना te ee _
+[0:20] mired कक
+[0:20] it’ ams
+[0:20 - 0:24] 7. (EPG’s sole producer)
+[0:21] mre
+[0:21] बिना: ता
+[0:21] — ताज an
+[0:21] के sole peaducer)
+[0:21] AE Tm
+[0:22] David acquired Epogee
+[0:22] a! me
+[0:23] बिका ere ea
+[0:23] Dovdacqured oe
+[0:23] AD toms
+[0:23] acq
+[0:24] fa ore eae
+[0:24] Dra acqured का
+[0:24] DY ie,
+[0:25] were
+[0:25] itaste™)
+[0:25 - 0:28] Candy texture
+[0:25 - 0:28] y j Crazy good macros
+[0:26] Cea
+[0:27] Dawa
+[0:27] fap
+[0:27] Davida
+[0:27] ie os
+[0:27] calories:
+[0:29] were
+[0:29] गा! eS
+[0:30] protein

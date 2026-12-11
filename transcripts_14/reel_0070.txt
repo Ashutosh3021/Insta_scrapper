@@ -1,0 +1,114 @@
+# model: ggml-large-v3
+========================================================================
+[70] https://www.instagram.com/reel/DYYO8AgRd-e/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Top five highest potassium foods to de-blow.
+[0:02 - 0:03] Number five, avocado.
+[0:03 - 0:06] More potassium than bananas, and it's a great source of fats.
+[0:06 - 0:09] Number four, potatoes with the skin.
+[0:09 - 0:10] The skin has most of the potassium.
+[0:10 - 0:12] Number three, cooked spinach.
+[0:12 - 0:15] It shrinks down, so it's super concentrated with potassium.
+[0:15 - 0:16] Number two, raisins.
+[0:16 - 0:19] Some of your favorite bodybuilders are slamming these backstage.
+[0:19 - 0:22] Number three, dried apricots.
+[0:22 - 0:24] They taste like candy and are packed with potassium.
+[0:24 - 0:26] Send this to a friend that looks like a puffer fish.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Nopoiiligh
+[0:00] Rotas:
+[0:00] 515 1 [uM]
+[0:00] a tm:
+[0:00] हैं ।
+[0:01] Topatighest
+[0:01] aes,
+[0:01] pot
+[0:01] ium
+[0:01 - 0:02] Rotassium Foods
+[0:02] Topiolklig
+[0:02] [debloat
+[0:03] jocado
+[0:03] ae me,
+[0:03] ‘avocado
+[0:04] पता
+[0:04] eas
+[0:04] “<\nenei
+[0:04] [3551
+[0:05] 11] and
+[0:06] Les
+[0:06] Ln ae
+[0:07] 15807 0.00 0)
+[0:07] 11120101069॥
+[0:07] A tm!
+[0:07] कि 2००
+[0:07] र्डि
+[0:08] a ite
+[0:08] eames,
+[0:08 - 0:09] GAY
+[0:08 - 0:10] AN Rotatoes|WiliHiskin
+[0:09] ido)
+[0:09] ANRotatoes
+[0:09] mms
+[0:09] ay itm!
+[0:09] cas
+[0:10] ७ ०४
+[0:10] ams
+[0:10 - 0:13] Avocado)
+[0:11] ALI
+[0:11] a tm.’
+[0:11 - 0:14] atoes WITHIskin
+[0:11 - 0:24] 3: Cooked/spinacth
+[0:12] Spi
+[0:13] a ee
+[0:13] ey A
+[0:14] 6. Ava
+[0:14] sus
+[0:14] lad
+[0:14] entrated
+[0:14] va 4
+[0:15] MePotatoesWilirliskin
+[0:15] Say
+[0:15] a te.’
+[0:15] tas
+[0:15] sium
+[0:15 - 0:21] IMocado
+[0:16] AN Potatoes Tilskin
+[0:16] हक il,
+[0:16] | (सस्‍ल्‍रतता*०ं*
+[0:16 - 0:24] 2. Raisins
+[0:17] Potatoes 0]
+[0:18] atoes Wl skin
+[0:18] Spe
+[0:18] A me
+[0:18] हैं |
+[0:18] lybui
+[0:19] a” im!
+[0:19] these
+[0:19 - 0:20] A Potatoes Wilitiiskin
+[0:20] 0000
+[0:20] Cos,
+[0:20] Numbe
+[0:20 - 0:24] < 1. Dried apricots:
+[0:21] a tm,’
+[0:21] dried
+[0:21 - 0:22] ANRotatoes\Wi
+[0:21 - 0:22] Mitiski
+[0:22] Movado
+[0:22] /च सा
+[0:22] itaste)
+[0:23] bes ’
+[0:23] ane \
+[0:23] A Sie
+[0:24] 1१0 100
+[0:24] [Potatoes Wile Skin)
+[0:24] हैं |
+[0:24] ‘lik
+[0:25] at a.
+[0:25] (aves \
+[0:26] lian
+[0:26] pufferfish

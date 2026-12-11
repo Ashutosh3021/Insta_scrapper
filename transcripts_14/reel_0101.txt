@@ -1,0 +1,55 @@
+# model: ggml-large-v3
+========================================================================
+[101] https://www.instagram.com/reel/DXpcIlJAb4z/
+STATUS: OK
+DURATION: 0:18   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] If you can't fall asleep, eat this before bed.
+[0:02 - 0:04] Tart cherries naturally contain melatonin,
+[0:04 - 0:07] which is the hormone that helps you fall asleep faster and stay asleep longer.
+[0:07 - 0:10] Human randomized controlled trials showed that tart cherry juice
+[0:10 - 0:12] improves sleep quality and total sleep time.
+[0:12 - 0:16] Have a small glass of tart cherry juice or a handful of cherries one to two hours before bed.
+[0:16 - 0:18] Try this tonight and see the difference.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Aer
+[0:00] ein)
+[0:00] Teen SO
+[0:00] फोर्ड A
+[0:00] > dle
+[0:01] ben
+[0:01] a lm,’
+[0:02] JS २८
+[0:07] acaecemr |
+[0:07] 14 ae
+[0:08] PMID:
+[0:08] 2203849)
+[0:08] ES) a,
+[0:08] controlled
+[0:09] bent
+[0:09] that
+[0:09 - 0:12] PMID 3220384 91
+[0:10] improves
+[0:11] PMID:
+[0:11] Amey) ऋण]
+[0:11] quality
+[0:12] ‘time
+[0:13] gaéss
+[0:14] Coty
+[0:15] eae \ Bm!
+[0:15] jan
+[0:15] ‘one
+[0:15 - 0:16] हैः
+[0:16] ae am
+[0:17] Follow;
+[0:17] ig 7]
+[0:17] tonight
+[0:18] aoe
+[0:18] ollowifor
+[0:18] “या पा
+[0:18] बा. 7
+[0:18] Chat
+[0:18] ance

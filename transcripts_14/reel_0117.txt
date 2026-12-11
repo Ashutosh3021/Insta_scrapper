@@ -1,0 +1,123 @@
+# model: ggml-large-v3
+========================================================================
+[117] https://www.instagram.com/reel/DXQoRmnkZUO/
+STATUS: OK
+DURATION: 0:55   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 20 of cutting as a university student, let's go.
+[0:02 - 0:05] Before my meeting, I had some ground chicken and rice
+[0:05 - 0:06] with some strawberries on the side.
+[0:06 - 0:09] After the meeting, we carved up with some chocolate
+[0:09 - 0:11] and some cookies, allegedly replenishing glycogen.
+[0:11 - 0:13] Made the pre-workout stack for the day.
+[0:13 - 0:16] It snowed like crazy today, so I drank my pre
+[0:16 - 0:18] and immediately went outside to shovel off the driveway.
+[0:18 - 0:20] We're in April, come on.
+[0:20 - 0:20] Headed to the gym,
+[0:20 - 0:23] then had a little mid-workout Rice Krispies.
+[0:23 - 0:24] I have no clue why I trained today.
+[0:24 - 0:26] I have one of my biggest exams tomorrow.
+[0:26 - 0:28] But you know, healthy body, healthy mind.
+[0:28 - 0:29] How we looking though?
+[0:29 - 0:30] Come on now.
+[0:30 - 0:32] I was super hungry when I got home,
+[0:32 - 0:34] so I had this massive salad, roasted chickpeas,
+[0:34 - 0:37] lots of fruit, and some egg whites on the side.
+[0:37 - 0:39] Then we locked in for the first study session of the day.
+[0:39 - 0:41] I was super tired, so I took enough caffeine
+[0:41 - 0:42] to put down a horse.
+[0:42 - 0:44] I'm not gonna lie, I thought I had an extra day
+[0:44 - 0:46] to study for this exam.
+[0:46 - 0:48] I got super hungry, so I had some Persian meat patties
+[0:48 - 0:50] with potato wedges on the side and all the fixings.
+[0:50 - 0:51] Man, I love food.
+[0:51 - 0:53] Wrapping it up with one more study session.
+[0:53 - 0:55] Check back tomorrow for day 21.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 09200 Cut
+[0:00] ‘omit
+[0:00] | 53 560
+[0:01] of Cut
+[0:01] 110
+[0:01] Uni Sti
+[0:01] lent Diet
+[0:01] niver:
+[0:01] ese 8 cee gs
+[0:02] Day20 of singly
+[0:02] St Rie
+[0:02 - 0:03] Diet.
+[0:02 - 0:03] Uni Stuctent
+[0:03] Way20offeutting
+[0:04] a रूह
+[0:04] vet
+[0:04] Fak
+[0:04] (३ अब
+[0:04] TEN
+[0:05] mae
+[0:05] 34 6 Sau
+[0:05] UCE BB
+[0:05] Nees aol
+[0:06] strawberries
+[0:07] a टी.
+[0:09] some
+[0:10] llegedly
+[0:15] in f
+[0:15] drank
+[0:16] immediately
+[0:16] श्र
+[0:16] 5 कं.
+[0:17] ere
+[0:18] driveway
+[0:19] Tied
+[0:19] April
+[0:20] ral
+[0:20] Headed
+[0:21] pee
+[0:22] — Rice
+[0:22] SSS
+[0:23] anaes
+[0:23] have
+[0:24] trained
+[0:25] १2 ६
+[0:26] tanamsw
+[0:27] १8६;
+[0:27] Wie
+[0:27] healthy “=
+[0:28] See)
+[0:28] 2.28
+[0:28] mind
+[0:29] looking
+[0:31] ona
+[0:31] © hungay
+[0:32] "Ge अत
+[0:32] bf oy
+[0:32] ° this
+[0:34] | र्ज
+[0:34] chic
+[0:35] fruit,
+[0:36] oe -झ
+[0:36] hal
+[0:37] Yaa
+[0:37] fis
+[0:37] कली
+[0:38] Pee
+[0:39] coo,
+[0:40] super;
+[0:42] down
+[0:43] 9०.8
+[0:44] extra
+[0:45] for
+[0:47] a _fRiot
+[0:48] patties
+[0:49] wedges
+[0:51] Sue J,
+[0:52] <LI % ७ च
+[0:52] EZ By git
+[0:52] Gay.
+[0:53] =~ Study
+[0:54] pL le
+[0:54] tofmarkow—
+[0:55] Ime

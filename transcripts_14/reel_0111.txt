@@ -1,0 +1,94 @@
+# model: ggml-large-v3
+========================================================================
+[111] https://www.instagram.com/reel/DXYZn6Cker8/
+STATUS: OK
+DURATION: 0:31   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 23 of cutting as a university student, let's go.
+[0:02 - 0:05] I tried a variation of my overnight oats recipe.
+[0:05 - 0:07] To be honest, the one I just posted is better.
+[0:07 - 0:09] Had some pineapple and strawberries.
+[0:09 - 0:11] The weather was finally good enough to wear shorts,
+[0:11 - 0:12] so we had to throw on the fit.
+[0:12 - 0:14] 80 minutes of treadmill and flashcards.
+[0:14 - 0:16] Refueled with this massive salad
+[0:16 - 0:17] and some fruits on the side.
+[0:17 - 0:19] Finished off a few assignments and reviewed.
+[0:19 - 0:21] Are you guys seeing this right now?
+[0:21 - 0:23] Don't play with me, jujicabob.
+[0:23 - 0:27] This was honestly so good, so tender, so juicy, oh my.
+[0:27 - 0:29] Ended off making the overnight oats I posted.
+[0:29 - 0:31] Check back tomorrow for day 24.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] fm 2m,
+[0:00 - 0:01] utting
+[0:01] ५७४६, £
+[0:02] esto
+[0:02] Ange
+[0:02] ‘sae J
+[0:02] Meet
+[0:03] Pon
+[0:03] tried
+[0:05] “ans
+[0:05] recipe
+[0:06] rey
+[0:06] one.
+[0:08] seer
+[0:10] aus
+[0:10] nally,
+[0:11] horts
+[0:13] 480
+[0:13] क्र
+[0:13] | 795288
+[0:13] minutes
+[0:14] Miip-
+[0:14] flashcards
+[0:16] o Fis
+[0:17] 51066
+[0:18] few
+[0:19] reviewed
+[0:20] ee ee ee
+[0:20] Fe eeere का
+[0:20] é re at
+[0:21] Bont
+[0:22] ६३४४ ३
+[0:23] 1 Ae
+[0:23] हैँ
+[0:23] abo
+[0:23] et oat
+[0:23] fe ww
+[0:24] eave iat
+[0:24] honestly,
+[0:25] pre
+[0:25] sit
+[0:25] = ee he
+[0:26] re जुडे
+[0:26] eae, le
+[0:26] bas
+[0:27] की 3
+[0:27] ह ३१
+[0:27] ary
+[0:28] 5: ee
+[0:28] me ok
+[0:28] ७.७3
+[0:28] छठ a
+[0:28] the
+[0:29] 13०5
+[0:29] ane
+[0:29] posted
+[0:30] pine ty
+[0:30] Rate
+[0:30] os ee
+[0:30] bees.
+[0:30] morrow;
+[0:31] + फेरे
+[0:31] Sey अल
+[0:31] ae ek
+[0:31] hts
+[0:31] eas
+[0:31] BB} a
+[0:31] het
+[0:31] ९ er

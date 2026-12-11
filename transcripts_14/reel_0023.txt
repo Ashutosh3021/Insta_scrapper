@@ -1,0 +1,97 @@
+# model: ggml-large-v3
+========================================================================
+[23] https://www.instagram.com/reel/DZtqdb_x_T-/
+STATUS: OK
+DURATION: 0:33   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Your diet food tastes like cardboard because you're not using these sauces.
+[0:03 - 0:06] Here are five low calorie sauces that make cutting effortless.
+[0:06 - 0:08] Number one, Tabasco Chipotle.
+[0:08 - 0:10] It has an amazing smoky flavor.
+[0:10 - 0:12] Number two, no sugar added ketchup.
+[0:12 - 0:15] Honestly, I think this tastes better than the original.
+[0:15 - 0:17] Number three, G Hughes sugar-free sauces.
+[0:17 - 0:21] They have a wide range of barbecue, teriyaki, honey, mustard, and more.
+[0:21 - 0:23] Number four, sugar-free maple syrup.
+[0:23 - 0:26] You could put it on Greek yogurt, oats, or pancakes.
+[0:26 - 0:27] And number five, salsa.
+[0:27 - 0:30] My favorites are the ones with pineapples or mango.
+[0:30 - 0:33] Save this before your next grocery run and thank me later.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] pre
+[0:00] <a ay
+[0:00 - 0:03] TOP'5 CONDIMENTS
+[0:00 - 0:03] FOR, CUTTING
+[0:01] <SS मे
+[0:01] like’
+[0:02] Nigpion reo:
+[0:02] wre
+[0:02] all
+[0:04] &200
+[0:04] low,
+[0:04 - 0:06] | KNOW BALL
+[0:05] oo a
+[0:05] Athat
+[0:06] \ i PS
+[0:07] aS 2 से
+[0:07] fa a
+[0:07] one
+[0:08] /2390/ gm!
+[0:08] potle
+[0:09] a A eS
+[0:10] coos
+[0:10] wey
+[0:10] (हाट
+[0:10] (te ५
+[0:11] wire
+[0:11] ६४2)
+[0:12] ket
+[0:12] hup
+[0:13] think
+[0:14] eee
+[0:14] प्र
+[0:14] a! Gow
+[0:15] <S ay
+[0:15] / है । AY
+[0:15] hree,
+[0:16] ५ Jat
+[0:16] Can)
+[0:16] Hughe's
+[0:16] pis
+[0:17] ५ खा t=
+[0:17] Sauces
+[0:17] ene
+[0:17] mre
+[0:18] See
+[0:18] ran
+[0:19] fos
+[0:20] wee
+[0:21] aS as
+[0:22] gee
+[0:22] बेड
+[0:23] could
+[0:24] see on
+[0:24] | a पे
+[0:24] ९9071
+[0:25] [ sakes:
+[0:26] Ss GA
+[0:26] num
+[0:26] betes
+[0:27] ८2००
+[0:27] Ss tp
+[0:27] salsa
+[0:28] sess |
+[0:28] favorites
+[0:29] (i fm
+[0:30] <a > 2५
+[0:30] Save
+[0:30 - 0:32] Let me know if
+[0:30 - 0:32] | forgot any
+[0:31] Ap j
+[0:31] Lamy
+[0:31] next
+[0:32] Zee
+[0:32] thank:

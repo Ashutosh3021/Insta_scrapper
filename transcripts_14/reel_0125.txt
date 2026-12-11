@@ -1,0 +1,92 @@
+# model: ggml-large-v3
+========================================================================
+[125] https://www.instagram.com/reel/DXE30VskZs-/
+STATUS: OK
+DURATION: 0:41   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Some of the healthiest foods are secretly ruining your fat loss.
+[0:03 - 0:05] You're not gaining fat because you're eating junk.
+[0:05 - 0:07] You're gaining it because you're overeating healthy foods.
+[0:07 - 0:12] Avocado, healthy fats, but one avocado is like 250 to 300 calories.
+[0:12 - 0:15] Olive oil, one tablespoon, 120 calories.
+[0:15 - 0:17] Most people pour three to four without realizing.
+[0:17 - 0:21] Granola, it sounds healthy, but it's basically calorie-dense carbs and fats.
+[0:21 - 0:24] Peanut butter, two tablespoons, that's 200 calories.
+[0:24 - 0:26] And nobody stops that too, let's be honest.
+[0:26 - 0:29] Smoothies, liquid calories don't fill you up,
+[0:29 - 0:30] but they sure do add up fast.
+[0:30 - 0:34] Now, I'm not saying these foods are bad, but they're really easy to overeat.
+[0:34 - 0:37] If your goal is fat loss, measure them, don't guess them.
+[0:37 - 0:41] Remember, you don't have a slow metabolism, you're just underestimating calories.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] % the
+[0:00 - 0:02] Healthy #low Calorie
+[0:01] kas
+[0:02 - 0:03] your,
+[0:03] ee बपड अपर
+[0:03 - 0:06] Overeating HEALTHY foods
+[0:03 - 0:07] Weight gain
+[0:04] because ~ \
+[0:05] कप है
+[0:06] sai
+[0:06] youre
+[0:07] Overeating HEALY 10005
+[0:07] ihealt
+[0:08 - 0:10] Avocado,
+[0:08 - 0:11] avocado =-300 kcal
+[0:09] nein
+[0:09] 1a a
+[0:09] \ fats
+[0:10] i रन
+[0:10] ५५७
+[0:12 - 0:14] I tbsp=120 kcal
+[0:13] एकज्ज्जे
+[0:14] 120
+[0:15] Most
+[0:15 - 0:17] Mostuse400% kcal
+[0:16] che
+[0:17] किस
+[0:17] pad
+[0:17] realizing
+[0:18] ५०७
+[0:18 - 0:20] Small bow! =400=500 kcal
+[0:19] / asical
+[0:20] iil
+[0:20] Aor
+[0:21 - 0:26] 2 tbsp =200}kcal
+[0:22] two;
+[0:23] Am 5
+[0:24] calories
+[0:25] ally
+[0:25] stops
+[0:26] honest
+[0:27] aii
+[0:27] Smoothies
+[0:27 - 0:30] 500-800)kcallEASY,
+[0:28] 8७०17
+[0:29] they,
+[0:30] 5 oo
+[0:30] fast
+[0:31] not,
+[0:31 - 0:34] Rroblem|=|RORTION SIZE
+[0:32] Vins
+[0:33] wal
+[0:33] really
+[0:34] eee
+[0:34] eae
+[0:34] val, NN
+[0:34] overeat
+[0:35] श्र
+[0:35] fat
+[0:35 - 0:36] Track high:calorie foods
+[0:36] cag
+[0:37] 7 Remember,
+[0:37 - 0:40] Track your,food
+[0:37 - 0:40] Watch what}happens:
+[0:38] slow
+[0:39] you're
+[0:40] A oe
+[0:40] underestimating

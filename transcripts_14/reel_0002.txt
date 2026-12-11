@@ -1,0 +1,126 @@
+# model: ggml-large-v3
+========================================================================
+[2] https://www.instagram.com/reel/DaqfjqJP-nv/
+STATUS: OK
+DURATION: 0:29   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] You want to watch the quarterfinals and Conor McGregor tonight, but you want snacks that will make you look sick.
+[0:04 - 0:06] So listen up, I'm about to put you onto some free game.
+[0:06 - 0:09] We want snacks that are primarily carb-based with minimal fats.
+[0:09 - 0:16] This is because dietary fats are more efficiently stored as body fat tissue, whereas carbs prefer to fill your glycogen stores first.
+[0:16 - 0:24] So we're going to get things like Jolly Ranchers, Sour Patch Kids, pretzels, air-popped popcorn, frozen fruits, or even sweet potatoes.
+[0:24 - 0:28] Now with all that being said, your calories still matter, but this is a way smarter way to snack.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Fataa
+[0:00 - 0:02] a im -/
+[0:00 - 0:02] watch
+[0:00 - 0:04] ME DAY SNACK
+[0:00 - 0:05] HACK:
+[0:01] ROLD.
+[0:01] aa mE
+[0:01] Ich)
+[0:01] ial
+[0:01] fii
+[0:02] eal
+[0:02] ‘onight
+[0:03] ILD.
+[0:03] PAT
+[0:03] oem
+[0:03] will
+[0:03 - 0:04] a em
+[0:04] ICH)
+[0:04] <s खबर
+[0:04 - 0:11] ROLD.
+[0:05] IME'DAY SNAC!
+[0:05] PATCH
+[0:05] ito
+[0:05] Bit
+[0:06] है 3%
+[0:06 - 0:08] GAME DAY SNACK HACK:
+[0:07 - 0:09] Snacks,
+[0:08] कक 3:
+[0:08] FD aN
+[0:08] PAT
+[0:08] Cah
+[0:09] GAME'DAY
+[0:09] I अका.
+[0:09 - 0:10] HACK:
+[0:09 - 0:11] fats
+[0:10] EIDAY SNACK
+[0:10] aa em
+[0:10] ८3115 €&
+[0:11] ७0326 SNACK
+[0:11] a पे
+[0:11] hao*
+[0:12] 3 Gs
+[0:12] pilin |
+[0:12] (itt,
+[0:12] Stored
+[0:12 - 0:25] GAME'DAY SNACK HACK:
+[0:13] Ail
+[0:13] iE DAY SNACK
+[0:13] HACK
+[0:13] issue,
+[0:14] ‘sas
+[0:14] क्र I
+[0:14] Car
+[0:15] hii
+[0:15] “शा छपरा
+[0:15] your
+[0:16] ROLD.
+[0:16] ee eat
+[0:16] ETS
+[0:16] fii
+[0:16 - 0:17] HACK:
+[0:17] hil
+[0:17] SOUR
+[0:17] a सका
+[0:17] ton,
+[0:17] 9३३०० २
+[0:18] a (ऑन.
+[0:18] Log
+[0:18] Holly,
+[0:19] a (आम
+[0:19] PATCH
+[0:19] <a im
+[0:19] Rat
+[0:19] chi
+[0:19 - 0:28] ROLD.
+[0:20] mals
+[0:20] SOUR!
+[0:20] eas
+[0:20] a अधमम
+[0:20] pre
+[0:20] tzels®
+[0:21] ml "९ Gy
+[0:21] Ler”,
+[0:21] (010८0
+[0:21] क्र
+[0:22] ८. हैक
+[0:22] Wid
+[0:22] Suan का
+[0:22] lle,
+[0:22] frozen)
+[0:23] प्ले
+[0:23] ६७/४ SNACK
+[0:23] HACK:
+[0:23] al ;#म
+[0:23] sweet
+[0:24] raat
+[0:24] with
+[0:24] Sal
+[0:25] PAT
+[0:25] aco
+[0:25] Sette}
+[0:25 - 0:27] a Gm
+[0:26] aN ee
+[0:26] 2००
+[0:26 - 0:28] (ME DAY SNACK
+[0:26 - 0:28] HACK:
+[0:27] ee “i
+[0:28] aa em
+[0:28] nis
+[0:28] ean

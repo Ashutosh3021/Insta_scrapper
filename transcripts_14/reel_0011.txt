@@ -1,0 +1,33 @@
+# model: ggml-large-v3
+========================================================================
+[11] https://www.instagram.com/reel/DaVsda2xgsn/
+STATUS: OK
+DURATION: 0:10   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] ♪ Hey, I've heard you were a wild one ♪
+[0:05 - 0:10] ♪ If I took you home and be your home ♪
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] petnn ter अ बा writ rte
+[0:00 - 0:02] nn ail
+[0:00 - 0:04] bro!
+[0:00 - 0:04] kediin’y
+[0:01 - 0:03] peters venti et nol tril retort
+[0:01 - 0:04] on il
+[0:02] een!
+[0:02 - 0:04] pian venti et nea writ retort
+[0:05] odie 8५ se
+[0:05] hib
+[0:05] live
+[0:05 - 0:09] pis
+[0:05 - 0:09] sport ००
+[0:06] dint lies et
+[0:06] liye
+[0:06] cked
+[0:07 - 0:08] हक 4 5 आफ
+[0:07 - 0:09] ae ae
+[0:08] ae 224
+[0:08 - 0:09] live
+[0:09] diel lhe bet

@@ -1,0 +1,68 @@
+# model: ggml-large-v3
+========================================================================
+[76] https://www.instagram.com/reel/DYQKnTlSRae/
+STATUS: OK
+DURATION: 0:34   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Ranking viral fat loss trends, let's go.
+[0:02 - 0:03] F-tier, detox teas.
+[0:03 - 0:05] You are not increasing your metabolism.
+[0:05 - 0:07] D-tier, fat burners.
+[0:07 - 0:09] Congrats, you bought a glorified caffeine supplement.
+[0:09 - 0:11] C-tier, fasted cardio.
+[0:11 - 0:12] It's good if you enjoy it,
+[0:12 - 0:14] but it's not necessary for the vast majority of people.
+[0:14 - 0:16] B-tier, protein bars.
+[0:16 - 0:17] Convenient, but to be honest,
+[0:17 - 0:20] most of the time the macros and tastes are trash.
+[0:20 - 0:21] A-tier, Greek yogurt bowls.
+[0:21 - 0:23] High protein, actually filling,
+[0:23 - 0:25] and basically dessert on a cut.
+[0:25 - 0:27] S-tier, 10K steps a day.
+[0:27 - 0:29] It's boring, but has so many benefits,
+[0:29 - 0:31] And you can do it whenever and wherever.
+[0:31 - 0:34] Send this to a friend who thinks sweating equates to fat loss.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Ranking
+[0:00 - 0:02] Ranking Vira
+[0:00 - 0:02] Fat Loss Trends
+[0:01] को का
+[0:02] abe
+[0:03] ‘oan
+[0:03] + Els
+[0:04] ५ Gio
+[0:04] ss «a
+[0:05] ec aa
+[0:05] i tabolism
+[0:07] ‘oat
+[0:08] Fmd
+[0:09] ल्‍्ल
+[0:09] 3 a 4
+[0:09] lement
+[0:10] 22777
+[0:10] 5 lll, बह
+[0:11] at Tine, \
+[0:13] cessany
+[0:14] Fal
+[0:15] किक
+[0:15] ss af
+[0:15] तल है
+[0:16] i ea
+[0:16] mene
+[0:18] pea
+[0:18] es on
+[0:19] aaa
+[0:19] a ms
+[0:19] Fao
+[0:20] me 77"
+[0:23] iwi
+[0:27] गर्ल
+[0:27] mat “ae,
+[0:27] aS ef
+[0:29] A am
+[0:29] हैँ.
+[0:30] स्त्ज्ज्ि
+[0:32] ms #&2

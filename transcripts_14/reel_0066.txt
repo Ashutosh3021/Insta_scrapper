@@ -1,0 +1,77 @@
+# model: ggml-large-v3
+========================================================================
+[66] https://www.instagram.com/reel/DYdQR8SvW1P/
+STATUS: OK
+DURATION: 0:30   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] People living in blue zones are proof you don't need a magic supplement to be healthy.
+[0:03 - 0:09] One, they move all day, not with crazy cardio, but with walking, stairs, chores, or even gardening.
+[0:09 - 0:12] Two, their meals are boring, but in the best way possible.
+[0:12 - 0:16] I'm talking beans, vegetables, whole grains, potatoes, and fruit.
+[0:16 - 0:17] Three, they're not isolated zombies.
+[0:17 - 0:21] They eat with people, talk to people, and actually have a community.
+[0:21 - 0:22] You don't need to move to an island.
+[0:22 - 0:27] Walk more, eat more whole foods, and hang out with people who are most important to you.
+[0:27 - 0:29] Send this to a friend who keeps overcomplicating health.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Them H
+[0:00] living
+[0:00 - 0:02] 3 Things That keep
+[0:01] लि That Keep
+[0:01] / fare)
+[0:01 - 0:03] Them Health’
+[0:02] tal
+[0:02] LA ae
+[0:03] क्रो
+[0:03] हैँ
+[0:04 - 0:14] >> डे Move llikela human
+[0:05] agi
+[0:07] Walki
+[0:08] ced
+[0:10] sige
+[0:10] eals
+[0:10 - 0:14] 2. Boring food works)
+[0:11] — Move like 1
+[0:11] Vin
+[0:12] possible
+[0:13] talk
+[0:14] ल्‍ ७
+[0:14] Wir
+[0:14] veget.
+[0:15] le Moy
+[0:15] oring)
+[0:15] a im,
+[0:15] pota
+[0:16] 2,Boring)fo
+[0:16] Sic
+[0:16] alone)
+[0:16] hree;
+[0:16 - 0:17] ne Move
+[0:17] oss
+[0:17] Stop
+[0:17] olated
+[0:18] 1.11
+[0:18] 6 Boring
+[0:18] jfood
+[0:18] » 31७10]1॥१
+[0:19] 2Boringjfood
+[0:19] ) 38Stop rottinglalone:
+[0:19] talk
+[0:19 - 0:20] le) Movellike
+[0:20] 2Boring}tood\wonks)
+[0:20] » 31७00
+[0:20] alone)
+[0:20] actually
+[0:21] ०॥॥1॥0110/
+[0:22 - 0:25] Copy, theinhabits
+[0:23] WeILS
+[0:24] \ eee
+[0:24] whole
+[0:25] Wil
+[0:26] NOG
+[0:26] most
+[0:29] love om Ce)
+[0:29] by rd

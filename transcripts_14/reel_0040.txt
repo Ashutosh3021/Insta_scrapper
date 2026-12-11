@@ -1,0 +1,61 @@
+# model: ggml-large-v3
+========================================================================
+[40] https://www.instagram.com/reel/DY5QQviSb1U/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] You sleep for a third of your life,
+[0:01 - 0:03] and you still treat your sleep like garbage.
+[0:03 - 0:05] Everyone wants better energy, better mood,
+[0:05 - 0:07] better gains, better focus,
+[0:07 - 0:08] but they sleep with their phone
+[0:08 - 0:10] blasting light in their face at 1:00 a.m.
+[0:10 - 0:11] Invest in your sleep.
+[0:11 - 0:14] Dark room, cool room, same bedtime, phone away,
+[0:14 - 0:16] and stop acting like sleep is optional.
+[0:16 - 0:18] You don't need another supplement.
+[0:18 - 0:19] You need to make your priorities straight.
+[0:19 - 0:21] Send this to a friend who gets no sleep.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:03] YOU SLEEP 1/3
+[0:00 - 0:03] OF YOUR LIFE
+[0:01] a tm,
+[0:02] LIFE
+[0:02] OF YOU!
+[0:02] treat
+[0:04] a आम
+[0:04] प्रा
+[0:04] lett
+[0:04 - 0:10] Energy, mood,
+[0:04 - 0:10] focus, recovery
+[0:05] a? “om
+[0:05] MOOG,
+[0:07] AG" Toes
+[0:08] Lad
+[0:08] hone
+[0:09] a ee!
+[0:10] j हि
+[0:11] a tm
+[0:11 - 0:16] Fixyour.
+[0:11 - 0:16] sleep setup)
+[0:12] sa! A.
+[0:12] walle
+[0:15] AS ie,’
+[0:15] aeigor
+[0:16] ee a,
+[0:16] pilin,
+[0:17] [994 77
+[0:17] a= me!
+[0:17 - 0:19] No supplementiwill
+[0:17 - 0:19] fixterrible/prionities
+[0:18] A om
+[0:19] eS "गा.
+[0:19] Sil
+[0:20] A me
+[0:20] ass
+[0:21] a Ym,
+[0:21] oil,
+[0:21] sleep

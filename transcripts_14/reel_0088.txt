@@ -1,0 +1,87 @@
+# model: ggml-large-v3
+========================================================================
+[88] https://www.instagram.com/reel/DX8Yn-5RgBO/
+STATUS: OK
+DURATION: 0:34   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 36 of cutting as a student, let's go.
+[0:02 - 0:04] Started off the morning with my oats recipe
+[0:04 - 0:06] and some fruits, did my volunteering.
+[0:06 - 0:08] All right, volunteering done.
+[0:08 - 0:09] Shout out to my patients.
+[0:09 - 0:11] I'm extremely tired though.
+[0:11 - 0:13] So we're gonna slam a Rice Krispies,
+[0:13 - 0:15] slam some caffeine and go hit legs.
+[0:15 - 0:15] Let's do this.
+[0:15 - 0:18] I will eventually get a good angle, I promise.
+[0:18 - 0:21] I just don't wanna record and get other people in the frame.
+[0:21 - 0:23] Not gonna lie though, this was a pretty good set
+[0:23 - 0:24] and a pretty good leg day.
+[0:24 - 0:26] We feasted on some chicken kebab, fruits,
+[0:26 - 0:28] roasted chickpeas and ice cream.
+[0:28 - 0:30] Headed back to run some pickleball,
+[0:30 - 0:32] killed a two hour cardio session and had some ice cream.
+[0:32 - 0:34] Check back tomorrow for day 37.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:01] eof Cutting
+[0:01] (Gtistin
+[0:01] 1210 0 11) 21
+[0:01 - 0:02] student
+[0:02] DayBbiofC
+[0:04] ent
+[0:04] Sgr |
+[0:05] aie al
+[0:07] aan
+[0:07] vol
+[0:07] ing
+[0:08] a ipa,
+[0:09] wus’
+[0:09] Pia ५
+[0:10] € क्र
+[0:10] avi
+[0:11] Fact |
+[0:11] eee:
+[0:11] pre
+[0:11] pany
+[0:12] pe gaze
+[0:14] see |
+[0:15] ieee
+[0:15] a उमाम-_.
+[0:16] ntually
+[0:17] Tiss
+[0:17] angle
+[0:18] | fat hak
+[0:18] jim
+[0:19] bh fiw |
+[0:19] PAE
+[0:19] KeCcor
+[0:20] was
+[0:20] [exexey) (2)
+[0:21] 193
+[0:22] BL fir
+[0:22] a! le
+[0:22] pretty
+[0:23] Ios
+[0:23] tty
+[0:24] ee d |
+[0:25] Msg
+[0:25] Sal
+[0:26] Kee ¥
+[0:27] poe
+[0:27] “ess,
+[0:28] ale
+[0:28] cream
+[0:28] नील पद “
+[0:30] Killed
+[0:31] cardio
+[0:32] “80 | 22
+[0:32] 0 ee
+[0:32] 1:58:34
+[0:32] | 1267
+[0:32] 13786
+[0:32] 90600
+[0:32] dBi \
+[0:33] ९ ८८% 2७

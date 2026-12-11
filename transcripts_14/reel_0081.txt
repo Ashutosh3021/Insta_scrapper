@@ -1,0 +1,70 @@
+# model: ggml-large-v3
+========================================================================
+[81] https://www.instagram.com/reel/DYIWGxyhEz6/
+STATUS: OK
+DURATION: 0:29   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] You can eat 200 grams of protein, but you won't grow a gram of muscle if you don't do this properly.
+[0:05 - 0:10] Everyone and their mom is obsessed with hitting their protein goal, but protein is not the growth stimulus.
+[0:10 - 0:11] It is your training.
+[0:11 - 0:18] If you train until mild discomfort, why on earth would your body go through all the trouble to build muscle tissue?
+[0:18 - 0:25] All you need is 0.7 to 1 gram of protein per pound of current or goal body weight and training close to failure on all your sets.
+[0:25 - 0:29] Send this to a friend who slams protein shakes till failure, but not their sets.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] eat
+[0:01] een हि
+[0:01] ब्रक
+[0:01] proteii
+[0:02] pie
+[0:02] BPR
+[0:02] end
+[0:02] grow
+[0:03] muscle
+[0:04] TMI
+[0:04] aS gm,
+[0:05] keg
+[0:05] » Everyone
+[0:05 - 0:11] Protein#'Stimulus
+[0:06] a it’
+[0:06] obsessed
+[0:07] nigel
+[0:07] ing
+[0:08] aS te,’
+[0:08] Cas
+[0:08] but
+[0:08] कि 4
+[0:09] ahh
+[0:10] growth
+[0:11] tyainin
+[0:12] train
+[0:12 - 0:17] Give younimuscles:
+[0:12 - 0:17] alreason|toignow,
+[0:13] discomfo
+[0:14] soe
+[0:14] Ben
+[0:14] sus eee.
+[0:14] ial
+[0:15] aineason|to| grow)
+[0:15] would
+[0:17] wre
+[0:17] build
+[0:18] 0 “Gb
+[0:18] All
+[0:18 - 0:25] Training hana:
+[0:19] (0101
+[0:20] Agiib
+[0:20] ae me,’
+[0:20] fof ent
+[0:20 - 0:22] were
+[0:22] OnE
+[0:22] bor 4
+[0:23] Cll
+[0:25] OTAglib
+[0:26] बिक
+[0:27] pugtgie
+[0:28] fail
+[0:28] कर wm
+[0:29] sets

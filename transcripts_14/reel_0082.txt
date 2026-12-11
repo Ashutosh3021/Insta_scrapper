@@ -1,0 +1,64 @@
+# model: ggml-large-v3
+========================================================================
+[82] https://www.instagram.com/reel/DYGsTI4B6ck/
+STATUS: OK
+DURATION: 0:29   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] - Everyone wants nutrient dense foods
+[0:01 - 0:04] until the food actually looks nutrient dense.
+[0:04 - 0:07] Sardines look disgusting, but the nutrient profile isn't.
+[0:07 - 0:11] They're a complete protein source loaded with EPA and DHA,
+[0:11 - 0:13] which are the omega-3s people buy fish oils for.
+[0:13 - 0:15] If that already wasn't good enough,
+[0:15 - 0:17] you also get vitamin D, B12, selenium,
+[0:17 - 0:19] and even calcium if you eat the soft bones.
+[0:19 - 0:21] The best part is you don't even have to worry
+[0:21 - 0:23] about mercury poisoning,
+[0:23 - 0:24] since they are a relatively small fish
+[0:24 - 0:26] compared to large predatory fish like tuna.
+[0:26 - 0:29] Send this to a friend who needs the sardines, Max.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] arr
+[0:00 - 0:03] Sardinesmaxxing:101=.
+[0:02] Sai
+[0:02] axing)
+[0:02] ‘ood
+[0:03] coil
+[0:04] ies
+[0:07] essentialiaminojacids
+[0:07] TE Vane
+[0:07 - 0:09] Contains
+[0:08] prowsin
+[0:08 - 0:09] essential
+[0:09] A tee
+[0:09] aS eB
+[0:09] with
+[0:10] यश im’
+[0:10] VAN
+[0:10 - 0:13] EPA\
+[0:11] [ Rad
+[0:13] 101,
+[0:14] a itm’
+[0:14] wasnt
+[0:15] EO, ite.’
+[0:17] Sel
+[0:17] Yer
+[0:18] aad
+[0:18] A, ie,
+[0:20] Owen
+[0:20] राय
+[0:20] Pane
+[0:20 - 0:25] Sinell
+[0:21] Tovenmercuny
+[0:21] a आर:
+[0:22] as me
+[0:22 - 0:26] lower mercury=—
+[0:23] (rd oN
+[0:25] predatony,
+[0:27] an, “हे
+[0:28] sass
+[0:28] hed
+[0:28] i AN

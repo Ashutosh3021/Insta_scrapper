@@ -1,0 +1,18 @@
+# model: ggml-large-v3
+========================================================================
+[131] https://www.instagram.com/reel/DW-QKDRkeyE/
+STATUS: OK
+DURATION: 0:07   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] At long last, I've ascended.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] rl i
+[0:00] 43 48)
+[0:04] irilp हे
+[0:05] ints
+[0:06] coat
+[0:07] it है
+[0:07] ३७४ fo

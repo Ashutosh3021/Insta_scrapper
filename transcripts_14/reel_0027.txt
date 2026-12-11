@@ -1,0 +1,69 @@
+# model: ggml-large-v3
+========================================================================
+[27] https://www.instagram.com/reel/DZgTq5mPhnt/
+STATUS: OK
+DURATION: 0:29   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Oh my god, Aura, I took caffeine and I lost all my veins.
+[0:03 - 0:05] This is me on 800 milligrams of caffeine.
+[0:05 - 0:07] Do I seriously look vasoconstricted?
+[0:07 - 0:11] I've been getting comments and DMs from my last post regurgitating,
+[0:11 - 0:12] caffeine is a vasoconstrictor.
+[0:12 - 0:14] Yes, caffeine is a vasoconstrictor.
+[0:14 - 0:17] But when you lift, your muscles create a vasodilation response
+[0:17 - 0:19] that overpowers the effect of caffeine.
+[0:19 - 0:24] Your pump is mainly dictated by heat, carbs, sodium, hydration, and blood flow.
+[0:24 - 0:29] Remember, if you were vascular before caffeine, you will still be vascular with it.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ५ Va
+[0:00 - 0:02] CAFFEINE KILLS
+[0:01] PUMPS?!
+[0:02] a re ene
+[0:02] ost |
+[0:04] asl
+[0:05] caffeine
+[0:06] seriously
+[0:07] wre
+[0:07] jasoconstricted
+[0:08] Cini
+[0:08] getting
+[0:09] (188
+[0:10] 4 (०७७००
+[0:10] Aired
+[0:11] Gaffeine
+[0:11] pss
+[0:11 - 0:12] BRE
+[0:12] ८३५
+[0:12] VaSOcons
+[0:13] catfcine
+[0:13 - 0:14] pore:
+[0:13 - 0:19] Mechanism
+[0:13 - 0:19] Real world| effect
+[0:14] Weenanicm
+[0:14] ५4५
+[0:14] consthl
+[0:14] ito
+[0:15] हैं.
+[0:15] you 4
+[0:16] (ae om
+[0:16] fies
+[0:17] vasodilation)
+[0:18] HPOWekS
+[0:20] {Rid
+[0:20 - 0:24] What impacts)/pumps;
+[0:21] J aan
+[0:22] pees
+[0:24] rad
+[0:24] fend
+[0:25] Remember,
+[0:25] ans
+[0:25 - 0:28] TEDR: lose\fat if you
+[0:25 - 0:28] canit see your veins
+[0:27] ets
+[0:27] we on
+[0:27] ee 5,
+[0:27] Tat
+[0:27] ifeine,;

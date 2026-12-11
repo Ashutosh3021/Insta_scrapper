@@ -1,0 +1,88 @@
+# model: ggml-large-v3
+========================================================================
+[78] https://www.instagram.com/reel/DYNmbCPS0EL/
+STATUS: OK
+DURATION: 0:35   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Top five ways to make cardio more addicting than drugs.
+[0:02 - 0:05] Number five, you need a dedicated playlist.
+[0:05 - 0:08] Just start blasting some Rihanna and see what happens.
+[0:08 - 0:10] Number four, watch a show or a movie
+[0:10 - 0:12] that you are only allowed to watch while doing cardio.
+[0:12 - 0:15] Number three, this is the method for students.
+[0:15 - 0:18] Get your remote and start spamming flashcards
+[0:18 - 0:20] and watch your grades go up.
+[0:20 - 0:23] Number two, read or listen to a book or even a podcast.
+[0:23 - 0:26] You are learning and getting shredded at the same time.
+[0:26 - 0:28] Number one, doom scrolling.
+[0:28 - 0:30] This way you don't feel as bad
+[0:30 - 0:32] since you're at least doing something productive.
+[0:32 - 0:35] Send this to a friend who has clearly been skipping cardio.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Ben,
+[0:00] a eT 41
+[0:00 - 0:02] Top 5 Ways to Make
+[0:00 - 0:02] Cardio
+[0:00 - 0:02] icting
+[0:01] CagdigAddicting
+[0:02] Uf 3
+[0:02] (Tthanf
+[0:03] a eS
+[0:03 - 0:10] हे Cardio playlist
+[0:05] il बकन्‍.
+[0:06 - 0:07] ‘and
+[0:07] a em
+[0:09 - 0:19] 4. Show/movie
+[0:10] that,
+[0:11] OF arin playlist
+[0:11] a पक-
+[0:12] ७ कही playlist
+[0:12] Se pom
+[0:12] loing
+[0:13] ४८1
+[0:13 - 0:19] ©. Candiojplaylist
+[0:13 - 0:19] 3. Flashcards.
+[0:14] way
+[0:15] PE fm
+[0:15] हैं. >
+[0:15] for
+[0:16] your,
+[0:17] eae im
+[0:17] stant
+[0:18] ES ae
+[0:18] flash:
+[0:19] eae E
+[0:19] a मभीिरमण
+[0:19] ८35
+[0:20] २३७७.
+[0:20] stm
+[0:20] Num
+[0:21] / sian
+[0:24] oot
+[0:24 - 0:31] 9. Candiojplaylist
+[0:24 - 0:31] 4. Show/movie
+[0:24 - 0:31] 3. Flashcards
+[0:25] Shredded
+[0:26] time
+[0:26 - 0:31] 2. Books/podcasts
+[0:27] Cs ae
+[0:27] Ooms:
+[0:27] CHOI S
+[0:27] one
+[0:28] nee
+[0:28] 2. Book
+[0:28] odcasts
+[0:28] 1. Daom
+[0:29] 1. Doomsctralll
+[0:29] el 4)
+[0:29] eel
+[0:30] Sara
+[0:30] you're)
+[0:31] 22095
+[0:31] 1. Doomsepall
+[0:31] श्ज्ञी
+[0:31] ething| ०
+[0:34] skipping)

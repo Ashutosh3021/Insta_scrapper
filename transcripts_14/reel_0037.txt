@@ -1,0 +1,63 @@
+# model: ggml-large-v3
+========================================================================
+[37] https://www.instagram.com/reel/DZBlrYoRLzS/
+STATUS: OK
+DURATION: 0:26   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] How long you waited to start doesn't matter, as long as you actually started.
+[0:03 - 0:07] There's a quote that goes, the best time to plant a tree was 10 years ago.
+[0:07 - 0:08] The second best time is today.
+[0:08 - 0:12] And that applies to everything, your fitness, your goals, your career, your future, everything.
+[0:12 - 0:17] You can't go back in time, so don't beat yourself up over, oh, why didn't I start sooner?
+[0:17 - 0:19] You can still plant the seed today.
+[0:19 - 0:22] And one day, you'll be grateful you didn't wait any longer.
+[0:22 - 0:25] So stop counting how late you are and start becoming who you're supposed to be.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] mt) a!
+[0:00] WoTods
+[0:00] tal
+[0:00 - 0:25] PLANT THE SEED TODAY
+[0:01] “274
+[0:01] 000 00७०
+[0:01] 109
+[0:01] f हे
+[0:01] errs;
+[0:02] a= Ee
+[0:02] long
+[0:03] > ited
+[0:04] a ae
+[0:04] that
+[0:05] ass
+[0:06] bad
+[0:08] a Ww
+[0:09] a am
+[0:09] ‘appli
+[0:09] है ७
+[0:10] a खाक.
+[0:10] ess,
+[0:11] Career,
+[0:12] > tune»
+[0:13] Fant
+[0:14] a im!
+[0:14] सेल
+[0:15] ae खा.
+[0:15] UPI
+[0:15] bod
+[0:16] Ae! tam
+[0:16] didn
+[0:18] A! am!
+[0:18] ill
+[0:19] aa! a!
+[0:19] today
+[0:20] “00 im!
+[0:20] WOUHL
+[0:21] a ae,
+[0:21] Wel
+[0:21] है a
+[0:23] i! Te!
+[0:24] “00 Vm!
+[0:24] COMING
+[0:24] Fad

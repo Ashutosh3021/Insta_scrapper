@@ -1,0 +1,40 @@
+# model: ggml-large-v3
+========================================================================
+[33] https://www.instagram.com/reel/DZIIueeRixI/
+STATUS: OK
+DURATION: 0:24   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] "The more you put in, the more you get out."
+[0:01 - 0:04] This quote from Rich Piana applies to everything in life.
+[0:04 - 0:06] "Your relationships won't grow if you never show up."
+[0:06 - 0:09] "Your future won't change if you keep giving it leftover effort."
+[0:09 - 0:12] "Your confidence won't build if you keep avoiding the hard conversations,
+[0:12 - 0:15] the uncomfortable choices, and the work nobody sees."
+[0:15 - 0:17] "Most people want more out of life."
+[0:17 - 0:19] "But they keep putting the same version of themselves into it."
+[0:19 - 0:21] "So ask yourself honestly."
+[0:21 - 0:24] "Are you giving your life enough to expect something greater in return?"
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] get
+[0:02] निखिल.
+[0:02] 1१४
+[0:02 - 0:03] MORE
+[0:03] “alts
+[0:04] Oa Ly
+[0:04] Your
+[0:05] grow
+[0:06] shaw
+[0:07] MORE
+[0:07] hes
+[0:08] PUT —
+[0:15] ~ ह NS
+[0:16] MORE
+[0:17] they
+[0:18] version
+[0:19] into
+[0:20] PUT MORE INTO LIFE
+[0:22] nough
+[0:23] greater

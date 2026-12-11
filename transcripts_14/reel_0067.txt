@@ -1,0 +1,46 @@
+# model: ggml-large-v3
+========================================================================
+[67] https://www.instagram.com/reel/DYbPpKSxYSH/
+STATUS: OK
+DURATION: 0:40   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] The seed looks useless until it becomes a tree.
+[0:02 - 0:05] The gym sucks until your shirt starts fitting different.
+[0:05 - 0:08] Studying feels pointless until your name is on that acceptance letter.
+[0:08 - 0:10] That's the part nobody likes to talk about.
+[0:10 - 0:13] Everything worthwhile has a boring part.
+[0:13 - 0:16] The part where you're doing the work, but you don't see any results yet.
+[0:16 - 0:18] And that's where most people quit.
+[0:18 - 0:21] They want the money without the long shifts,
+[0:21 - 0:23] the progress without the hard sets,
+[0:23 - 0:26] and the degree without the late nights.
+[0:26 - 0:28] But delayed gratification is the price.
+[0:28 - 0:30] You suffer a little now,
+[0:30 - 0:32] so your future self doesn't have to suffer much later.
+[0:32 - 0:35] So stop asking, why is this so hard?
+[0:35 - 0:36] It's hard because it matters.
+[0:36 - 0:39] Keep showing up and putting in that hard work.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:02] # 0५ } A
+[0:06] ointless
+[0:07] mL लू
+[0:08] eax,
+[0:08] acceptance!
+[0:11] wae
+[0:14] oing
+[0:15] 4A~4Gn
+[0:17] eee
+[0:20] without
+[0:22] progress
+[0:26] tae
+[0:26] wis
+[0:26] : jhts
+[0:26] aoe
+[0:27] delayed
+[0:28] Iprice,
+[0:30] | fam,
+[0:31] doesnit
+[0:36] cause

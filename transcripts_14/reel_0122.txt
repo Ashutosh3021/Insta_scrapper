@@ -1,0 +1,106 @@
+# model: ggml-large-v3
+========================================================================
+[122] https://www.instagram.com/reel/DXIyGooEYde/
+STATUS: OK
+DURATION: 0:35   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 17 of cutting as a university student, let's go.
+[0:03 - 0:05] Starting off the day with the best oats of all time.
+[0:05 - 0:07] Recipe dropping tomorrow.
+[0:07 - 0:09] Made a bunch of flashcards for the first study sesh.
+[0:09 - 0:11] Switched up the study spot and had some espresso.
+[0:11 - 0:12] Shout out bro for the alani.
+[0:12 - 0:14] The flavor was gas, not gonna lie.
+[0:14 - 0:16] Treadmill flashcards until my third class.
+[0:16 - 0:18] Had some tuna and rice after the lecture.
+[0:18 - 0:20] A little more studying before my final class.
+[0:20 - 0:22] All done for the day now.
+[0:22 - 0:23] Came home to a massive salad.
+[0:23 - 0:25] Had that with a Persian style spaghetti.
+[0:25 - 0:26] So, so good.
+[0:26 - 0:27] My sweet tooth was going crazy,
+[0:27 - 0:29] so I had this chocolate Oreo ice cream.
+[0:29 - 0:31] Low calorie, high protein, and delicious.
+[0:31 - 0:33] Prepped more ice cream for the week.
+[0:33 - 0:35] Check back tomorrow for day 18.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] SS — ाााक
+[0:00] Wel Catt——
+[0:01] iol
+[0:01] Uni
+[0:01] ber
+[0:01] rm 4
+[0:01] paver sity)
+[0:02] ~ at AE IEP
+[0:02] Met
+[0:02] Dist
+[0:02] igi
+[0:03] पल न
+[0:03] Day I? of Cutting
+[0:03] Uni Seudene Diet 7
+[0:03] a ow
+[0:03] Starting |
+[0:05] 414
+[0:05] time
+[0:06] ati
+[0:06] dr pping
+[0:07] buach
+[0:08] for
+[0:09] Sesh
+[0:09] EEX
+[0:10] GF \ study,
+[0:11] at am It
+[0:11] ESpresso
+[0:11] Gap,
+[0:12] ne 2
+[0:13] flavor,
+[0:14] lh lie
+[0:17] रहे,
+[0:17] & De hens
+[0:17] » and®
+[0:17] wth
+[0:18] Jian,
+[0:18] — कक. of
+[0:18] lecture
+[0:18 - 0:19] fee
+[0:19] tibia
+[0:19] ea =A
+[0:19] PEE)
+[0:19] 7-1 Ttudying)
+[0:19] 3६2
+[0:20] tli
+[0:20] lig (के
+[0:20] annie
+[0:20] eae
+[0:20] final |
+[0:22] : 60२९०
+[0:22] Lud
+[0:22] home
+[0:23] P< Se
+[0:24] Fi 4)
+[0:24] aye
+[0:24] Persian
+[0:25] CEE
+[0:25] रेस
+[0:25] sae
+[0:27] Rem
+[0:27 - 0:28] जन्मे
+[0:28] ने ५ पल्‍ने
+[0:28] on es
+[0:28] aie
+[0:28] Pir,
+[0:29] ice
+[0:29] 080 4)
+[0:29] ७७७४५ ५
+[0:30] खरा
+[0:30] calorie}
+[0:30] 1 gee %॥
+[0:31] eal
+[0:31] delicio
+[0:32] more
+[0:33] week
+[0:34] yMOrrow!
+[0:34] alts,

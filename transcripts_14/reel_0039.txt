@@ -1,0 +1,18 @@
+# model: ggml-large-v3
+========================================================================
+[39] https://www.instagram.com/reel/DY8jPa0xuoP/
+STATUS: OK
+DURATION: 0:06   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] yeah
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ever stress
+[0:00] कलर कर.
+[0:01] Ht A
+[0:04] 9 At
+[0:04] Bia |
+[0:04] Ben
+[0:06] Me ७७५

@@ -1,0 +1,61 @@
+# model: ggml-large-v3
+========================================================================
+[25] https://www.instagram.com/reel/DZl4FCMR7p5/
+STATUS: OK
+DURATION: 0:23   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] If you eat carbs, you should understand this.
+[0:02 - 0:05] Insulin sensitivity is how well your body responds to insulin.
+[0:05 - 0:09] Insulin helps move glucose from your blood into your muscles, fat, and liver cells,
+[0:09 - 0:11] where it could be used or stored.
+[0:11 - 0:15] Better insulin sensitivity means your body handles carbs more efficiently.
+[0:15 - 0:16] But how do we improve it?
+[0:16 - 0:21] Lift weights, walk after meals, sleep well, and stay at a healthy body fat.
+[0:21 - 0:23] Send this to someone who overcomplicates insulin.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Vetere
+[0:00] sll
+[0:00] eat
+[0:01] 4५185
+[0:01] alla के
+[0:02] INSU
+[0:02 - 0:03] ENSITIVITY
+[0:02 - 0:05] RESPONSE
+[0:03] tee
+[0:03] f pes YI
+[0:04] ‘INSULIN STEAL
+[0:04] / 40२
+[0:05] INSULIN SENSITIVITY
+[0:05] uli
+[0:06] ORS
+[0:06] लिंक
+[0:06] oe SS
+[0:06] elps
+[0:07] Bia
+[0:07] digs
+[0:09] bred |
+[0:09] liver >
+[0:10 - 0:11] wre
+[0:11] pes,
+[0:11] stored
+[0:12 - 0:15] BETTER CARB
+[0:12 - 0:15] HANDLING
+[0:13] Heh
+[0:14] Foe o,!
+[0:14] Bad |
+[0:15] EE) oe!
+[0:15] Aa ae
+[0:15] cient
+[0:16] HOW TO IMPROVE?!
+[0:16] etsy,
+[0:16] rf AN
+[0:17] weights
+[0:20] i ta
+[0:21] aS 2२७
+[0:21] San
+[0:21 - 0:23] STOP FEARING CARBS
+[0:22] plicat
+[0:23] ulin

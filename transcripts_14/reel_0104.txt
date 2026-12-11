@@ -1,0 +1,117 @@
+# model: ggml-large-v3
+========================================================================
+[104] https://www.instagram.com/reel/DXlXV0aEVyD/
+STATUS: OK
+DURATION: 0:39   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Day 28 of cutting as a university student, let's go!
+[0:03 - 0:05] Started off with a leftover osh and some honeydew melon.
+[0:05 - 0:08] Had some tea with a banana to fuel the first study session of the day.
+[0:08 - 0:11] Got tired from studying so we made some espresso for the leg day today.
+[0:11 - 0:15] We are training for the day 30 special, if you know you know.
+[0:15 - 0:20] Not gonna lie, during final season I never enjoy training but it also gives me an outlet to let out my stress.
+[0:20 - 0:22] I forgot to record the 30 minutes of stairs.
+[0:22 - 0:26] Came home to a massive bowl of potatoes, chicken, fruits, and a salad.
+[0:26 - 0:28] I have a final tomorrow so I really have to lock in.
+[0:28 - 0:29] Can't wait to be free.
+[0:29 - 0:31] We made another version of the baked oats.
+[0:31 - 0:33] This was a banana bread flavor.
+[0:33 - 0:34] So, so good.
+[0:34 - 0:36] I promise I'm gonna drop the recipes.
+[0:36 - 0:37] Even more studying.
+[0:37 - 0:38] Check back tomorrow for day 29.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] च्ड्ड्ड
+[0:00] ee तय
+[0:00 - 0:02] Day:28/of Cuttin
+[0:00 - 0:02] tox
+[0:01] Vie
+[0:01] iid
+[0:01] eae 2.
+[0:01 - 0:02] UnilStudent Diet
+[0:02] a अषण
+[0:03] _ eee
+[0:03] ~ i? Se
+[0:03] ad 4
+[0:03] he he
+[0:03] yee
+[0:04] — | मन्के,
+[0:04] चला.
+[0:06] with
+[0:07] न्ज्ब
+[0:07] the
+[0:09] tony:
+[0:09] “Pin,
+[0:09] from
+[0:09] Seeds
+[0:09] ref
+[0:09] eto
+[0:09] हक कै
+[0:10] pan’
+[0:10] some
+[0:11] leg
+[0:12] EPs
+[0:12] training
+[0:16] ~final™
+[0:19] Rae
+[0:19] / Sages. NOs
+[0:19] let
+[0:20] Pe ta
+[0:20] A वि?
+[0:20] ्यांगः
+[0:20] jot.
+[0:24] tat
+[0:25] fruits
+[0:26] AT od
+[0:26] ee कं
+[0:26] है * iv
+[0:29] cog
+[0:30] another
+[0:31] ahs.
+[0:31] ua ta
+[0:31] eas
+[0:31] fens
+[0:31] 1.00
+[0:31] dp ing बह
+[0:31] ~ sea
+[0:31] 2d i
+[0:31] tig
+[0:31] aye
+[0:31] aes
+[0:32] 325
+[0:32] ret
+[0:32] ६2:97:
+[0:32] She
+[0:32] yah
+[0:32] ३2४
+[0:32] 1 mt
+[0:32] rhe
+[0:32] anana}.
+[0:32] sof
+[0:32] (मैं ३६
+[0:33] 8:५६
+[0:33] hal
+[0:34] ae er
+[0:34] ४५४
+[0:34] per
+[0:34] End
+[0:34] ००% कै
+[0:34] Sn ao
+[0:34] is 2#प
+[0:34] ‘sey
+[0:34] Ane
+[0:34] ९ 0१
+[0:34] aoe
+[0:34] eit
+[0:34] 011] My.
+[0:34] ५५१,
+[0:34] PADS
+[0:35] fe el i
+[0:35] drop
+[0:36] fe ite at
+[0:36] Eve
+[0:37] Check a
+[0:38] day

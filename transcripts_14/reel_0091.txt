@@ -1,0 +1,86 @@
+# model: ggml-large-v3
+========================================================================
+[91] https://www.instagram.com/reel/DX3Q_IDxBFA/
+STATUS: OK
+DURATION: 0:32   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Day 34 of cutting as a student, let's go.
+[0:02 - 0:04] Started the day with eggs and honeydew melon,
+[0:04 - 0:08] green and gold kiwis, 90 minutes of treadmill flashcards,
+[0:08 - 0:10] came home to delicious Oreo ice cream,
+[0:10 - 0:13] chickpeas for the fiber, got our daily dose of vitamin D,
+[0:13 - 0:14] then the best part of the day,
+[0:14 - 0:17] we had to get to the barbecue cooking up some jujube kebab.
+[0:17 - 0:19] Look at this beautiful view.
+[0:19 - 0:20] Doesn't get much better than this.
+[0:20 - 0:22] Had to grab a bite before we headed in.
+[0:22 - 0:24] Look at the full plate though.
+[0:24 - 0:26] No one does it like the Hoosman household.
+[0:26 - 0:28] Can't forget the Persian style yogurt.
+[0:28 - 0:30] Went for a walk to burn off the calories.
+[0:30 - 0:32] Check back tomorrow for day 35.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] i डे
+[0:01] con
+[0:01] Day
+[0:01] Student
+[0:01] हू D
+[0:01] dent
+[0:02] Day24of Cutting |
+[0:02] tas
+[0:02] fo fo)
+[0:03] 5७७
+[0:04] Cer
+[0:04] 0० यो
+[0:06] 580
+[0:06] 80 ४ 38
+[0:06] है 3०८ यमन
+[0:06] VAM
+[0:07] वन 988
+[0:07] y re
+[0:07] lock in
+[0:08] Ade
+[0:08] a al
+[0:08] 097
+[0:09] am As!
+[0:09] age
+[0:09] जे Rt
+[0:09] ALS
+[0:09] Oreo
+[0:10] Chi
+[0:10] eas
+[0:12] dose
+[0:13] Then
+[0:14] ithe
+[0:15] क्र
+[0:15] PP get
+[0:16] cooking
+[0:19] किक
+[0:19] ™'Doesn
+[0:20] hha:
+[0:20] el मी
+[0:20] than
+[0:22] ded
+[0:23] tes
+[0:23] है. जल
+[0:23] गे नह
+[0:23] Ate
+[0:23] ithe»
+[0:24] cede 2
+[0:24] LN Ke)
+[0:24] Pig
+[0:24] me Pe)
+[0:25] sie जाई
+[0:25] rar सीट ++$
+[0:26] are fl
+[0:26] VvrKr
+[0:26] rho
+[0:26] eas
+[0:26] है ५ household
+[0:27] SR a
+[0:27] Persian
+[0:30] हि ij
+[0:30] है ४

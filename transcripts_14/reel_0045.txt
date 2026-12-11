@@ -1,0 +1,74 @@
+# model: ggml-large-v3
+========================================================================
+[45] https://www.instagram.com/reel/DYzmsK_xtU_/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] Stop crying over the scale.
+[0:01 - 0:04] Assuming you're truly in a calorie deficit, you did not get fat overnight.
+[0:04 - 0:08] If your weight is higher the next morning, it's usually because food is still sitting in your gut.
+[0:08 - 0:13] In addition, glycogen and sodium will hold on to water, causing the scale to read higher than normal.
+[0:13 - 0:18] Bad sleep, stress, hard training, and digestion timing can also make you hold more water.
+[0:18 - 0:20] Stop judging progress from one random morning weigh-in.
+[0:20 - 0:24] Instead, analyze the overall trend throughout the week and adjust accordingly.
+[0:24 - 0:27] Send this to a friend who thinks eating at night will turn them into a sumo wrestler.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] FV(OOES THE SCALE
+[0:00] REASE DURING YOUR CUT?
+[0:00] ary
+[0:00] Cryl
+[0:01] Coy
+[0:01] SCALE
+[0:01] iP BUAING YOUR CUT?
+[0:02] rie deficit
+[0:02] Fi है)!
+[0:02] = Wes
+[0:02] uly,
+[0:02 - 0:04] Ensure you are ACTUALLY
+[0:03] inacalorie deficit
+[0:03] lah
+[0:03] defeci
+[0:04] ina का deficit
+[0:04] iia
+[0:04] बना
+[0:05] Food waste
+[0:05] in your gut
+[0:05] het;
+[0:06] Mornin
+[0:07] because;
+[0:08] ing
+[0:09] ‘add
+[0:10] sodium
+[0:11] Dees
+[0:11] Glycogen +sodium
+[0:11] hold water
+[0:11] WELW
+[0:12] Fis
+[0:13] क्र
+[0:13] 11011119|
+[0:15] training:
+[0:16] min
+[0:17] वि कक
+[0:17] Stress holds water
+[0:17] Toe
+[0:18] ‘allie
+[0:18 - 0:20] One bad weigh in
+[0:18 - 0:20] doesn’t define you
+[0:19] 1e ba
+[0:19] i Ml
+[0:19] from
+[0:20] 9 lala a
+[0:20] 110111॥ ६
+[0:21] Instead
+[0:21 - 0:23] Record the trend over
+[0:21 - 0:23] weeks and months
+[0:23] अमल.
+[0:23] adjust
+[0:24] है थे
+[0:24] end
+[0:26] पु N
+[0:27] hese
+[0:27] wrestler

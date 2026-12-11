@@ -1,0 +1,183 @@
+# model: ggml-large-v3
+========================================================================
+[121] https://www.instagram.com/reel/DXKN8kLkTix/
+STATUS: OK
+DURATION: 0:43   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] I lost 100 pounds eating this every morning.
+[0:02 - 0:03] Let me show you how to make it.
+[0:03 - 0:04] Blend 80 grams of quick oats.
+[0:04 - 0:07] This increases the surface area to volume ratio
+[0:07 - 0:08] so you could add more water.
+[0:08 - 0:10] Add around 600 grams of water.
+[0:10 - 0:11] I use three Splenda packets.
+[0:11 - 0:13] Add as much cinnamon as you want.
+[0:13 - 0:15] This will also improve digestion.
+[0:15 - 0:16] Add some salt.
+[0:16 - 0:17] This will help bring out the flavor.
+[0:17 - 0:20] Then we will start cooking this on a medium to high heat.
+[0:20 - 0:21] Once it starts boiling,
+[0:21 - 0:23] we're gonna keep stirring until we have a thick consistency.
+[0:23 - 0:25] Then let it cool for five minutes.
+[0:25 - 0:26] This will thicken it even more
+[0:26 - 0:28] until we have a jiggly type consistency.
+[0:29 - 0:30] Now we could give it some more flavor.
+[0:30 - 0:32] Add 16 grams of powdered peanut butter,
+[0:32 - 0:35] one scoop of chocolate protein, and some bananas on top.
+[0:35 - 0:37] Now the most game-changing step.
+[0:37 - 0:38] Drown that in sugar-free maple syrup.
+[0:38 - 0:39] Look at that.
+[0:39 - 0:41] High protein, high fiber, high volume.
+[0:41 - 0:43] Share this with your friends because...
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Ibsdowneatingy HtlS)
+[0:00] pgoteinyinighvtiner|keeps\yourfull
+[0:01] lbs;
+[0:01] downleatingyl
+[0:01] High eel
+[0:01] age keeps =
+[0:01] La ary
+[0:01] eit
+[0:02] gauging THIS
+[0:02] Ag Rte
+[0:02] ial ull
+[0:02] हैँ
+[0:02] नी os 7
+[0:03] ae MA
+[0:03 - 0:07] oat 80g blended! uick oats
+[0:04] Ad gnaeinicoat हे
+[0:05] cos
+[0:05] incre.
+[0:05] A YLOT
+[0:05] Sit
+[0:06] wr 4,
+[0:06] Se इस.
+[0:06] area
+[0:06] Sia
+[0:06 - 0:09] TAYLOR.
+[0:07] peared
+[0:07] nal
+[0:08] Water:Oats
+[0:08] water
+[0:09] Waten.Wats
+[0:10] Snestoner
+[0:11] Sweetener
+[0:11] packets
+[0:12] ५ Cinnamon
+[0:12] Ei 3
+[0:12] “eas
+[0:13] you
+[0:14] impro
+[0:15] Cinnamon
+[0:15] Add
+[0:16] Salt
+[0:16] Will>
+[0:17] avo
+[0:18] OTS
+[0:18] =) Se) ee | 2७
+[0:18] NLS
+[0:18] 745
+[0:18] —_ 1, Es 29 on
+[0:18 - 0:20] —Stir-on:medium-high.Heat_
+[0:19] dium=f
+[0:19] eat.
+[0:20] ay | es Ee |
+[0:20] = pes
+[0:20] ia 44
+[0:20] २७००८
+[0:20] a Once
+[0:21] SES
+[0:21] hitieat
+[0:21] <<a boiling,
+[0:21 - 0:23] Stiron:medium=high
+[0:22] toe aaa es aaron
+[0:22] heat
+[0:22] ication!
+[0:22] until
+[0:23] eee
+[0:23] i ee
+[0:23] wie
+[0:23] hdl
+[0:23] <=CONSISteNCy =
+[0:24 - 0:25] =-Stinoimediunhigh Heat-
+[0:25] oo अब: जबतूहत
+[0:25] ote
+[0:25] = Saas
+[0:25] ब्न्का
+[0:26] es to thicken
+[0:26] क्र
+[0:26] जय) उमंग
+[0:27] utes
+[0:27] thicken
+[0:27] have
+[0:28] Isiste’
+[0:28] 1८५
+[0:28 - 0:29] Cool for S minutes to thicken
+[0:30] fla
+[0:30] ४017
+[0:30 - 0:31] powder.
+[0:30 - 0:32] {scoop chacolatelprotein
+[0:30 - 0:34] 16g powdered peanut butter
+[0:31] 16g powdered!
+[0:31] peanit
+[0:31] ram
+[0:31] wip 1३
+[0:31 - 0:32] butter,
+[0:32] Pat
+[0:33] jan
+[0:33] ६21]
+[0:33] ८ कं.
+[0:33] locolat
+[0:33] Pru
+[0:33] bas
+[0:33] ३३०
+[0:33] "७०३४ er Ss
+[0:33 - 0:35] scoop chocolate proteinjpowder
+[0:34] 15000] chocolate)
+[0:34] powder
+[0:34] ibanan
+[0:34] inana
+[0:35] 16 g powdered peanuts
+[0:35] 1ba
+[0:35] WP we
+[0:35] 49५27
+[0:35] Ri a
+[0:36] Sugar अर syrup
+[0:36] AEE
+[0:36] 60007"
+[0:36] 1000 HER
+[0:36] MINED ©
+[0:36] game-chang
+[0:36] weil खली की |
+[0:37] हे ag
+[0:37] 10113:
+[0:37] ane
+[0:37] bet
+[0:37] are
+[0:37 - 0:38] Sugar free maple syrup Ss
+[0:38] Sins
+[0:38] Tug at
+[0:38] nee
+[0:38] 9. कई.
+[0:38] see
+[0:39] High fiber
+[0:39] २४3
+[0:39] hat
+[0:39 - 0:41] High protein
+[0:40] Pe ae aod
+[0:40] oHighifil
+[0:40] बता) olu
+[0:40] 2 Wg
+[0:41] (am fiber
+[0:41] High
+[0:41] Ime
+[0:41] Véhgine
+[0:42] (डे and save
+[0:42] vase
+[0:42] with"
+[0:43] SHENAE
+[0:43] eave
+[0:43] because
