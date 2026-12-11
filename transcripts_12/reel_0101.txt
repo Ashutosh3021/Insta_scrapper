@@ -1,0 +1,92 @@
+# model: ggml-large-v3
+========================================================================
+[101] https://www.instagram.com/reel/DfiPyahBAo1/
+STATUS: OK
+DURATION: 0:44   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Posture is ruining your craniofacial development, so how can we fix it?
+[0:03 - 0:06] I'll be going over the three biggest posture issues that you need to change,
+[0:06 - 0:08] as well as fixes for all of them at the end.
+[0:08 - 0:10] So send this to someone that needs to fix their posture.
+[0:10 - 0:12] The first one is thoracic rounding and shoulder positioning.
+[0:12 - 0:14] We want to make sure that our shoulders are going to be stacked over our ribs,
+[0:14 - 0:17] and we want to make sure that our upper back isn't excessively rounded.
+[0:17 - 0:20] Fixing these will make you appear taller, as well as make your frame look a lot more broad.
+[0:20 - 0:22] The second one is going to be a forward head posture.
+[0:22 - 0:25] We want to make sure that our ears are stacked over our shoulders, so our spine can be aligned.
+[0:25 - 0:28] Without this, you're going to be losing out on a lot of counterclockwise rotation,
+[0:28 - 0:30] as well as craniofacial development.
+[0:30 - 0:31] The third one is a pelvic tilt.
+[0:31 - 0:35] We want to make sure that our ribs, pelvis, knees, and ankles are all stacked over each other.
+[0:35 - 0:39] This is super important for height overall, and is important for an overall even posture.
+[0:39 - 0:42] Here I've included a full posture routine that you can do every single day,
+[0:42 - 0:44] so screenshot or save the video so you can come back to it.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:02] THE |ONLY{GOOD
+[0:00 - 0:02] POSTURE|GUIDE
+[0:00 - 0:02] “a TIKTOK
+[0:01] ON WTIKT OK
+[0:04] 7 YEARS ON
+[0:04] LOOKSMAX FORUMS
+[0:05] AND F ४-5
+[0:05 - 0:07] 3 MOST
+[0:05 - 0:07] COMMON
+[0:05 - 0:07] POSTURE|MISTAKES
+[0:06] hae
+[0:06 - 0:07] AND FIXES
+[0:08] हु ९
+[0:08] $0 SEND THIS
+[0:09] NEEDS TO FIX
+[0:10] THE FIRST ONE
+[0:11] ROUNDING
+[0:12] HOULDER
+[0:13] OUR
+[0:14] BE STACKED
+[0:15] TO MAKE
+[0:16] हु 3
+[0:16] "EXCESSIVELY
+[0:16] ROUNDED
+[0:17] FIXING THESE WILL
+[0:18] MAKE YOU
+[0:19] MAKE YOUR FRAME
+[0:20] MORE
+[0:21] A FORWARD HEAD
+[0:22] MAKE
+[0:23] ARE STACKED OVER
+[0:24] SO OUR SPINE
+[0:25] CAN BE
+[0:26] WITHOUT THIS YOU'RE
+[0:27] ROTATION
+[0:27 - 0:28] OF COUNTERCLOCKWISE
+[0:29] FACIAL
+[0:29] DEVELOPMENT
+[0:30] THE THIRD ONE
+[0:31] TIL
+[0:32] RIBS
+[0:33] PELVIS KNEES
+[0:34] AND ANKLES ARE
+[0:35] हैः
+[0:35] EACH
+[0:36] IMPORTANT FOR HEIGHT
+[0:36] 522
+[0:37] AND IS IMPORTANT
+[0:37] ५2८
+[0:38] FOR AN OVERALL
+[0:39] HERE I'VE INCLUDED
+[0:40] POSTURE
+[0:41] \T YOU CAN
+[0:42] .d with,
+[0:42] Keep he
+[0:42] ७०७६
+[0:42] Pull shout
+[0:42] exhale and
+[0:42] + Hold
+[0:42] Ears over shoul
+[0:42] Improves uj
+[0:42] Opens tight hip flex
+[0:42] SCREENSHOT OR
+[0:43] E THE VIDEO
+[0:44] COME

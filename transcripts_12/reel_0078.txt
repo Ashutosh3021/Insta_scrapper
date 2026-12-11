@@ -1,0 +1,194 @@
+# model: ggml-large-v3
+========================================================================
+[78] https://www.instagram.com/reel/DfvKwCrBeNz/
+STATUS: OK
+DURATION: 0:54   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] KY065 will make you taller, but are the side effects really worth the risk? Well,
+[0:04 - 0:07] I did all the research so you don't have to, let's jump right into it.
+[0:07 - 0:13] KY065 will make you taller by inhibiting two things, firstly CDK8 and then secondly CDK19.
+[0:13 - 0:17] This reduces the amount of abnormal STAT1 you are getting. If this doesn't make any sense to you,
+[0:17 - 0:21] don't worry, I will be explaining it in a way that you will 100% be able to understand.
+[0:21 - 0:26] A reduction in abnormal STAT1 signaling causes your chondrocytes to divide less frequently.
+[0:26 - 0:30] This is good because what's going to happen is they will have more time to mature
+[0:30 - 0:33] before eventually being replaced by bone. This is a very simplified version of it,
+[0:33 - 0:35] read on screen if you want to know actually what's up.
+[0:35 - 0:39] The height growth aspect of this is verified by a study we have on mice
+[0:39 - 0:43] where they grew longer femurs, but is it really worth it even though all of this sounds awesome?
+[0:43 - 0:47] Well, there are actually so many side effects that I will not be covering any of them,
+[0:47 - 0:50] I'll throw them all up on screen right now. Too many for me man, I'll be honest,
+[0:50 - 0:54] there are way better alternatives to grow taller, this is probably not your best option.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] a WILL)}MARE
+[0:02] BUT ARE THE
+[0:02 - 0:03] 7 YEARS ON
+[0:02 - 0:03] LOOKSMAX FORUMS.
+[0:03] SIDE EFFECTS'REALL’
+[0:05] ALL THE
+[0:05] RESEA!
+[0:07] 815।
+[0:07] ॥९19,
+[0:07] HELPING RI
+[0:07] RYOGS5,WILL MARE
+[0:07 - 0:08] NORMALS
+[0:07 - 0:08] STAT1'SIGNALIN'
+[0:07 - 0:09] ISTAN|EXRERIMENTALXCOMPOUND,
+[0:07 - 0:09] INHIBITS\C
+[0:08] Hel
+[0:08] PINGJRI
+[0:08] y, UCM
+[0:08] WILL MARE
+[0:08 - 0:09] 8YANDICDK19)
+[0:09] inte
+[0:09] BNORMALS
+[0:09] 51611
+[0:09] IGNALING!
+[0:09] YOU TALLER 9
+[0:10] CDKS8 AND’
+[0:11] FIRSTLY CDK AND}
+[0:12] THEN SECONDLY CDK
+[0:14] AMOUNT
+[0:15] OF ABNORMAL 5
+[0:16] IF THIS DOESNT,
+[0:18] DON'T WO!
+[0:21] A “कै,
+[0:21] NJIN
+[0:23] 1n enzyme involv
+[0:23] Reduces STAT1 activation: Specifically reduc
+[0:23] ss chond
+[0:23] ५0७ development: All
+[0:23] es 8
+[0:23] properly soit
+[0:23] an ४
+[0:23] ss bone len
+[0:23] th: Researc!
+[0:23] observed |
+[0:23] ABNORMAL
+[0:23 - 0:24] ved in abnormal
+[0:23 - 0:24] ९ replaced by bone.
+[0:23 - 0:24] SIGNALING
+[0:23 - 0:25] Inhibits CDK8: Block
+[0:23 - 0:25] ells
+[0:23 - 0:25] ‘mally,
+[0:23 - 0:26] growth plate signaling,
+[0:23 - 0:26] STATI
+[0:23 - 0:26] hich i
+[0:23 - 0:26] horylation at Ser727,
+[0:23 - 0:26] achondroplasia,
+[0:23 - 0:26] Impr
+[0:23 - 0:26] tila
+[0:23 - 0:26] to mature and enlarge more normally
+[0:23 - 0:26] rtilage devel
+[0:23 - 0:26] ores growth plate function: Helps ८
+[0:23 - 0:26] Incre:
+[0:23 - 0:26] /ed longer femurs
+[0:23 - 0:26] in mice with achondroplasia.
+[0:24] Inhibit:
+[0:24] Bic
+[0:24] an en:
+[0:24] 1 plat
+[0:24] STAT} activation
+[0:24] all
+[0:24] edi
+[0:24] lation at 5६
+[0:24] nondri
+[0:24] lopment:
+[0:24] natur
+[0:24] nd enlar
+[0:24] more ni
+[0:24] rtilage di
+[0:24] pre
+[0:24] Increases bone (शाह!
+[0:24] searcher
+[0:24] in mi
+[0:24] ith
+[0:24] CAUSES
+[0:24] CHONDROCYTES
+[0:24 - 0:25] phot
+[0:24 - 0:26] ly reduc
+[0:25] Reduces STAT1 activation:
+[0:25] specifically reduc
+[0:25] archers observed longer femurs
+[0:25 - 0:26] शा enzyme involved in abnormal
+[0:25 - 0:26] chondri
+[0:25 - 0:26] yte development: Allows
+[0:25 - 0:26] properly so it can be replaced by bone.
+[0:25 - 0:26] ss bone length: Re:
+[0:25 - 0:26] TO DIVIDE Ro
+[0:26] Inhibits CDK
+[0:26] Block
+[0:26] Reduces STAT a
+[0:26] tivation: Specifical
+[0:26] phi
+[0:26] din
+[0:26] ores gi
+[0:26] arc
+[0:26] serv
+[0:27] THIS IS “~~
+[0:28] mame \
+[0:30] <2 cD
+[0:31] ce cD
+[0:32] arc
+[0:32] rs obser
+[0:32 - 0:34] Inhibits CDK
+[0:32 - 0:34] Bloch
+[0:32 - 0:34] rol
+[0:32 - 0:34] ation:
+[0:32 - 0:34] phi
+[0:32 - 0:34] १४ longer femurs
+[0:32 - 0:35] शा enzyme involved in abnormal
+[0:32 - 0:35] rowth plate signaling.
+[0:32 - 0:35] Reduces STAT1 acti
+[0:32 - 0:35] vation: Specifically redu
+[0:32 - 0:35] hich is
+[0:32 - 0:35] d in
+[0:32 - 0:35] phorylation at Ser
+[0:32 - 0:35] achondroplasia.
+[0:32 - 0:35] Impr
+[0:32 - 0:35] chondri
+[0:32 - 0:35] tila
+[0:32 - 0:35] ells
+[0:32 - 0:35] yte development: Allows
+[0:32 - 0:35] to mature and enlarge more normally
+[0:32 - 0:35] wth plate function: Helps ८
+[0:32 - 0:35] rtilage devel
+[0:32 - 0:35] properly so it can be replaced by bone.
+[0:32 - 0:35] Incre:
+[0:32 - 0:35] ss bone length: Re:
+[0:32 - 0:35] in mice with achondroplasia.
+[0:33] ores gi
+[0:33] ह 5 ै
+[0:33] VERY
+[0:33] VERSION
+[0:33 - 0:35] archers observed longer femurs
+[0:34] th plate
+[0:34] naling
+[0:34] function: Helps c
+[0:34] s bon
+[0:34] srchers obser
+[0:34] length: Re
+[0:34] you _
+[0:34 - 0:35] $ STATL
+[0:35] Inhibits CDK8: Block
+[0:35] pho:
+[0:35] proper
+[0:35] arch
+[0:35] KNOW cin
+[0:36] THE HEIGHT
+[0:37] Is 2 BY;
+[0:39] WHERE THEY GREW.
+[0:40] by 3
+[0:41] BUT IS _
+[0:42] v के
+[0:45] TWILL
+[0:46] NOT rm covenneN
+[0:47] rk > N THEM
+[0:48] SCREEN RIGHT NOW
+[0:49] TOO MANY,FOR
+[0:51] TTER:
+[0:52] सछु
+[0:52] GROW
+[0:53] THIS IS

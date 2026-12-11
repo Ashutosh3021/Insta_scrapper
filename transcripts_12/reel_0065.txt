@@ -1,0 +1,28 @@
+# model: ggml-large-v3
+========================================================================
+[65] https://www.instagram.com/reel/Df0Z_lFJnfN/
+STATUS: OK
+DURATION: 0:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Another compound you might have heard of that acts a little bit differently than everything
+[0:03 - 0:05] on this list is Abaloperitide.
+[0:05 - 0:08] This one's pretty interesting because the theory here is that you can actually inject
+[0:08 - 0:11] it wherever you want after suture closure and still grow bone there.
+[0:11 - 0:16] It does this through PTH1R signaling, an increase in this makes it so your osteoblasts or your
+[0:16 - 0:21] bone building cells are acting more efficiently, more rapidly, and dividing more.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] oman «
+[0:01] — 1००७ \
+[0:02] serena
+[0:03] acompoundthatactse,
+[0:05] This one's pretty “A
+[0:07] teorynereis A
+[0:09] REVER
+[0:09 - 0:11] है Fullvideoonmy YouTube >
+[0:11] and stillgrow
+[0:20] FULIAVIDEO
+[0:20] Y OUTUBE
+[0:20] cogs

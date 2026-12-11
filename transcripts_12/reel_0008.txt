@@ -1,0 +1,37 @@
+# model: ggml-large-v3
+========================================================================
+[8] https://www.instagram.com/reel/DgqXyRSPUsA/
+STATUS: OK
+DURATION: 0:19   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Never buy something on Indiamart unless you're spending the five seconds to check these three things.
+[0:04 - 0:09] Firstly, you need to check if your Indiamart seller has very good ratings and reviews and potentially pictures.
+[0:09 - 0:13] Secondly, you need to verify that Indiamart has checked them as a verified exporter as well as seller.
+[0:13 - 0:16] And probably the most important thing is you need to check what the price is.
+[0:16 - 0:19] If it's too good to be true, odds are it's too good to be true.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] DONT GET,
+[0:00] SCAMMED!
+[0:01] 7 YEARS
+[0:01] LOOKSMAX FORUMS
+[0:01] दर्ज
+[0:01] UNLESS YOU'R'
+[0:01] SPENDING
+[0:02] THE FIVE SECONDS
+[0:03] THESE THREE THINGS
+[0:04] a ‘Nas
+[0:06] on 4
+[0:07] AND REVIEWS AND
+[0:09] SECONDL
+[0:11] ्ठु
+[0:11] HAS | THEM
+[0:13] ore)
+[0:13] EXPORTER AS WELL
+[0:13] yas
+[0:15] YOU|NEED a
+[0:15 - 0:16] 3 (MOST IMPORTANT)
+[0:16] CHECK mat THE
+[0:17] GOOD TO BE

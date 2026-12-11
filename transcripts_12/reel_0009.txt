@@ -1,0 +1,12 @@
+# model: ggml-large-v3
+========================================================================
+[9] https://www.instagram.com/reel/DgnorKmBfO_/
+STATUS: OK
+DURATION: 0:11   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:11] Thanks for watching!
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[no on-screen text found]

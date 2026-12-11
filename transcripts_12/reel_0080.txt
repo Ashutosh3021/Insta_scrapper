@@ -1,0 +1,97 @@
+# model: ggml-large-v3
+========================================================================
+[80] https://www.instagram.com/reel/DftLAFLh-Zj/
+STATUS: OK
+DURATION: 0:37   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Bro, why would someone take growth hormone after their plate's closed, bro?
+[0:03 - 0:04] Are you a complete idiot?
+[0:04 - 0:08] People take growth hormone after plate closure because of muscle cell proliferation as well
+[0:08 - 0:09] as muscle hyperplasia.
+[0:09 - 0:13] You're basically creating new muscle cells that, when stacked with an anabolic like testosterone,
+[0:13 - 0:15] you're actually able to grow them at a faster rate.
+[0:15 - 0:18] This is going to make you look way more jacked and also add so much dimorphism.
+[0:18 - 0:22] You're adding new muscle cells to places that you're not even training, and these aren't
+[0:22 - 0:24] even able to be grown very efficiently through hypertrophy.
+[0:24 - 0:27] So when you stack them with an anabolic, you're just going to get really, really jacked.
+[0:27 - 0:28] That's kind of how that works.
+[0:28 - 0:30] And you don't even need a high dose for this.
+[0:30 - 0:32] You can do something like four IUs for three months.
+[0:32 - 0:35] And I just don't understand when people, oh, my plates are closed, I shouldn't take it.
+[0:35 - 0:36] Dude, you're an idiot.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] ham
+[0:02] after,
+[0:02] AFTER THEIR PLATE:
+[0:03] Le. 4
+[0:03] YEARS ON
+[0:03] <SMAX FORUMS,
+[0:03] CLOSE BRO
+[0:04] Lan
+[0:04] COMPLETE IDIOT
+[0:05] HORMONE “है
+[0:05] PLATE
+[0:05 - 0:06] Wich
+[0:06] CLOSURI
+[0:07] LE GI
+[0:07] CELL
+[0:07 - 0:08] WTH
+[0:07 - 0:08] ‘GROWTH HORMONE (GH) BINDS TO GH RECEPTORS
+[0:07 - 0:08] INCREASES IGF-1 PRODUCTION (PRIMARILY IN THE LIVER AND LOCALLY
+[0:07 - 0:08] {GF-1 BINDS TO SATELLITE CELL RECEPTORS
+[0:07 - 0:08] ACTIVATES DORMANT SATELLITE CELLS
+[0:07 - 0:08] INCREASES SATELLITE CELL PROLIFERATION
+[0:07 - 0:08] SSATELLITE CELLS DIFFERENTIATE INTO MYOBLASTS
+[0:07 - 0:08] MYOBLASTS (NEW MUSCLE CELLS) FUSE WITH EXISTING MUSCLE FIBERS
+[0:07 - 0:08] [ADDS NEW MYONUCLE! TO MUSCLE FIBERS
+[0:07 - 0:08] NCREASES THE MUSCLE FIBER'S CAPACITY FOR PROTEIN SYNTHESIS
+[0:07 - 0:08] SUPPORTS GREATER LONG-TERM MUSCLE HYPERTROPHY
+[0:07 - 0:09] N MUSCLE)
+[0:08] AUSCLE GR
+[0:08] ice
+[0:08] AS WELL
+[0:09] AUSC
+[0:09 - 0:10] MUSCLE HYPERPLASIA | IsTHE FORMATION OF NEW
+[0:09 - 0:10] MUSCLE FIBERS, RATHER THAN THE
+[0:09 - 0:10] ENLARGEMENT OF EXISTING ONES.
+[0:09 - 0:10] ‘THESE NEW CELLS ARE VERY SMALL AND TAKE
+[0:09 - 0:10] TIME TO GROW AND CANNOT BE GROWN
+[0:09 - 0:10] EFFICENTLY (WILL TAKE VERY LONG)THROUGH
+[0:09 - 0:10] NORMAL HYPERTORPHY TRAINING THAT IS WHY
+[0:09 - 0:10] GH STACKS WELL WITH ANABOLICS
+[0:10] ERF
+[0:10] YOU'RE BASICALLY
+[0:11] WHEN STACKED WITH
+[0:12] ¢ JOLIC LIKE
+[0:13 - 0:14] TESTOSTERONE
+[0:14] TO GROW THEM
+[0:15] RATE
+[0:16] MAKE YOU LOOK
+[0:17] ex OD
+[0:17] Peat
+[0:17] AND ALSO ADD
+[0:19] a> y ३
+[0:22] ABLE TO
+[0:23] ind
+[0:24] Nuns
+[0:24] HYPERTROPHY
+[0:25] STACK THEM WITH
+[0:26] ivy On
+[0:26] atl 7
+[0:26] YOU'RE JUST GONNA
+[0:32] 4 1U/
+[0:32] LLARII
+[0:32 - 0:35] + BERBERINE (BEFORE HIGH CARB MEALS
+[0:32 - 0:35] 500MG)
+[0:32 - 0:35] ‘+ ELECTROLYTES (POTASSIUM,
+[0:32 - 0:35] MAGNESIUM)
+[0:33] DON'T
+[0:33] WHEN
+[0:33 - 0:34] 4 1U/DAY
+[0:34] PLATES
+[0:35] AIL
+[0:35] LLAR
+[0:35 - 0:36] IT DUDE YOU'RE

@@ -1,0 +1,71 @@
+# model: ggml-large-v3
+========================================================================
+[74] https://www.instagram.com/reel/DfxpMZdBPwl/
+STATUS: OK
+DURATION: 0:38   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Have you noticed that your favorite looks max influencer has acne with almost no redness or
+[0:04 - 0:08] discoloration? Well that's because they have an understanding over post acne discoloration. I will
+[0:08 - 0:12] be going over every fix for that in today's video. The two things we will be covering in this video
+[0:12 - 0:18] is firstly post acne redness and then secondly post acne hyperpigmentation. Lasers are going to
+[0:18 - 0:22] be the most effective treatment for post acne redness. I have all of them on screen right now.
+[0:22 - 0:26] Here is a list of topicals that are very very good as well as other things that you could throw in.
+[0:26 - 0:32] For post acne hyperpigmentation we have pigment inhibitors, exfoliants, retinoids, as well as
+[0:32 - 0:36] chemical peels and lasering. There is an AM and PM skincare routine for both
+[0:36 - 0:38] prescription and non-prescription skincare.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ay NOTICED
+[0:00 - 0:01] NEVER HAVE BAD)SKIN
+[0:00 - 0:01] EVER AGAIN
+[0:01] MAX INFLUENCER
+[0:01 - 0:03] 7 YEARS ON
+[0:01 - 0:03] LOOKSMAX FORUMS
+[0:02] verythink
+[0:02] HAS ACNE WI
+[0:03] pre
+[0:03] rrythin\
+[0:03] ALMOST NO REDNESS
+[0:04] OR DISC! OLORATION
+[0:05] WELL = 5
+[0:05] BECAUSE
+[0:06] UNDERSTANDING
+[0:08] DISCOLORATION
+[0:09] GOING O'
+[0:09] vaxievny
+[0:10] IN TODAY, की
+[0:10] क्ष्ः
+[0:11] THE TWO ~,
+[0:13] FIRSTLY श्र ACNE
+[0:13] हाँ
+[0:14] Nothing in this video is
+[0:14] medical advice
+[0:15] SECONDL
+[0:16] POST ACNE)
+[0:16 - 0:17] HYPERPIGMENTATIO
+[0:18] LASERS ARE |
+[0:19] MOST EFFECTIVE
+[0:19] TREATMEN ¥
+[0:22] rf है
+[0:22] SCREEN RIGHT NO) Ww
+[0:23] all
+[0:23] LIST OF TOPI
+[0:23] हैँ
+[0:25] १००
+[0:25] OTHER THINGS THAT,
+[0:27] / शी सै
+[0:28] ae 2
+[0:30] \ gli
+[0:30] हक, यह,
+[0:31] EXFOLIANTS|
+[0:32] AS me r
+[0:33] CHEMICAL care AN >
+[0:33] ब्लू
+[0:34] HERE IS ANS a + 1
+[0:35] SKINCARE —
+[0:36] ॉ 533
+[0:36] FOR BOTH का
+[0:36 - 0:37] PRESCRIPTION
+[0:38] Pes tee % %

@@ -1,0 +1,42 @@
+# model: ggml-large-v3
+========================================================================
+[72] https://www.instagram.com/reel/DfxpiZ6B5K3/
+STATUS: OK
+DURATION: 0:18   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] People leaving hate comments on your videos are the same people that are slamming boxes
+[0:03 - 0:04] of Twinkies in their mom's basement.
+[0:04 - 0:05] You can even look at my comments for an example.
+[0:05 - 0:09] I've never seen someone that has posted their face on their account leave a hate comment
+[0:09 - 0:11] on my page, and I make free looks max guides.
+[0:11 - 0:14] So don't let people's words get to you, and no matter what you do, people are going to
+[0:14 - 0:17] hate, so you might as well do what you want to do, because everyone's going to hate at
+[0:17 - 0:18] the end of the day regardless.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] PEOPLE 551 HATE
+[0:01] VIDEOS
+[0:02] PEOPLE THAT 4)
+[0:03] TWINKIES
+[0:04] 100: EVEN
+[0:05] COMMENTS 1 AN
+[0:06] I'VE) -8 SEEN
+[0:07] THAT HAS 5.7
+[0:09] ity if
+[0:10] 17 LOOKS MAX
+[0:11] eam
+[0:11 - 0:12] sall
+[0:11 - 0:12] GUIDES @demarcusknow
+[0:12] = Tae
+[0:12] eens
+[0:12] WORDS GET
+[0:13] 130 NO MATTER
+[0:14] peor - ARE GONNA
+[0:15] SOYOU 00)
+[0:16] vty ~
+[0:17] है i
+[0:17] BECAUSE ©) 05
+[0:17] GONNA
+[0:18] REGARDLESS

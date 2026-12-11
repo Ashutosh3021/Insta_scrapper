@@ -1,0 +1,45 @@
+# model: ggml-large-v3
+========================================================================
+[67] https://www.instagram.com/reel/Df0Z6E5h90y/
+STATUS: OK
+DURATION: 0:24   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] they start bringing up things like Winstrol, Anavar, Anadrol, but why do these make you
+[0:04 - 0:09] taller? Well, they lower something called Sclerostin, which then increases Win-Beta-Catenin.
+[0:09 - 0:13] This will make it so your chondrocytes are able to mature more before eventually turning into
+[0:13 - 0:16] bone. What this means is they are going to be growing more and developing more in your body
+[0:16 - 0:20] before eventually turning into bone, which is going to make you grow taller. There are plenty
+[0:20 - 0:23] of side effects to this. I mean, you can probably assume they are sterols.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:09] This willmake
+[0:10] chances are
+[0:11] rat rore
+[0:12] before eventually turing
+[0:13] into bone.
+[0:14] ue py
+[0:17] EVENtUally TUG Into}
+[0:18] GHONPROATISS WIN (INO EONS
+[0:18] THROUGHIANBIO!
+[0:18] OGICANBROGESS!}
+[0:18] ॥ 4९. ५ ४। AGE,
+[0:18 - 0:19] (CALEDIENDOCHONDRAIKOSSIRIGATION.
+[0:18 - 0:19] ISGRADUAULY{REPIWAGED)
+[0:18 - 0:19] WHEREVAVHYAUINE(CARTIVAGE|MODELS
+[0:18 - 0:20] $Y, BONE TISSUE.
+[0:19] ICHONDROGY{TESITURI
+[0:19] INO GENS
+[0:19 - 0:20] STHROUGHIA' BIOLOGICAL PROCESS
+[0:20] OC YTES'TURN INTO BONE
+[0:20] CALE!
+[0:20] HONDRAL OSSIFICATION,
+[0:20] IHYALINE CARTILAGE MODEL
+[0:20] UAULY, REPL)
+[0:21] yy ~a
+[0:21] tothis,
+[0:22] can probablyassume
+[0:23] FULLAVIDEO
+[0:23] YOUTUBE
+[0:23] youcan aseuiiie they are

@@ -1,0 +1,114 @@
+# model: ggml-large-v3
+========================================================================
+[31] https://www.instagram.com/reel/DgWFsLIJuDD/
+STATUS: OK
+DURATION: 0:55   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] HGH is very efficient for growing muscle due to IGF-1 binding to satellite cell receptors causing more satellite cell proliferation.
+[0:05 - 0:10] Satellite cells differentiate into myoblasts or new muscle cells which connect to pre-existing muscle fibers.
+[0:10 - 0:14] This adds new myonuclei to muscle fibers increasing protein synthesis inside of the muscle fiber.
+[0:14 - 0:20] Growth hormone also causes muscle hyperplasia which is the formation of new muscle fibers instead of the addition or size of existing muscle fibers.
+[0:20 - 0:23] Growth hormone also helps with recovery due to it promoting muscle fiber repair.
+[0:23 - 0:26] It also improves your sleep quality so you will be able to grow more when you are sleeping.
+[0:26 - 0:29] I assume you know that growth hormone grows bones but do you even know how?
+[0:29 - 0:35] Growth hormone increases IGF-1 which stimulates osteoblast activity differentiation as well as activity increasing bone formation.
+[0:35 - 0:40] When taking growth hormones, osteoblasts secrete more osteoids which is the foundation and framework for where new bone is going to be placed.
+[0:40 - 0:45] Growth hormone also increases periosteal bone growth which is the thickness of your bones as well as strengthening them.
+[0:45 - 0:48] Growth hormone also helps with bone length aka making you taller.
+[0:48 - 0:52] This is driven by growth plate chondrocytes that proliferate and enlarge before being replaced by bone.
+[0:52 - 0:55] Growth hormone also makes it a lot easier to burn fat.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] HGH IS VERY
+[0:01] EFFICIENT FOR GROWING
+[0:02] EFIT:
+[0:02] 101 BINDING TO
+[0:03] SATELLITE CELL
+[0:03] RECEPTORS
+[0:04] CAUSING MORE SATELLITE
+[0:04] ay IPN
+[0:05] CELL'PROLIFERATION
+[0:05 - 0:09] BENEFITS
+[0:06] SATELLITE CELLS
+[0:06] DIFFERENTIATE
+[0:07] INTO MYOBLASTS
+[0:08] BEN
+[0:08] OR NEW MUSCLE
+[0:09] PRE EXISTING MUSCLE
+[0:10] FIBERS
+[0:11] MYONUCLE! TO MUSCLE
+[0:11 - 0:13] BEN!
+[0:12] FIBERS INCREASING
+[0:12] pie
+[0:13] PROTEIN SYNTHESIS
+[0:13] INSIDE
+[0:14] FIBER
+[0:15] CAUSES
+[0:15 - 0:20] BENEF!
+[0:16] MUSCLE HYPERPLASIA
+[0:16] WHICH
+[0:17] OF NEW MUSCLE
+[0:18] FIBERS INSTEAD OF
+[0:19] OF EXISTING MUSCLE
+[0:20] FIBERS GROWTH HORMONE
+[0:21] ALSO HELPS
+[0:22] TOIT PROMOTING
+[0:22] me IN
+[0:23] MUSCLE FIBER REPAIR
+[0:23] wy rN
+[0:24] IT ALSO IMPROVES
+[0:24 - 0:27] BENEF|
+[0:25] QUALITY SO YOU
+[0:26] BENE!
+[0:26] WHEN YOU ARE
+[0:26] ww Lip.
+[0:27] KNOW THAT GROWTH
+[0:27] a es
+[0:28] BENEFITS
+[0:28] HORMONE GROWS BONES
+[0:29] EVEN KNOW HOW
+[0:30] GROWTH HORMONE
+[0:30] INCREASES
+[0:30 - 0:33] |ENEF|
+[0:31] IGF] WHICH STIMULATES
+[0:32 - 0:33] TIVITY
+[0:32 - 0:33] DIFFERENTIATION
+[0:33] vy LS
+[0:34] ACTIVITY INCREASING
+[0:34] BONE
+[0:35] FORMATION WHEN TAKING
+[0:36 - 0:37] GROWTH HORMONE
+[0:36 - 0:37] OSTEOBLASTS
+[0:36 - 0:46] BENEFIT!
+[0:37] var
+[0:38] SECRETE MORE OSTEOIDS
+[0:39] FOUNDATION AND
+[0:39] FRAMEWORK
+[0:40] BONE IS GOING
+[0:40] wy PIN
+[0:41] GROWTH HORMONE ALSO
+[0:41] w Ss
+[0:42] INCREASES PERIOSTEAL
+[0:42] BONE
+[0:43 - 0:45] GROWTH
+[0:44] THICKNESS OF YOUR
+[0:45] STRENGTHENING THEM
+[0:46] ALSO HELPS WITH
+[0:47] ENE!
+[0:47] BONE LENGTH AKA
+[0:48] MAKING YOU TALLER
+[0:48] ZZ wy
+[0:48 - 0:49] NEF!
+[0:49] BY GROWTH PLATE
+[0:50] CHONDROCYTES THAT
+[0:50] Py YW
+[0:50 - 0:54] BENEF!
+[0:51] PROLIFERATE AND
+[0:51] ENLARGE
+[0:52] BEFORE BEING REPLACED
+[0:52] es/N
+[0:53] GROWTH HORMONE ALSO
+[0:54] LOT,EASIER TO
+[0:54] oe Appa

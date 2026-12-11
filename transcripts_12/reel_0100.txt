@@ -1,0 +1,89 @@
+# model: ggml-large-v3
+========================================================================
+[100] https://www.instagram.com/reel/DfiP1UhMqYd/
+STATUS: OK
+DURATION: 0:49   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Seven years ago, I found Luxmax forms, which I mention in almost all of my videos,
+[0:03 - 0:06] but I've never told you guys how I found them in the first place.
+[0:06 - 0:08] First, we have to start with who I was seven years ago.
+[0:08 - 0:11] Well, I was a 14-year-old that was chronically addicted to video games,
+[0:11 - 0:16] Minecraft specifically, and I racked up over 20,000 hours on a single server called 2b2t.
+[0:16 - 0:20] If you've ever heard of this server, you understand that it is very toxic and full of trolls,
+[0:20 - 0:21] which I was one of.
+[0:21 - 0:24] Then, one day, my buddy TextMean told me he found the gold mine.
+[0:24 - 0:29] It was IncelWiki and incels.is, and we trolled on there for a very long time.
+[0:29 - 0:33] He eventually stopped, and I did too, but I was still looking through a lot of the forms posts
+[0:33 - 0:35] and just looking through the websites in general.
+[0:35 - 0:39] That led me to Luxmax.org, which I found in about 2020 or 2021,
+[0:39 - 0:43] and I lurked for a good amount of time in there just taking in the information
+[0:43 - 0:47] until I eventually decided that it was worth me implementing it into my life about four years ago,
+[0:47 - 0:49] and that's what started my whole ascension.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] SEVEN YEARS AGO
+[0:00 - 0:02] HOWI||FOUND)/LOOKSMAX
+[0:00 - 0:02] FORUMS 7 YEARS AGO
+[0:02] WHICH | MENTIONED
+[0:03] OF MY VIDEOS
+[0:04] TOLD YOU GUYS
+[0:05] ie SS
+[0:06] PLACE FIRST
+[0:06 - 0:10] WHO WAS |
+[0:06 - 0:10] 7 YEARS AGO?
+[0:07] | WAS SEVEN
+[0:09 - 0:10] IK IM UNC NOW
+[0:10] ADDICTED TO VIDEO
+[0:11 - 0:12] कि MINECRAFT SPECIFICALLY
+[0:13] UP OVER 20,000
+[0:13 - 0:15] 20000
+[0:13 - 0:15] 833.33333
+[0:13 - 0:15] (More than this tbh)
+[0:14] How
+[0:14] HOURS ON A
+[0:15] Tie
+[0:15 - 0:16] CALLED 2B2T IF
+[0:17] YOU UNDERSTAND THAT
+[0:18] ITIS VERY
+[0:19] TOXIC AND FULL
+[0:20] OF TROLLS
+[0:20 - 0:21] POPBOB
+[0:21] ONE OF THEN
+[0:22] MY BUDDY TEXTED
+[0:23] ME AND TOLD
+[0:24] THE GOLD MINE
+[0:25] 1. #डके
+[0:25] WIKI AND INCELS
+[0:27] AND WE TROLLED
+[0:28] ON THERE FOR
+[0:29] 1. Se
+[0:30] ~ HEEVENTUALLY STOPPED
+[0:31] ood
+[0:32] विन वि
+[0:32] _ LOOKING THROUGH A
+[0:33] स््म्णय््््््लकलजानजनज
+[0:33] ध्य्य्य््ख्य्च्च्य्न्य्न
+[0:33] FORUMS POSTS
+[0:34] ISS
+[0:34] AND JUST LOOKING
+[0:34 - 0:35] ध्य्य्य््््ध्च्््न्न्न
+[0:35] ० Sa |
+[0:35] ——EES aa
+[0:35] IN GENERAL
+[0:36] THAT LED ME
+[0:37] TO LOOKSMAX.ORG
+[0:37 - 0:41] LooksmaxXar
+[0:38] IN ABOUT:2020
+[0:39] OR 2021
+[0:40] AND | LURKED
+[0:41] AMOUNT OF TIME
+[0:42] JUST TAKING IN
+[0:43] ~—. UNTILT EVENTUALLY
+[0:44] DECIDED THAT IT
+[0:45] WAS WORTH ME
+[0:46] MY LIFE
+[0:47] ABOUT FOUR YEARS
+[0:48] किट जन
+[0:48] _ STARTED MYWHOLE

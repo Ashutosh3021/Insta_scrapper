@@ -1,0 +1,63 @@
+# model: ggml-large-v3
+========================================================================
+[61] https://www.instagram.com/reel/Df5m4sptuTg/
+STATUS: OK
+DURATION: 0:32   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] you want forward growth, but you're probably doing everything wrong and just listening to
+[0:03 - 0:06] a bunch of shit that's been spewed on the internet. That means nothing. So what can
+[0:06 - 0:09] you actually do? Well, the best thing that you can possibly do if you're not doing anything
+[0:09 - 0:13] orthopedics related is to have a good posture. Upper back rounding is directly correlated to
+[0:13 - 0:18] counterclockwise rotation of the jaw and forward growth. So don't have a bad posture. That's going
+[0:18 - 0:22] to destroy your forward growth and facial development. If you're doing an orthopedic
+[0:22 - 0:28] option or surgery, an ultramic with a face mask is good. A BSSO is good. A distraction osteogenesis
+[0:28 - 0:32] This is good. Now, left forward one is good. Left forward two and three are kind of extreme, but up to you.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] किम!
+[0:03] TO et,
+[0:06] DISCLAIMER
+[0:06] NOTHING IN THIS
+[0:06] VIDEO IS MEDICAL ADVICE
+[0:06] 7AWe
+[0:06] ही रु
+[0:06] y) थी
+[0:06] कला,
+[0:06] YOU Ai
+[0:06] (UALLY DO
+[0:07] phwe
+[0:07] WELL 4 BEST
+[0:07 - 0:09] #1 PRIORITY
+[0:09] pam
+[0:09] ००० JANY THING
+[0:09] ORTHOPEDICS
+[0:10] a) TED
+[0:12] TBWE
+[0:13] है 8
+[0:13 - 0:14] COUNTERCLOCKWISE “
+[0:14] "गदर
+[0:15] JAW a FORWARD
+[0:16] THAW
+[0:17] SO DONT, "जे
+[0:18] TRWE
+[0:18] nate GOING
+[0:19] DESTROYAY OUR
+[0:20] TERR
+[0:20] DEVELOPM
+[0:20] AND im
+[0:20] ENT
+[0:21] IF Q RE/DOING
+[0:22] PTION
+[0:24] TAWE
+[0:25] | th g
+[0:26] ball
+[0:27] ठण्ड
+[0:27] DISTRACTION
+[0:28] OSTEOGENESIS IS प्र
+[0:29] Ugo
+[0:29] AND A\
+[0:30] कहो
+[0:30] FOOT;TWO
+[0:31] RIND OFIEX;

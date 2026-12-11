@@ -1,0 +1,40 @@
+# model: ggml-large-v3
+========================================================================
+[20] https://www.instagram.com/reel/DgdfKOlR39d/
+STATUS: OK
+DURATION: 0:16   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] My free Looks Max courses are better than any creator that is going to make you pay
+[0:03 - 0:05] a hundred plus dollars for their course.
+[0:05 - 0:09] I have absolutely no issue saying this because I've been in the community for seven years
+[0:09 - 0:12] and I've done over a thousand hours of research for the videos I've posted on this page.
+[0:12 - 0:16] So stop letting influencers scam you over something that you can find for free on my
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] MY FREE LOOKS
+[0:00 - 0:01] THE BEST LOOKSMAX
+[0:00 - 0:01] 69॥255 ARE
+[0:00 - 0:01] FREE?
+[0:01] aiseat hs
+[0:01] MAX COURSES ARE
+[0:02] CREATOR
+[0:03] ait ath
+[0:03] MAKE YOU PAY
+[0:04] DOLLARS FOR THEIR
+[0:05] | HAVE ABSOLUTELY
+[0:06] NO ISSUE SAYING
+[0:07] BECAUSE I'VE BEEN
+[0:08] IN THE COMMUNITY
+[0:09] 7 YEARS
+[0:09] AND I'VE DONE
+[0:10] OVER ~*~, HOURS
+[0:11] 502
+[0:11] FOR THE VIDEOS
+[0:12] ave,
+[0:12] THIS PAGE
+[0:13] SO STOP LETTING
+[0:14] INFLUENCERS SCAM YOU
+[0:15] YOU CAN FIND
+[0:16] MY PAGE

@@ -1,0 +1,51 @@
+# model: ggml-large-v3
+========================================================================
+[82] https://www.instagram.com/reel/DfsjR19hfNH/
+STATUS: OK
+DURATION: 0:23   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] The saddest thing with LookSmack's influencers that no one ever talks about is that they don't
+[0:03 - 0:07] actually want you to look better. Because when you start looking better, you no longer need them.
+[0:07 - 0:11] You don't have to buy their course. That's why I do my guides for free personally. And I have a
+[0:11 - 0:14] goal for every one of my followers. And it's that they don't actually need my content after a
+[0:14 - 0:18] certain point. They've ascended so much and they've learned so much that they just see me as a random
+[0:18 - 0:22] dude. And that's completely fine with me. My goal with this social media is that my followers
+[0:22 - 0:23] eventually will never need me.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] THE ==
+[0:00] THE SADDEST THING
+[0:00 - 0:02] ABOUT,
+[0:00 - 0:02] "LOOKSMAX INFLUENCERS?
+[0:01] map | TRUTH
+[0:01] 7 YEAR:
+[0:01] INFLUENCERS
+[0:01 - 0:02] LOOKSMAX FORUMS
+[0:02] (THE oem:
+[0:02] 7 YEARS ON
+[0:02] EVER TALKS ABOUT
+[0:05] ty 4
+[0:06] START|LOORING
+[0:07] N THEM
+[0:10] AND | HAVE
+[0:10 - 0:12] GUIDES @demarcusknowsall
+[0:11] 21 है रू
+[0:11] wor
+[0:11] क्र
+[0:11] ems
+[0:11] ONE OF
+[0:12] Via
+[0:12] ND IT'S THAT
+[0:13] THEY DON'T
+[0:14] AFTER A CERTAIN
+[0:15] “a HEY’ VE
+[0:17] THAT THEY |
+[0:18] SEE ME AS
+[0:19] 4 we
+[0:19] AND o
+[0:19] COMPLETEL
+[0:21] IS SOCIAL MEDIA
+[0:22] EVENTUALLY WILL
+[0:22] EVER

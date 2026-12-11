@@ -1,0 +1,14 @@
+# model: ggml-large-v3
+========================================================================
+[30] https://www.instagram.com/reel/DgWFwUxBbU9/
+STATUS: OK
+DURATION: 0:08   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Off your clothes, let it show, money never fold
+[0:02 - 0:06] You my rider till we die, you my angel in the sky
+[0:06 - 0:08] Blowing kisses like a blunt, baby
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[no on-screen text found]

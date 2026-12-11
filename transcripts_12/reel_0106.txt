@@ -1,0 +1,18 @@
+# model: ggml-large-v3
+========================================================================
+[106] https://www.instagram.com/reel/DfczXh-t9tT/
+STATUS: OK
+DURATION: 0:14   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] it comes to facial hair this can make or break some people what you want to make sure is if you
+[0:04 - 0:09] have a recession you can obviously hide that up with having a lot of facial hair but if you don't
+[0:09 - 0:14] and you are leaner realistically it's better to be clean shaven unless you're trying to dymo max
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:05] haveaitétession,
+[0:06] you
+[0:08] किन
+[0:09] you doh'tand
+[0:13] unless you're trying

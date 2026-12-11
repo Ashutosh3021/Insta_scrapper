@@ -1,0 +1,125 @@
+# model: ggml-large-v3
+========================================================================
+[87] https://www.instagram.com/reel/DfqFHrft3yD/
+STATUS: OK
+DURATION: 0:37   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] I just found the best height increase drug
+[0:01 - 0:02] that you've never heard of,
+[0:02 - 0:04] and I'm not talking about ERDA or Tyra 300.
+[0:04 - 0:07] Loxo 435 is a selective FGFR3 inhibitor
+[0:07 - 0:09] similar to Tyra 300.
+[0:09 - 0:11] The only difference is how these actually operate
+[0:11 - 0:11] in the body.
+[0:11 - 0:13] They both inhibit FGFR3 selectively,
+[0:13 - 0:16] but Loxo is actually supposed to destroy genetic mutations
+[0:16 - 0:17] in FGFR3.
+[0:17 - 0:19] In my last video, I covered how there was a 10% severe
+[0:19 - 0:23] adverse event for taking Tyra 300 on a 41-person trial.
+[0:23 - 0:26] But with Loxo, there's been over 400 people in a trial
+[0:26 - 0:29] and there was 0% chance of anything other than an AST
+[0:29 - 0:30] increase and an ALT increase,
+[0:30 - 0:32] which you could realistically just take something
+[0:32 - 0:33] like vitamin E and milk thistle for.
+[0:33 - 0:35] So I'm really excited to look into this more.
+[0:35 - 0:36] I'm gonna be posting a more in-depth video
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ‘JUST FOUND
+[0:01] INCREASE DRUG
+[0:02] OM NOT
+[0:03] TALKING ABOUT
+[0:03] ERDA
+[0:04] OR TYRA 77
+[0:05] LOXO 93
+[0:06 - 0:07] SELECTIVE FGFRa
+[0:06 - 0:07] INHIBITOR
+[0:07] vie
+[0:08] SIMILAR TO ४ 5
+[0:10] IS HOW 7 -
+[0:11] "IN°THE BODY
+[0:12] SELECTIVELY
+[0:13] पाल 0७8 ८81 (8 fe
+[0:13 - 0:14] NTH PLATE:
+[0:13 - 0:14] TAIN ८
+[0:13 - 0:14] oro.
+[0:13 - 0:14] £5) TH
+[0:13 - 0:14] PROLIFERATE (DIVIDE)
+[0:13 - 0:14] ENLARGE (HYPERTROPHY)
+[0:13 - 0:14] ‘BECOME REPLACED BY BONE (ENDOCHONDRAL OSSIFICATION)
+[0:13 - 0:14] FGFRS
+[0:13 - 0:14] THIS PR
+[0:13 - 0:14] SLOWING CHONDROCYTE PROLIFERATION
+[0:13 - 0:14] PROMOTING EARLIER MATURATION
+[0:13 - 0:14] LIMITING OVERALL LONGITUDINAL BONE GROWTH
+[0:14] ात 058 ८81 (8 fc
+[0:14] LOXO IS
+[0:15] SUPPOSED TO
+[0:15] DESTROY
+[0:16] | जून
+[0:16] ‘GENETIC
+[0:16] MUTATIONS
+[0:16 - 0:17] Overy active. This constant overactvty acts as a permanent brake on bone growth, leading
+[0:16 - 0:18] to ३९७2७ dorers me actoncroplasa (0१७ most common typeof ats), or ves
+[0:16 - 0:18] bee एकल cancer
+[0:17] bre wader cancer @
+[0:17] ew ०
+[0:17] “IN@GP Re IN
+[0:18] _Ovety active. This constant overactty acts ३8:
+[0:18] on bone gow, ec
+[0:18] ey 4
+[0:18] | oVeERED HOW
+[0:19] (,10%;SEVERE
+[0:19] ADVERSE
+[0:20] ncn pri
+[0:20] ty sour tay
+[0:20] ०००.
+[0:20] EVENT
+[0:21] हक. A ३०००० Got 1 (4s) pat wth FR ०७८
+[0:21] hen conte pra pone PL wih ।000 de ९००७७ ae ०५०.
+[0:21] eS 4
+[0:21] 571 01५५७
+[0:21 - 0:24] “TYRA-300, an investigational Oral FGF. Selective Inhibitor, in Pha.
+[0:22] ane abe
+[0:22] ey 4
+[0:22] 5 PERSON TRIAL
+[0:23] yee
+[0:23] ew 4
+[0:23 - 0:24] *४»०४-४९०
+[0:23 - 0:24] 870७८
+[0:23 - 0:24] BUT WITH LOx©
+[0:24] anor ction tates
+[0:25] ‘00 PEOPLE IN
+[0:25 - 0:27] https://trials.lilly.com/en-US/trial/367675
+[0:26 - 0:27] 0% CHANCE OF
+[0:27] eee
+[0:28] (NOT REALLY ANYTHING)
+[0:28] ew 4
+[0:28] 111 THAN AN
+[0:29] ASPINCREASE
+[0:30] vie
+[0:30] IN CROAS= WHICH
+[0:31] vig
+[0:31] YOU COULD
+[0:31] REALISTICALLY
+[0:32] LIKEVITAMIN E
+[0:33] 8004 ALT and AST lvls oer 8 0010 ४83७ of conistont use, particular in
+[0:33] reductions ten 10% 9 20%)
+[0:33] AND MILK
+[0:33] THISTLE
+[0:33 - 0:34] Effects on Liver Enzymes
+[0:33 - 0:34] ‘+ ALT Reductions: Decreases blood levels significantly.
+[0:33 - 0:34] ‘+ AST Reductions: Lowers values moderately.
+[0:34] Lowers
+[0:34] evel: ical eviews show modest reductions (often 10% to 20%)
+[0:34] nbd ALT and AST lvls over 8 to 12 wens of consistent ७१३, partiultim people
+[0:34] with on aleoholefaty te oese (NAFLD). «he ia2
+[0:34] 50 1४1२६०।।४
+[0:35] ey ०
+[0:35] INTO THIS MORE
+[0:36] THIS VIDEO IS
+[0:36] NOT MEDICAL ADIVCE!
+[0:36] POSTING A on
+[0:37] {TOMORROW

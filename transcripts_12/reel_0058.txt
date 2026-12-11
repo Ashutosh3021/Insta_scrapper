@@ -1,0 +1,28 @@
+# model: ggml-large-v3
+========================================================================
+[58] https://www.instagram.com/reel/Df-oP_8MNLa/
+STATUS: OK
+DURATION: 0:10   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:10] ♪ Better luck next time. Better luck next time. Better luck next time. Better luck. ♪
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] a) bulk vs.
+[0:00] (100Ibs btw)
+[0:01 - 0:02] The bulk vs.
+[0:01 - 0:02] (10005 btw)
+[0:03] बैड
+[0:04] i अल
+[0:04] 2 SS
+[0:04] न्व्य--््
+[0:05] 4. हम
+[0:05 - 0:07] The cut.
+[0:07] नली
+[0:07] fer
+[0:08] Bzz 2 =
+[0:08] sgn
+[0:08] (far ie
+[0:09] of) oe
+[0:09] ५ मेज:

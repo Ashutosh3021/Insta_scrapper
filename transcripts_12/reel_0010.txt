@@ -1,0 +1,109 @@
+# model: ggml-large-v3
+========================================================================
+[10] https://www.instagram.com/reel/Dgi0U5ogIrP/
+STATUS: OK
+DURATION: 0:57   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Finding your male archetype is probably the easiest way to ascend, so let's find yours.
+[0:03 - 0:06] Save the video before it inevitably gets taken down.
+[0:06 - 0:10] Firstly, the cute cell. This is characterized by having low facial masculinity or dimorphism,
+[0:10 - 0:15] usually having softer bone structure, clearer skin, and a slim or frail body.
+[0:15 - 0:19] Secondly, we have the pretty boy. The pretty boy is a higher dimorphism version of the cute cell,
+[0:19 - 0:23] usually lower intimidation, pretty good styling, looking soft but not childlike,
+[0:23 - 0:25] usually having more bone development than the cute cell.
+[0:25 - 0:30] Then, of course, there is the robust pretty boy, which is basically just a higher dimorphism version of being the pretty boy.
+[0:30 - 0:34] Then, we have masthetic. This can be characterized by people that look like Henry Cavill or John Eric Hexum,
+[0:34 - 0:39] usually having higher masculinity or higher dimorphism, usually with a good jawline and high bone development.
+[0:39 - 0:46] Next, we have the dom, usually super high facial dimorphism, looking less pretty and a little bit more intimidating and less approachable,
+[0:46 - 0:51] usually with beard or facial hair. These guys look a little bit like they would, you know, jump you in an alley.
+[0:51 - 0:55] Lastly, we have the ogre. It's basically just over very bulky, high dimorphism.
+[0:55 - 0:57] kind of just looks like an ogre.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ४ आह
+[0:00 - 0:05] ARCHTYPE GUIDE
+[0:00 - 0:05] BY DEMARCUS KNOWS ALL
+[0:01] “४ थक
+[0:02 - 0:05] “eae
+[0:06 - 0:14] CUTESD
+[0:06 - 0:14] Very low facial masculinity/dimorphism
+[0:06 - 0:14] Soft jaw, softer bone structure, less angularity
+[0:06 - 0:14] Big/innocent-looking eyes or youthful eye area
+[0:06 - 0:14] Clear skin, good hair, no beard
+[0:06 - 0:14] Frail or slim body rather than muscular
+[0:06 - 0:14] Young-looking face, sometimes “cute” more than “hot”
+[0:06 - 0:14] Low intimidation factor
+[0:06 - 0:14] Cutecels appeal because they look soft,
+[0:06 - 0:14] youthful, safe, and non-threatening rather
+[0:06 - 0:14] than masculine or intimidating. They are
+[0:06 - 0:14] usually liked most by younger girls close to
+[0:06 - 0:14] their own age, but their appeal fades as women
+[0:06 - 0:14] get older and tend to prefer more mature,
+[0:06 - 0:14] dimorphic, confident, and masculine
+[0:06 - 0:14] archetypes like Prettyboy, Maesthetic, or Dom.
+[0:06 - 0:25] Main traits:
+[0:10 - 0:14] Lah
+[0:15 - 0:25] PRETTYBOY
+[0:15 - 0:25] Youthful, attractive face with some masculine structure
+[0:15 - 0:25] Clear skin, good hair, polished/groomed appearance
+[0:15 - 0:25] Sharper Jawline than Cutecel, but not overly rugged
+[0:15 - 0:25] Slightly deeper-set or more striking eyes
+[0:15 - 0:25] Lean/slender body rather than frail or bulky
+[0:15 - 0:25] Pretty, stylish, and soft-looking, but not childlike
+[0:15 - 0:25] Low Intimidation factor while still having female appeal
+[0:15 - 0:25] Prettyboys appeal because they mix youthful softness with enough masculine
+[0:15 - 0:25] structure to look attractive, confident, and desirable without being intimidatii
+[0:15 - 0:25] They are usually liked most by younger women who prefer clean, stylish, aestheti:
+[0:15 - 0:25] men over rugged masculine types, but their appeal can fade with older women if
+[0:15 - 0:25] they lack maturity, frame, height, confidence, or stronger dimorphism.
+[0:26 - 0:29] ROBUST PRETTYBOY
+[0:26 - 0:29] BASICALLY JUST SLIGHTLY HIGHER DIMO
+[0:30 - 0:39] Maesthetic
+[0:30 - 0:39] Broad face with strong facial structure
+[0:30 - 0:39] Chiseled jawline and powerful lower third
+[0:30 - 0:39] Deep-set or intense eyes
+[0:30 - 0:39] Clear skin, thick healthy hair, and good grooming
+[0:30 - 0:39] Lean muscular or brawny physique
+[0:30 - 0:39] Mature, respectable, masculine appearance
+[0:30 - 0:39] Can be clean-shaven or have neatly trimmed facial hair
+[0:30 - 0:39] Maesthetics appeal because they combine strong masculine
+[0:30 - 0:39] dimorphism with harmony, grooming, and refinement, making them
+[0:30 - 0:39] look powerful without being overly rugged. They usually appeal to
+[0:30 - 0:39] women of most ages, especially those who prefer mature, masculine,
+[0:30 - 0:39] well-groomed men, but they can be less ideal for very young women
+[0:30 - 0:39] who prefer softer Prettyboy/Cutecel types or if the look becomes
+[0:30 - 0:39] too intimidating,
+[0:30 - 0:56] Main traits:
+[0:30 - 0:56] Very high facial masculinity/dimorphism
+[0:40 - 0:44] ~eny
+[0:40 - 0:51] DOM
+[0:40 - 0:51] Strong jaw, heavy brow, and rougher facial structure
+[0:40 - 0:51] Muscular or visibly powerful body
+[0:40 - 0:51] Beard, body hair, tattoos, or tanned/rugged styling are common
+[0:40 - 0:51] Tough demeanor and commanding presence
+[0:40 - 0:51] Mature, dominant, and intimidating appearance
+[0:40 - 0:51] Less “pretty” and more raw masculine female appeal
+[0:40 - 0:51] Doms appeal because they project raw strength, dominance,
+[0:40 - 0:51] maturity, and danger while still keeping enough attractiveness to
+[0:40 - 0:51] avold looking purely brute. They usually appeal most to older women
+[0:40 - 0:51] or women who prefer rugged, confident, physically strong men, but
+[0:40 - 0:51] they can be too intimidating, rough, or low-class If pushed too far Into
+[0:40 - 0:51] Ogre territory.
+[0:40 - 0:56] Often looks older, experienced, and less approachable
+[0:45 - 0:49] ig 2
+[0:50 - 0:51] ~emy
+[0:52 - 0:56] OGRE
+[0:52 - 0:56] Very bulky or massive physique
+[0:52 - 0:56] Thick beard or very short/bald hair
+[0:52 - 0:56] Heavy brow, wide face, rougher features
+[0:52 - 0:56] Intimidating presence and high social dominance
+[0:52 - 0:56] Less polished, pretty, or harmonious
+[0:52 - 0:56] Appeal comes more from size/status/dominance than beauty
+[0:52 - 0:56] Ogres appeal through extreme size, dominance, intimidation, and
+[0:52 - 0:56] social presence rather than beauty or refinement. They usually
+[0:52 - 0:56] appeal most to older women who strongly prefer maturity, size, and
+[0:52 - 0:56] dominance, but they are the least broadly appealing archetype
+[0:52 - 0:56] because they can look too harsh, bulky, old, brute, or low-class
+[0:52 - 0:56] without enough height, status, or confidence.

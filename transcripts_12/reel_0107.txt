@@ -1,0 +1,52 @@
+# model: ggml-large-v3
+========================================================================
+[107] https://www.instagram.com/reel/DfalC_LBrTI/
+STATUS: OK
+DURATION: 0:30   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] You don't know your bone structure until you get lean enough to see it.
+[0:02 - 0:04] Like, so many people, they're like,
+[0:04 - 0:06] Oh my gosh, I'm recessed, I'm recessed.
+[0:06 - 0:10] It's like, dude, you're not recessed, you're just 50% fucking body fat.
+[0:10 - 0:13] So maybe lose a little of that before you start talking about shit, you know?
+[0:13 - 0:15] It pisses me off.
+[0:15 - 0:16] You're just fat, man.
+[0:16 - 0:18] It's like, you don't even know what you look like yet.
+[0:18 - 0:21] Like, you'll become a whole different person once you lose the weight.
+[0:21 - 0:24] I'm like 175 right now.
+[0:24 - 0:26] I was 220 pretty recently.
+[0:26 - 0:30] And I was, dude, my nose was double the fucking size.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] tytn
+[0:01] toned
+[0:02] ae ee
+[0:02] TRU
+[0:04] une)
+[0:05] OH MY GOSH, I'M RECESSED
+[0:07] its ;
+[0:07] DECESSED
+[0:08] ewe
+[0:08] CUTE TUS!
+[0:08] Wy HOD) / Grip
+[0:09] CJUSU
+[0:09] BOY
+[0:09] BODY IRAN
+[0:11] tel
+[0:12] Aba
+[0:13] “सनम
+[0:14] sre
+[0:16] ing
+[0:16] aot
+[0:16] Was
+[0:16] je 2.
+[0:16] fat,
+[0:16] iil
+[0:20] DIF!
+[0:23] ngs
+[0:25] el ee
+[0:28] ome
+[0:29] plelt
+[0:30] ple

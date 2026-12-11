@@ -1,0 +1,62 @@
+# model: ggml-large-v3
+========================================================================
+[66] https://www.instagram.com/reel/Df0Z9Pih83T/
+STATUS: OK
+DURATION: 0:38   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Kyra 300 is a different compound that is selective to only FGFR3.
+[0:03 - 0:06] So does this make it so there's no side effects?
+[0:06 - 0:06] Well, no.
+[0:06 - 0:10] There's a 10% chance of a severe adverse event, which wasn't listed in the studies,
+[0:10 - 0:11] then they stopped trials.
+[0:11 - 0:14] Severe adverse events could be anything from someone getting rushed to the hospital to
+[0:14 - 0:15] someone, you know what I'm saying.
+[0:15 - 0:17] So probably not a great option.
+[0:17 - 0:21] Also increases your AST and ALT, even though these are pretty easy to counteract with things
+[0:21 - 0:24] like vitamin E, as well as things like milk thistle and Tudka.
+[0:24 - 0:28] The best FGFR3 inhibitor by far is going to be Loxo 435.
+[0:28 - 0:33] This has a 0% chance of dose reduction in studies and was used for a little bit for
+[0:33 - 0:36] idiopathic short stature, which is clinically being short.
+[0:36 - 0:37] Doctors actually did use this.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] > वार ०००
+[0:01] Jog.
+[0:05] [ sothere'sno side effects? |
+[0:07] ६५२००
+[0:07 - 0:08] chance of a severeadiverse event:
+[0:11] then they stopped
+[0:12] Severe adverse events _
+[0:13] fromsomeone getting सह
+[0:14] hospital to someone,
+[0:15] rma.
+[0:19] these arepretty
+[0:20] easy tocounteract
+[0:21] with things like vitamin
+[0:22] Easwell
+[0:23] rik this OBE TUDCA.
+[0:23] लि हि
+[0:24] milk thistle TUDCA.
+[0:24] BBE
+[0:25] Theat GRBs ~
+[0:25 - 0:27] Fullvideo on my YouTube >
+[0:26] न्यू ै
+[0:29 - 0:35] 10% severe adverse events
+[0:29 - 0:37] tials stopped
+[0:29 - 0:37] raises AST/ALT
+[0:30] recuctonsin
+[0:30 - 0:34] © 0% dosoredictions
+[0:32] TO%ewereadverseevents © O%dosereductions
+[0:32] Loxo-438
+[0:34] ‘TYRA-300
+[0:34 - 0:36] _¢ weed orichopatic short
+[0:35] wich 3 आम
+[0:35] TES
+[0:35] % dose
+[0:36 - 0:37] FULISVIDEO
+[0:36 - 0:37] Y OUTUBE
+[0:36 - 0:37] YO%eeverwadverseevents © O%dosereductions
+[0:37] doctors actully used)
+[0:37] ‘9 wredtoriebopatic short

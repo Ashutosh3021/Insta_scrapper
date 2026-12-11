@@ -1,0 +1,274 @@
+# model: ggml-large-v3
+========================================================================
+[17] https://www.instagram.com/reel/Dgdz37XBZ_r/
+STATUS: OK
+DURATION: 1:11   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Every single person knows how crucial puberty is for craniofacial development, so this is the
+[0:04 - 0:09] long-awaited puberty optimization guide for every single thing that you can take during puberty
+[0:09 - 0:14] to actually help with building bone as well as getting taller. Calcium is crucial because this
+[0:14 - 0:19] is actually the main component that your cells will use to build bone. D3 is crucial because
+[0:19 - 0:23] it increases the amount of intestinal calcium that you are actually able to utilize. Magnesium
+[0:23 - 0:28] helps with osteoblast activity and zinc actually helps with the amount of chondrocyte proliferation
+[0:28 - 0:33] that you are getting, which is going to be good for growing taller. Vitamin A and iron help with
+[0:33 - 0:37] the amount of oxygen delivery that you are actually getting, potentially increasing the amount of bone
+[0:37 - 0:41] you are also building. Those are the main notable supplements. I have much more on here that all do
+[0:41 - 0:46] pretty similar things in terms of helping with craniofacial development as well as height and
+[0:46 - 0:49] just general bone mass, but what should you actually be eating? When it comes to the food
+[0:49 - 0:53] that you're actually eating, it is very, very crucial. You should be able to actually get most
+[0:53 - 0:58] of the nutrients and vitamins you need through your diet. Eating things like red meat,
+[0:58 - 1:03] eggs, general dairy products, drinking milk are going to be very, very crucial for your
+[1:03 - 1:06] actual development as well as doing things like getting physical activity, going outside.
+[1:06 - 1:11] I have a bunch of things listed right here, but follow along if you want to log and know
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] VERY Si
+[0:00] PERSON
+[0:01] RNOWS
+[0:01] CRUCIAL
+[0:02] है सु
+[0:02] PUBERTY 15 70४8
+[0:03] DEVELOPMENT
+[0:04] SO THIS
+[0:05] ‘THE LONGYAWAITED
+[0:06] OPTIMIZATION GUIDE
+[0:06 - 0:08] SAVE THE VIDEO
+[0:06 - 0:08] BEFORE IT GETS
+[0:06 - 0:08] TAKEN DOWN
+[0:07] FOR a! SINGLE
+[0:08] ‘THING THAT YOu!
+[0:09] (CAN TARE’DURING
+[0:09 - 0:12] Chad
+[0:09 - 0:12] Chud
+[0:10] TO ACTUALLY HELP
+[0:11] WITH BUILDING|BONE:
+[0:12] अरे
+[0:12] AS WELL’AS
+[0:13] iON:
+[0:13] CIUM|IS*CRUCI.
+[0:13 - 0:14] catcium:
+[0:14] BECAUSE|THIS Is
+[0:14 - 0:17] (ODINE:
+[0:15] 2000 ४७ ELEMENTAL
+[0:15] ony
+[0:15] poo once WEERY
+[0:15] 200m
+[0:15] one
+[0:15] 1S RON:
+[0:15] (9000 1 VITAMIN AMWEEK
+[0:15] Og Y¥/THE, MAIN
+[0:15 - 0:17] MAGNESIUN:
+[0:15 - 0:21] ‘VITAMIN 03:
+[0:15 - 0:21] ‘5000 0 THREE TES WEEKLY
+[0:16] 000 46 eLEMENT
+[0:16] ‘VAM!
+[0:16] vos.
+[0:16] rte
+[0:16] ७०७७८
+[0:16] vimana
+[0:16] THAT YOUR CELLS
+[0:16 - 0:24] caLcium:
+[0:17] 210006 ELEMENTAL CALCIUMIOAY.
+[0:17] 14000 0 ONCE WEEKLY
+[0:17] 200 MG MAGNESIONUDAY
+[0:17] "ING:
+[0:17] me zncroay
+[0:17] VITAMIN A PLUS IRON:
+[0:17] ‘600010 aa
+[0:17] reer oy
+[0:17] TRON:
+[0:18] via
+[0:18] “oon
+[0:18] 3 IS.c
+[0:18] IAL
+[0:19] MIN 03:
+[0:19] NESIUME
+[0:19] once WEEK
+[0:19] 3००
+[0:19] vivant
+[0:19] ona:
+[0:19] BECAUSE IT
+[0:19] INCREASES
+[0:19 - 0:20] NTALEALCIUMIOAY.
+[0:19 - 0:21] {6000 10 VITAMIN AMWEEK = 12M IRON/OAY
+[0:20] 000wa ६४8
+[0:20] 14000 10 ONCE WEEK,
+[0:20] 30०४000008:000%:
+[0:20] "1000६
+[0:20] AMOUNT OF
+[0:20 - 0:21] MAGNESIUM:
+[0:20 - 0:21] VITAMIN A PLUS IRON:
+[0:21] 11000 ४० ELEMENTAL cALCIUMIDAY
+[0:21] 14000 0 ONCE ४६७७७:
+[0:21] 200 MG MAGNESIUMVOAY.
+[0:21] "ING:
+[0:21] mc zNcroay
+[0:21] TRON:
+[0:21] 10०॥४६
+[0:21] nev
+[0:21] कर्क
+[0:22] 00 Meee
+[0:22] JACTUALLY/ABLE TO
+[0:22 - 0:23] १०४४
+[0:23] 000m
+[0:23] “ode
+[0:23 - 0:24] MAGNESIUM HELPS
+[0:23 - 0:24] WITH
+[0:24] 200%
+[0:24] viral
+[0:24] "1000६
+[0:25] 2000 ४8,
+[0:25] 500
+[0:25] vir
+[0:25] OSTEOBLAST
+[0:25] ACTIVITY
+[0:25 - 0:30] “ToDINE
+[0:25 - 0:38] catcium:
+[0:26] AND ZING/ACTUALLY’
+[0:27] (००७४६
+[0:27] श्र
+[0:27] MOUNTC
+[0:27] CHONDROCYTE
+[0:27 - 0:31] TRON:
+[0:28] PROLIFERATION
+[0:28] THAT‘YOU
+[0:29] -ALCIUM:
+[0:29] p00 0 once w
+[0:29] 3००
+[0:29] ARE GETTING
+[0:29 - 0:31] 1900 MG ELEMENTAL CALEIUM/OAY
+[0:29 - 0:32] ‘VITAMIN 03:
+[0:29 - 0:32] VITAMIN A PLUS IRON:
+[0:29 - 0:32] (600010 VITAMIN AMMEEK = 12M IRON/OAY
+[0:29 - 0:32] ‘5000 0 THREE TES WEEKLY
+[0:30] viva
+[0:30] FOR GROWING
+[0:30] TALLER
+[0:31] 14000 0 ONCE WEEKLY
+[0:31] 300 MG HAGNESIUMIDAY.
+[0:31] "ING:
+[0:31] me zNcroay
+[0:31] 10०॥४६
+[0:31 - 0:32] ‘MAGNESIUM
+[0:32] 19001
+[0:32] 2100
+[0:32] MIN 03:
+[0:32] TALCALGUMONY.
+[0:32] 01 ONCE WEEK!
+[0:32] 001
+[0:32] (०००
+[0:32] wc 20000
+[0:32] VITAMIN’A AND
+[0:32 - 0:34] "1000६
+[0:33] क्र
+[0:33] (AMOUNT OF/OXYGEN
+[0:33 - 0:34] viva
+[0:34] DELIVERY
+[0:35] 000m
+[0:35] “oom
+[0:35] CTUALL’
+[0:35] GETTING
+[0:36] 3.000 ४४०;
+[0:36] vir
+[0:36] INCREASING THE
+[0:36] AMOUNT
+[0:36 - 0:38] JODINE:
+[0:37] TAM!
+[0:37] viva
+[0:37] ARE ALSO’BUILDING
+[0:38] THOSE ARE THE
+[0:39] Tose,
+[0:39] AcToo.t
+[0:39] IES ७०५
+[0:39] 5०.७8:
+[0:39] ccrearin
+[0:39] are
+[0:39] MAIN NOTABLE
+[0:39] ‘SUPPLEMENTS
+[0:40] MORE {ON HERE
+[0:41] PRETTY, {SIMI
+[0:41] THINGS
+[0:42] IN TERMS OF
+[0:43] Tose,
+[0:43] ror
+[0:43] IDES (७०४:
+[0:43] so.uat
+[0:43] HELPING WITH
+[0:43] CRANIOFACIAL
+[0:43 - 0:44] crear
+[0:43 - 0:45] acre
+[0:44] (७०७
+[0:44] ORATE
+[0:44] DEVEL!
+[0:44] PMENT
+[0:44 - 0:45] sow
+[0:45] RIDES (60S)
+[0:45] ccrearin
+[0:45] 15 WELL°AS
+[0:46] 0st
+[0:46] OSE,
+[0:46] IaRIDES (Gos:
+[0:46] Fier
+[0:46] GENERAL'BC BONE MASS
+[0:47] BUT WHAT/SHOULD
+[0:48] ४00 ACTUALL’
+[0:48] क्र
+[0:49] ६6७5
+[0:49] 3 ANY WHO
+[0:49] WHEN )|IT/COMES
+[0:49 - 0:51] (& ORGANIC AND NOT SL
+[0:49 - 1:03] FOOD
+[0:49 - 1:03] RED MEAT
+[0:49 - 1:03] BUTTER
+[0:49 - 1:03] FRUIT
+[0:49 - 1:03] DATES
+[0:49 - 1:03] yosurt
+[0:49 - 1:03] MILK
+[0:50] neat
+[0:50] HAT YOURE
+[0:50] ACTUALLY
+[0:50 - 1:03] ६७6७5
+[0:51] rea
+[0:51] ITE
+[0:51] ERY
+[0:52] ६6७5
+[0:52] YOU
+[0:52] ‘SHOULD BE
+[0:52 - 0:54] ren
+[0:52 - 0:54] ५०५
+[0:52 - 1:00] ORGANIC AND NOT SLOP)
+[0:53] [ABLE TO)
+[0:53] \CTUALL:
+[0:54] NUTRIENTS AND.
+[0:54] VITAMINS
+[0:55] \GANIC AND Wi
+[0:55] YOU)|NEED
+[0:56] THROU
+[0:56] HY YOUR DIET,
+[0:57] EATING
+[0:57] THI IGS LIKE
+[0:58] tel
+[0:58] EGGS‘GENERAL:
+[0:58 - 0:59] DAIRY
+[0:59] EGGS Gi
+[0:59] ERAL
+[1:00] REALLY AN
+[1:00] POINTS) MILK ARE
+[1:01] श्र
+[1:01] GONNA\BE VERY.
+[1:01 - 1:03] Anica
+[1:02] WERY CRUCIAL FOR’
+[1:03] youl
+[1:03] CTUAL’
+[1:03] DEVEL
+[1:03] MENT
+[1:04] AS‘WELLVAS
+[1:05] GETTING'PHYSICAL’
+[1:05] ACTIVITY
+[1:07] 1 HAVE’A
+[1:08] LISTED RIGHT HERE
+[1:09] BUT. FOLLOW ALONG
+[1:10] IF YOU'WAN
+[1:11] TO MOG/AND

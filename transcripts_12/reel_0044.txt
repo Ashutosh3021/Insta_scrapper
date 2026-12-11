@@ -1,0 +1,95 @@
+# model: ggml-large-v3
+========================================================================
+[44] https://www.instagram.com/reel/DgLsE38BrJx/
+STATUS: OK
+DURATION: 0:40   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] When people aren't taught that they can eat love off of a spoon, they'll learn to just lick it off of knives.
+[0:04 - 0:07] And when I heard that for the first time, I started to look around.
+[0:07 - 0:09] And it opened my eyes to a whole lot of things.
+[0:09 - 0:10] Look at people that gesture.
+[0:10 - 0:13] When you look at someone that gestures all the time, you go, why do you do that, bro?
+[0:13 - 0:16] You're bringing yourself down to this level that's, you know, not great.
+[0:16 - 0:17] People aren't actually respecting you.
+[0:17 - 0:23] But they would rather have people not respect them and have these friends than have, you know, a life with no friends.
+[0:23 - 0:27] The only way that they know how to actually get people to like them is by being the joke.
+[0:27 - 0:31] Same thing when you look at people that are in relationships and you go, why are you in that relationship, bro?
+[0:31 - 0:32] She doesn't treat you good at all.
+[0:32 - 0:33] Well, they don't know any better.
+[0:33 - 0:38] They don't have the ability to compare it to anything else because they never got love off of a spoon.
+[0:38 - 0:40] So they had to learn to lick it off of a knife.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] aul
+[0:00] This quote'ch.
+[0:00] Inge:
+[0:00] d|my/life
+[0:00] WHEN/PEOPLE AREN'T,
+[0:01] le THAT THEY.
+[0:02] OFF OF A SPOON
+[0:02 - 0:08] quote changedimyjlife
+[0:03] quot
+[0:04] OFF OF KNIVES)
+[0:05] quote\changed
+[0:05] HEARD THAT FOR
+[0:06] ISTARTED TO
+[0:07] OK AROU!
+[0:07] ND, AND
+[0:08] ITOPENED MY
+[0:09] ici
+[0:09] WHOLE LOT OF THINGS!
+[0:09 - 0:13] quote changed|my)
+[0:10] quot
+[0:10] anged|myjlife:
+[0:11] WHEN YOU ut
+[0:12] Diz
+[0:12] GESTURES'ALL THE TIME;
+[0:13] THAT, BRO?
+[0:14] This) = myjlife
+[0:14] वाह
+[0:14] न्‍ः
+[0:14] YOURE BRINGING YOURSELF !
+[0:15] My changed myjlife
+[0:15] LEVEL. THAT'S,
+[0:16] GREAT.
+[0:16 - 0:23] quote changed|my,
+[0:17] my) a
+[0:17] RESPECTING YOU:
+[0:18] BUT, THEY WOULD a
+[0:19] hued
+[0:19] NOT RESPECT THEM
+[0:20] fey“
+[0:20 - 0:21] ०१४0 HAVE THESE FRIENDS
+[0:22] life
+[0:22] “KNOW,
+[0:23] NO FRIENDS:
+[0:24] This)
+[0:24] changed myjlife
+[0:24] THAT THEY KNOW,
+[0:25] This) y myllife
+[0:25] HOW TO ACTUALLY
+[0:26] Gay
+[0:26] IS BY BEING
+[0:26 - 0:37] quote changed|my,
+[0:27] lle \
+[0:28] se YOU,LOOK AT,
+[0:29] जाला
+[0:29] IONSHIPS/ANI
+[0:30] aay
+[0:30] T RELATIONSHIP, fe
+[0:30] hag
+[0:31] "जहा
+[0:31] = BRO?
+[0:31 - 0:32] myjlife”
+[0:32] YOU GOOD AT Al
+[0:33] हैः
+[0:33] “ip 1
+[0:34] This xy myllife
+[0:34] THEY DON'T HAVE
+[0:35] THE*ABILITY‘TO
+[0:37] GOT LOVE OFF
+[0:38 - 0:40] quote changed|myjlite
+[0:39] TO LEARN TO
+[0:40] (OF/A\KNIFE.

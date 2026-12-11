@@ -1,0 +1,64 @@
+# model: ggml-large-v3
+========================================================================
+[32] https://www.instagram.com/reel/DgWFuLes0cg/
+STATUS: OK
+DURATION: 0:30   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] You can go from a 2 to a 7 in only 20 minutes using these three frauds.
+[0:03 - 0:07] 7 years on forums and also a verified .org raider, so this is an enormy tutorial.
+[0:07 - 0:08] The first one is going to be height frauding.
+[0:08 - 0:11] A lot of people think that you can only height fraud 2 inches, but I think you can do 5.
+[0:11 - 0:13] First, buy a boot that already has a longer heel.
+[0:13 - 0:18] Second, get 3 pairs of long socks and then fold them 3 times each until they look something like this.
+[0:18 - 0:20] Put them under the insole so no one will notice.
+[0:20 - 0:22] The second one is going to be tinted sunscreen.
+[0:22 - 0:24] It eliminates rosacea, acne scars, as well as pale skin.
+[0:24 - 0:26] The third one is going to be an eyebrow pen.
+[0:26 - 0:29] It will give your face a much more striking look and combined with the tinted sunscreen,
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] FROM
+[0:01] TO AZ
+[0:02] Lar |
+[0:02] MINUTES USING THESE
+[0:03] THREE FRAUDS.
+[0:04] FORUMS AND ALSO
+[0:05] © Beco) tte) 2
+[0:05] © verted rater के
+[0:05] A VERIFIED .ORG RATER,
+[0:05 - 0:06] T/demarcusknowsall
+[0:05 - 0:06] Leo
+[0:05 - 0:06] emai -
+[0:06] verted @
+[0:06] © Beco) | Matte) ०8
+[0:06] SO THIS
+[0:06] ISN'T
+[0:07] THE FIRST ONE
+[0:07 - 0:10] HEIGHT FRAUD)2 INCHES.
+[0:09] PEOPLE THINK THAT
+[0:11] inch
+[0:11] CAN DO)5: FIRST,
+[0:11 - 0:12] 3 4 6
+[0:12] BUY/A BOOT,
+[0:13] A LONGER HEEL.
+[0:14] SECOND, GET) 3
+[0:15] AND THEN FOLD
+[0:16] THEM :3 TIMES
+[0:17] LOOK:SOMETHING LIKE THIS.
+[0:19] THE INSOLES SO
+[0:20] NO ONE WILL ;
+[0:21] IS GONNA) BE
+[0:22] IT ELIMINATES ROSACEA,
+[0:22 - 0:24] Cera
+[0:22 - 0:24] TINTED SUNSCREEN
+[0:23] ACNE SCARS,
+[0:24] ASWELL AS
+[0:25] THE THIRD ONE
+[0:26] AN EYEBROW PEN!
+[0:26 - 0:28] Saar Ss
+[0:27] रा ऋचा Es
+[0:27] MUCH MORE STRIKING LOOK,
+[0:28] ‘AND COMBINED WITH
+[0:29] THE TINTED SUNSCREEN,

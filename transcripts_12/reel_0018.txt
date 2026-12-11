@@ -1,0 +1,36 @@
+# model: ggml-large-v3
+========================================================================
+[18] https://www.instagram.com/reel/DgdooHrJ5wJ/
+STATUS: OK
+DURATION: 0:30   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] A ton of looks max creators are leaving the looks maxing space because they say it is
+[0:03 - 0:07] super toxic, it's the worst community to be in, they have to focus on their looks every
+[0:07 - 0:08] time they post a video.
+[0:08 - 0:13] Yeah, number one, water's wet, the grass is green, and dogs shit.
+[0:13 - 0:16] No shit, guys, the community's not going to be great.
+[0:16 - 0:17] It's never been great.
+[0:17 - 0:21] You would know that if you didn't join last year and weren't a grifter who decided to
+[0:21 - 0:25] join because you had genetically very good looks and wanted to make money off people
+[0:25 - 0:25] when it became a trend.
+[0:25 - 0:29] No one actually ever claimed you and you were never in the actual community in the first
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] HOTEISEIMIAVS SPACE
+[0:00] 3) TON OF.
+[0:00 - 0:02] LEAVING THE
+[0:01] LOOKS MAX
+[0:01] CREATORS
+[0:01 - 0:02] LOOKSMAX SPACE...
+[0:02] THE LOOKS MAXING
+[0:03] BECAUSE THEY/SAY,
+[0:05] ine ।
+[0:05] IT;S\THE|WORST)
+[0:06] THEY/HAVE|TO)
+[0:09] YEAH NUMBER)
+[0:14] Sv 2.
+[0:17 - 0:18] ing |
+[0:19] Bg EZ
+[0:19] ‘AND WEREN'T,

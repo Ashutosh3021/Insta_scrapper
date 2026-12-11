@@ -1,0 +1,38 @@
+# model: ggml-large-v3
+========================================================================
+[51] https://www.instagram.com/reel/DgEXo0RhU7D/
+STATUS: OK
+DURATION: 0:57   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] All right, since you guys won't stop harassing me about BS, does it actually work?
+[0:04 - 0:08] Well, it kind of does, probably not in the way you're expecting.
+[0:08 - 0:10] It's not going to grow your bone.
+[0:10 - 0:14] What it will do is make some scar tissue wherever you hit over a long period of time.
+[0:14 - 0:16] You can look at wrestlers and their foreheads.
+[0:16 - 0:22] They usually have pronounced brow ridges, and that's because they are slamming their face into the mat every single time they wrestle.
+[0:22 - 0:24] So, yeah, it will grow a little bit of scar tissue.
+[0:24 - 0:26] It might imitate bone a little bit.
+[0:26 - 0:28] Is it worth it for you?
+[0:28 - 0:29] Well, you have to ask yourself the question.
+[0:30 - 0:31] Do I have a lot of brain cells to spare?
+[0:31 - 0:37] If you do, then, yeah, potentially go for it if you really want, but that is a side effect that will happen every single time.
+[0:37 - 0:39] You're hitting yourself in the head.
+[0:39 - 0:40] So, is it for everybody?
+[0:40 - 0:44] Probably not, but what it actually is pretty good at doing is frotting.
+[0:44 - 0:49] You could just hit yourself, potentially, and then, bang, you have more swelling, which looks like bone.
+[0:49 - 0:55] So, you know, do what you will with that information, but don't try anything I said in this video without talking to a doctor.
+[0:55 - 0:57] And make sure to follow because I know everything.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] rer
+[0:07] Fal
+[0:12] ryl
+[0:35] ३83:
+[0:39] hwy
+[0:43] nel
+[0:44] hel
+[0:45] rel
+[0:48] rel
+[0:51] Fey

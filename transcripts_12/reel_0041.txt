@@ -1,0 +1,59 @@
+# model: ggml-large-v3
+========================================================================
+[41] https://www.instagram.com/reel/DgTZP4dh2o-/
+STATUS: OK
+DURATION: 0:22   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] The worst people in the entire Luxmax community, it's not jesters, it's not people that morph,
+[0:03 - 0:08] it's these damn influencers, dude. They'll be on forums for like three months and they'll go,
+[0:08 - 0:11] all right, I'm a solo course now. I'm going to take advantage of a bunch of these people
+[0:11 - 0:14] that want to make their lives better just to make some money. And I've been on forums for
+[0:14 - 0:18] seven years. It didn't used to always be like this. And that's why I started my social media
+[0:18 - 0:22] and do free Luxmax guides so you guys don't have to get scammed by these losers.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] en Oi
+[0:00] tj TRUTHIAB
+[0:00] “INEUWENCERS"
+[0:00] aq WORST PEOPLE
+[0:01] यु iu
+[0:01] UENCERS"
+[0:01] s'MAX
+[0:01] COMMUNITY
+[0:02] सहला.
+[0:02] IT'S NOT “=
+[0:02] xia
+[0:03] IT'S NOT PEOPLE
+[0:04] IT'S THESE DAMN
+[0:05] INFLUENCERS DUDE
+[0:06] & LLIBE ON
+[0:09] I'M GONNA TAKE
+[0:11] THAT WANNA MARE
+[0:12] THEIR LIVES BETTER
+[0:12] Xla
+[0:13] vad
+[0:13] चर ej
+[0:13] SOME|MONEY
+[0:13] ala
+[0:14] Lf Sé
+[0:14] Onroru FOR
+[0:15] IT DIDN'T USED
+[0:16] | UNC
+[0:16] oie
+[0:16] VA JE THIS
+[0:17] AND THAT'S WHY
+[0:18] SOCIAL 2
+[0:20] GUIDES व tae eo
+[0:20] = Teen
+[0:20] soy
+[0:20 - 0:22] हू roa
+[0:21] हू सामबढ
+[0:21] 5 कर
+[0:21] SCAMMED BY
+[0:21] xla
+[0:21 - 0:22] GUIDES @demarcusknowsall
+[0:22] THES!
+[0:22] Mes ~
+[0:22] xIA

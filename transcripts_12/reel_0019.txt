@@ -1,0 +1,52 @@
+# model: ggml-large-v3
+========================================================================
+[19] https://www.instagram.com/reel/DgdfSfsvclL/
+STATUS: OK
+DURATION: 0:30   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] I don't understand why 99% of looks maxers don't prioritize their eyelashes considering they
+[0:05 - 0:09] probably have the highest ROI out of any feature for the eye area. Growing your eyelashes is very
+[0:09 - 0:15] simple. Using Latisse and Oral Minoxidil we can grow them super fast. Screenshots so you can save
+[0:15 - 0:20] this. Once they're grown, ideally we want them curled. So use something like a lash lift or a
+[0:20 - 0:24] curler to eliminate a lot of upper eyelid exposure and add way more strikingness to your face.
+[0:24 - 0:29] Dyeing your eyelashes or using something like mascara with eyeliner is a very good option as
+[0:29 - 0:30] well for making you mock.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ul अर
+[0:00 - 0:01] LOOKSMAX GUIDE
+[0:01] FULL:
+[0:01] YELASH)
+[0:02] श्र
+[0:07] i आता
+[0:08] GROWING YOUR
+[0:08] EYELASHES
+[0:09] 2 LASHES
+[0:09] SSAA 2
+[0:10] > LATISSE / BIMATOPROST
+[0:10] hussain ~
+[0:10 - 0:15] GROW LASHES
+[0:11] LOR
+[0:11 - 0:15] Lamsse /
+[0:12] हिल LASHES
+[0:12] ROWS
+[0:12] bn ज+.
+[0:14] LATISSE / BIMATOPROST
+[0:14] hare
+[0:15] Spon
+[0:15] ase SAVE aN
+[0:16] ONCE THEY ARE GROWN
+[0:16] IDEALLY WE WANT’
+[0:18] SO USE
+[0:18 - 0:24] CU RL LASHES
+[0:19] LIFTOR A
+[0:20] ELIMINATE A)
+[0:21] OF UPPER
+[0:22] EYELID
+[0:23] MORE
+[0:24] YOUR
+[0:26] श्र
+[0:27] LIKE MASCARA Ui TH
+[0:28] ISA

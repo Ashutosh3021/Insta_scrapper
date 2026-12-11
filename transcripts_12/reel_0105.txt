@@ -1,0 +1,56 @@
+# model: ggml-large-v3
+========================================================================
+[105] https://www.instagram.com/reel/DfiPqdaRdMu/
+STATUS: OK
+DURATION: 0:24   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] What is pregabalin and why are people taking it and how are they even getting their hands
+[0:02 - 0:03] on it?
+[0:03 - 0:06] Well, they're taking it because it mimics alcohol for zero calories.
+[0:06 - 0:09] It binds to your GABA receptor, the same thing that alcohol would do, and it makes people
+[0:09 - 0:11] lower their inhibition or their social anxiety.
+[0:11 - 0:16] They take 600 to 900 milligrams, which is out of the ideal dose for prescription.
+[0:16 - 0:17] But where are they getting this?
+[0:17 - 0:20] Well, they're going to India Mart and they're checking for India Mart labeled sellers that
+[0:20 - 0:23] have a lot of credibility behind them and they are ordering it straight from India.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] | WHY ARE
+[0:01 - 0:02] FULIAPREGABALIN
+[0:01 - 0:02] GUIDE
+[0:01 - 0:02] (WITHISOURGES)
+[0:02] 1 EVEN GETTING
+[0:03] WELL THEY'RE TAKING
+[0:04] IT जे, IT
+[0:06] हल्का
+[0:06] ocsete
+[0:06] ste
+[0:06] ITBINDS y
+[0:07] coway
+[0:07] THE SAME \
+[0:08] AND IT MAKES
+[0:09] PEOPLE
+[0:11 - 0:12] ANXIETY THEY ’
+[0:13] NHICH IS OUT
+[0:13 - 0:15] 600 T0 900 MG}
+[0:16] BUT WHERE रे ६
+[0:16 - 0:17] WHERE ARE THEY GETTING THIS
+[0:17] WELL THEY'RE GOING
+[0:18] indiama
+[0:18] | AND हैं NS
+[0:19] 1 या
+[0:20] #क्षआ
+[0:20] a | HAVE A
+[0:21] ali
+[0:21] a . mene
+[0:21] LOT OF =)
+[0:22] indiatniaue
+[0:22] zat
+[0:22] = IT STRAIGHT
+[0:23] #ह INDIA
+[0:23 - 0:24] DISCLAIMER
+[0:23 - 0:24] NOTHING IN THIS VIDEO
+[0:23 - 0:24] IS MEDICAL ADVICE
+[0:24] ISN'T THAT CRAZY

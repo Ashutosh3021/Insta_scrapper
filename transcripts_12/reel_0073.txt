@@ -1,0 +1,67 @@
+# model: ggml-large-v3
+========================================================================
+[73] https://www.instagram.com/reel/DfxpVEhuJcU/
+STATUS: OK
+DURATION: 0:24   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] I've made countless free looks max guides, but if I could only read through three, which
+[0:03 - 0:05] ones would I choose and why?
+[0:05 - 0:07] The first one I would choose is my skincare guide.
+[0:07 - 0:10] It goes over every single type of acne and it has daily skincare routines for each type.
+[0:10 - 0:13] Number two is going to be my coloring guide.
+[0:13 - 0:16] I think it's the best coloring guide ever made and it goes over every single thing that
+[0:16 - 0:17] you can do for coloring.
+[0:17 - 0:21] And probably most importantly for me, I would say my growth hormone guide is my best one
+[0:21 - 0:21] I've ever made.
+[0:21 - 0:24] It goes over every single thing that someone could possibly learn about growth hormone.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] TOR:3\BEST)
+[0:00] PRESLOCIS
+[0:00] y GUIDES
+[0:00] a MADE;
+[0:00] COUNTLES:
+[0:01] LOP:3)/BEST
+[0:01] Res
+[0:01] FREE LOOKS MAX
+[0:02] TOP3 NEST
+[0:02] FREE: UOOKSMAX GUIDES
+[0:02] 7 YEARS ON
+[0:02] LOOKSMAX FORUMS
+[0:03] THROUGH ° हे
+[0:04] ONLY, 3
+[0:04] कक जी
+[0:05] THE FIRST ON
+[0:09] ali
+[0:09] SKINCARE
+[0:09] ROUTINES
+[0:10] EVERY GUIDE IS
+[0:10] COMPLETELY FREE
+[0:10] IN MY DISCORD
+[0:10] FOR EACH TYPE
+[0:12] COLORING GUIDE
+[0:13] I THINK IT'S
+[0:14] MADE
+[0:15] oye
+[0:15] OVER EVERY SINGLE
+[0:16] CAN DO
+[0:17] 10+ HOURS OF TYPING
+[0:17] \ (FOR ME TO MAKE IT)
+[0:17] FOR COLORING AND
+[0:18] PROBABLY MOST
+[0:18] IMPORTANTLY
+[0:19] DIS!
+[0:19] IMER:
+[0:19] THIS IS NOT MEDIC.
+[0:19] ADVICE
+[0:19] eye
+[0:19] I WOULD SAY
+[0:20] GUIDE IS MY
+[0:22] est
+[0:22] aly
+[0:22] SINGLE THING
+[0:23] ail
+[0:24] eget
+[0:24] i HORMONE

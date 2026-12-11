@@ -1,0 +1,240 @@
+# model: ggml-large-v3
+========================================================================
+[75] https://www.instagram.com/reel/DfxpIRjhDFp/
+STATUS: OK
+DURATION: 1:00   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] The first thing everybody should know when starting a testosterone cycle is what dose
+[0:03 - 0:07] they are going to be doing. So this video is going to be covering every dose as well as
+[0:07 - 0:10] side effects of each dose. Make sure to save the video so you can watch it again when you need it.
+[0:10 - 0:14] The first thing to know before a testosterone cycle is that if you do 200 or even 500,
+[0:14 - 0:18] you're going to be suppressed the same amount, which is going to be zero natural testosterone
+[0:18 - 0:22] production. 200 milligrams is a typical TRT dose and you won't see that much gains from it,
+[0:22 - 0:27] but you will feel better throughout the day. 250 milligrams is very similar. At 300 milligrams,
+[0:27 - 0:31] you will realize more of the anabolic effect and you might want to have an aromatase inhibitor on
+[0:31 - 0:35] hand. At 350 milligrams, the side effects start to ramp up a little bit, so it's probably good
+[0:35 - 0:39] to have an aromatase inhibitor as well as several ancillaries on hand. 400 milligrams is where it
+[0:39 - 0:42] gets really fun because this is when you start to actually realize the anabolic effects of
+[0:42 - 0:46] testosterone. You will see yourself get a lot bigger, but you will encounter a lot more bloat
+[0:46 - 0:50] as well as other side effects. At 500 milligrams, you need to be very tapped in with your ancillaries
+[0:50 - 0:53] as well as getting blood work done pretty occasionally just to make sure that your
+[0:53 - 0:57] health markers are in check. Next video, I will be going over testosterone side effect mitigation.
+[0:57 - 1:00] If this video is not medical advice, seek out a medical professional before trying anything in this video.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] THE FIRST THING
+[0:00 - 0:01] GUIDE
+[0:00 - 0:02] (THE\ULTIMATE
+[0:00 - 0:03] TESTOSTERONE DOSING
+[0:01] ily
+[0:01] EVERYBODY SHOULD
+[0:01] KNOW
+[0:02] TESTOSTERONE CYCLE
+[0:03] IS WHAT DOSE
+[0:04] TO BE DOING
+[0:05] SULLIN
+[0:06] BE COVERING EVERY
+[0:07] SIDE EFFECTS OF
+[0:08] MAKE SURE TO
+[0:08 - 0:10] ile
+[0:09] ivi
+[0:09] SAVE THE VIDEO
+[0:10] WHEN YOU NEED
+[0:11] TO KNOW BEFORE
+[0:11 - 0:12] why
+[0:12] (UTE
+[0:12] ATESTOSTERONE CYCLE
+[0:13] YOU DO 200
+[0:14] OR EVEN 500
+[0:15] YOU'RE GONNA BE
+[0:16] AMOUNT
+[0:17] BE ZERO NATURAL
+[0:18] viy
+[0:18] TESTOSTERONE
+[0:18] PRODUCTION
+[0:19] FERTILITY SUPPRESSION: LOWISH WITH HCG AND HMG
+[0:19] ० CHOOS!
+[0:19] ‘SY TO MANAGE
+[0:19] 200 MG IS
+[0:19 - 0:24] ECTED ANABOLIC EXPOSURE: MODERATE
+[0:19 - 0:24] EXPECTED AROMATIZATION: MODERATE
+[0:19 - 0:24] WATER RETENTION: LOW
+[0:19 - 0:24] FACIAL BLOATING: LOW
+[0:19 - 0:24] HDL AND LDL EFFECT: HDL DOWN LDL VARIABLE
+[0:19 - 0:24] FSH SUPPRESSIO!
+[0:19 - 0:25] MAIN REASON To
+[0:19 - 0:26] HEMATOCRIT EFFECT: MODERATE
+[0:19 - 0:26] GYNECOMASTIA: MODERATE
+[0:19 - 0:27] BLOOD PRESSURE EFFECT: LOW TO MODERATE
+[0:19 - 0:27] ‘ACNE: MODERATE
+[0:19 - 0:31] 200 MG/WEEK
+[0:19 - 0:31] JON: INTENSE
+[0:19 - 0:47] HAIR LOSS: GENETICALLY DEPENDENT
+[0:19 - 0:47] FSH SUPPRESSION: INTENSE
+[0:20] ATYPICALTRT
+[0:20 - 0:23] CHOOSE: EASY TO MANAGE
+[0:20 - 0:24] J]ODERATE
+[0:20 - 0:31] FERTILITY SUPPRESSIOI
+[0:20 - 0:35] |ON: LOWISH WITH HCG AND HMG
+[0:21] AND YOU WON'T
+[0:22] GAINS FROM IT
+[0:22 - 0:24] MAIN REASON TO CHOOSE: EASY TO MANAGE
+[0:23] 4 ye
+[0:23] BUT,VOU WILL
+[0:24] THE DAY
+[0:25] 250 MGIS
+[0:25 - 0:26] PECTED ANABOI
+[0:25 - 0:26] XPOSURE: MODERATE
+[0:25 - 0:26] PECTED ARON
+[0:25 - 0:26] ING: LOW TO MODERATE
+[0:25 - 0:26] HDL AND LDL EFFE
+[0:25 - 0:26] HOL DOWN LDL VARIABLE
+[0:25 - 0:26] FSH
+[0:25 - 0:26] MAIN REASON TO CHOOSE: GREATER ANABOLIC EXPOSURE
+[0:25 - 0:26] ‘THAN 200 MG WHILE STILL BEING EASY TO MANAGE
+[0:25 - 0:29] ED AROMATIZATION: MODERATE.
+[0:25 - 0:29] ACIAL BLOA\
+[0:25 - 0:35] JPPRES:
+[0:25 - 0:38] WATER RETENTION: MODERATE
+[0:26] WATER Ri
+[0:26] :55101
+[0:26] है से Fs
+[0:26] VERY,SIMILAR
+[0:27] EXPECTED ANA\
+[0:27] /OSURE: ABOUT 5.2 KG FAT FREE
+[0:27] EXPECTED AROMATIZATION: MODERATE
+[0:27] Facl
+[0:27] IAL 814
+[0:27] HEMAT(
+[0:27] Hal
+[0:27] GYNECOMASTI
+[0:27] MAIN REASON TO CHOOSE: MEDIUM ANABOLIC EXPOSURE
+[0:27] AT-300 MG
+[0:27 - 0:29] HDL AND LOL EFFECT: HDL DOWN LDL VARIABLE
+[0:27 - 0:30] RIT EFFECT: MODERATE TO HIGH
+[0:27 - 0:31] MASS GAINED OVER 20 WEEKS IN CONTROLLED RESEARCH
+[0:27 - 0:31] sTING: MODERATE
+[0:28] EXPECTED ANABOLIC EXPOSURE: ABOUT 5.2 KG FAT FREE
+[0:28] HEMATOCRIT EFFE
+[0:28] JODERATE
+[0:28] 10०5
+[0:28] ६9101 ANABOLIC EXPOSURE
+[0:28] MORE OF THE
+[0:28 - 0:29] BLOOD PRI
+[0:28 - 0:29] GYNECOM
+[0:28 - 0:29] MAIN REASON TO
+[0:28 - 0:31] 00 PRESSURE EFFECT: MODERATE
+[0:29] EXPECTED ANABOLIC EXPOSURE: AB *
+[0:29] MASS GAINED OVER 20 WEEKS IN COI
+[0:29] 00s!
+[0:29] MEDIUM ANABOLIC EXPOSURE
+[0:29] है है
+[0:29] YOu MIGHT WANT
+[0:29 - 0:40] HEMATOCRIT EFFECT: MODERATE TO HIGH
+[0:30] FACIAL BLC
+[0:30] BLOX
+[0:30] HEMATO
+[0:30] GYNECOMASTIA: MODERATE
+[0:30] AROMATASE INHIBITOR ON
+[0:30 - 0:31] EXPECTED ANABOLI
+[0:30 - 0:31] १0507: ABOUT 5.2 KG FAT FREE
+[0:30 - 0:31] HDL AND LOL EFFECT
+[0:30 - 0:31] HDL DOWN LDL VARIABLE
+[0:30 - 0:31] Hal
+[0:30 - 0:38] EXPECTED AROMATIZATION: MODERATE TO HIGH
+[0:30 - 0:38] MAIN REASON TO CHOOSE: GREATER ANABOLIC EXPOSURE,
+[0:30 - 0:40] ACNE: MODERATE TO HIGH
+[0:31] FACIAL 81८
+[0:31] GYNECOMASTI
+[0:31] MODERATE
+[0:31] HAND
+[0:32] AT-350 MG
+[0:32 - 0:34] EXPECTED ANABOLIC EXPOSURE: MODERATE
+[0:32 - 0:34] GYNECK
+[0:32 - 0:38] 350 MG/WEEK
+[0:32 - 0:38] GYNECOMASTIA: MODERATE TO HIGH
+[0:32 - 0:38] FERTILIT
+[0:32 - 0:47] FACIAL BLOATING: MODERATE TO HIGH
+[0:32 - 0:47] BLOOD PRESSURE EFFECT: MODERATE TO HIGH
+[0:32 - 0:47] HDL AND LDL EFFECT: HDL DOWN LOL VARIABLE
+[0:33] START|TO RAMP
+[0:34] BIT
+[0:35] EXPECTED ANABOLIC EXPOS!
+[0:35] IRE: MODERATE.
+[0:35] FACIAL BLOATIN
+[0:35] LH SUPPRE:
+[0:35] SION: INTENSE
+[0:35] GOOD T0 HAVE
+[0:36] AN AROMATASE INHIBITOR
+[0:36 - 0:37] EXPECTED ANABO
+[0:36 - 0:37] LIC EXPOSURE: MODERATE
+[0:36 - 0:47] FERTILITY SUPPRESSION: LOWISH WITH HCG AND HMG.
+[0:37] SEVERAL ANCILLARIES ON
+[0:38] IRE: MODERATE.
+[0:38] FACIAL BLOATIN
+[0:38] UPPRE:
+[0:38] 7 Sy
+[0:38] HAND
+[0:38 - 0:44] EXPECTED ANABOLIC EXPOS!
+[0:39] 400 MG IS
+[0:39 - 0:40] GYNECOMASTIA: HIGH
+[0:39 - 0:40] MAIN REASON TO CH
+[0:39 - 0:40] E: HIGH ANABOLIC EXPOSURE
+[0:39 - 0:43] EXPECTED AROMATIZATION: HIGH
+[0:39 - 0:47] 400 MG/WEEK
+[0:39 - 0:47] WATER RETENTION: HIGH
+[0:39 - 0:47] ACNE: HIGH
+[0:39 - 0:47] MAIN REASON TO AVOID: MORE SIDES
+[0:40] XPOSUI
+[0:40] HAIR 105
+[0:40] od tee
+[0:40] O62
+[0:40] BECAUSE THIS IS
+[0:41] TO ACTUALLY REALIZE
+[0:41 - 0:42] HEMATC
+[0:41 - 0:43] MAIN REASON TO CHOOSE: HIGH ANABOLIC EXPOSURE
+[0:41 - 0:44] POSURE: MODERATE/HIGH
+[0:41 - 0:44] |ATOCRIT EFFECT: HIGH
+[0:41 - 0:44] HAIR Los
+[0:41 - 0:47] IN: HIGH
+[0:41 - 0:47] GYNECOMA:
+[0:41 - 0:47] 1A: HIGH
+[0:42] 7 है
+[0:42] THE ANABOLIC EFFECTS
+[0:43] yey
+[0:43] OF TESTOSTERONE
+[0:43 - 0:47] HEMATOCRIT EFFECT: HIGH
+[0:44] XPOSUI
+[0:44] BLOOD P
+[0:44] :SSURE EFFECT: MODERATE TO HIGH
+[0:44] HEI
+[0:44] /NECOMI
+[0:44] MAIN REASON To CHO!
+[0:44] YOURSELE.GET A
+[0:44 - 0:47] EXPECTED AROMATIZ/
+[0:44 - 0:47] ६: HIGH ANABOLIC EXPOSURE
+[0:45] BUT,YOU WILL
+[0:45 - 0:47] EXPECTED ANABOLIC EXPOSURE: MODERATE/HIGH
+[0:45 - 0:47] |AIN REAS
+[0:45 - 0:47] {ON TO CH
+[0:46] MORE BLOAT
+[0:47] OTHER SIDE EFFECTS
+[0:48] ॥ 9500 MG
+[0:49] BE VERY TAPPED
+[0:50] ANCILLARIES
+[0:51] GETTING BLOOD WORK
+[0:52] DONE PRETTY
+[0:52] OCCASIONALLY
+[0:53] HEALTH MARKERS ARE
+[0:54] IN CHECK
+[0:55] WILL BE GOING
+[0:56] vie
+[0:56 - 0:57] SIDE EFFECT MITIGATION
+[0:57] क्र््य्य्ब्य्य
+[0:58] NOT MEDICAL ADVICE
+[0:59] viy
+[0:59] MEDICAL PROFESSIONAL
+[1:00] ivly
+[1:00] BEFORE TRYING ANYTHING

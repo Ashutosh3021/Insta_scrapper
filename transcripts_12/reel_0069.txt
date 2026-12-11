@@ -1,0 +1,64 @@
+# model: ggml-large-v3
+========================================================================
+[69] https://www.instagram.com/reel/Df0V302P98i/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Why do I give out free looksmax guides when I could easily charge people money for them?
+[0:03 - 0:05] And why did I start a social media in general?
+[0:05 - 0:09] Well, it's mostly because I was sick and tired of seeing misinformation and cope on my For You page.
+[0:09 - 0:13] When I see people doing things like URTA and irreversibly messing up their bodies or taking
+[0:13 - 0:18] growth hormone with no ancillaries and no idea how to do it, it was sickening to me to see that
+[0:18 - 0:22] people were profiting and making money off them. And so I decided that I would do it all for free
+[0:22 - 0:26] to counteract and offset the evil influencers that are scamming you guys.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] GIVE OUT FREE
+[0:00 - 0:02] WHY DO | MAKE
+[0:00 - 0:02] FULLAGUIDES|/FOR FREE?
+[0:00 - 0:02] 7 YEARS ON
+[0:00 - 0:02] LOOKSMAX FORUMS
+[0:01] LOOKS WAX GUIDES
+[0:01 - 0:02] GUIDES @demarcusknowsall
+[0:02] \.4— EASILY CHARGE PEOPLE
+[0:03] खेर
+[0:03] AND WHY DID
+[0:04] SOCIAL MEDIA IN
+[0:05] DEMARCUSKNOWSALL
+[0:05] GENERAL
+[0:06] BECAUSE
+[0:07] AND TIRED OF
+[0:08] The FULL
+[0:08] Thumb Pulling
+[0:08] 8:70
+[0:08] SEEING MISINFORMATION
+[0:09] FUL!
+[0:09] Pulli
+[0:09] MY FOR YOU
+[0:10] Bex
+[0:10] “PEOPLE DOING THINGS
+[0:11] LIKE ERDA
+[0:12] AND IRREVERSIBLY
+[0:12] MESSING
+[0:13] UP THEIR BODIES
+[0:14] कप HORMONE WITH NO
+[0:15] ora
+[0:15] yes
+[0:15] pHs
+[0:15] ANCILLARIES
+[0:16] (cal
+[0:16] 4५८
+[0:16] HOW TO DO
+[0:17] el SICKENING TO ME
+[0:18] TO SEE THAT
+[0:19] \¢ PEOPLE WERE PROFITING
+[0:20] OFF THEM
+[0:21] 4५८
+[0:21] DECIDED THAT I
+[0:22] ALL FOR FREE
+[0:23] TO COUNTERACT
+[0:24] AND OFFSET THE
+[0:25] vi eu INFLUENCERS THAT
+[0:26] A ARE SCAMMING YOU

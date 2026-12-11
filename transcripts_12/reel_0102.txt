@@ -1,0 +1,69 @@
+# model: ggml-large-v3
+========================================================================
+[102] https://www.instagram.com/reel/DfiPwxxPIOI/
+STATUS: OK
+DURATION: 0:32   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] You want more bone mass and your development is crucial.
+[0:02 - 0:03] So what are the top five supplements
+[0:03 - 0:05] that are gonna increase the amount of bone you are building?
+[0:05 - 0:06] Make sure to save the video
+[0:06 - 0:09] so you never lose this supplement stack because it's peak.
+[0:09 - 0:12] Firstly, eight grams daily of inline type probiotic fiber.
+[0:12 - 0:13] This increases the amount of calcium
+[0:13 - 0:14] that is able to be used for bone building.
+[0:14 - 0:18] Number two, calcium, 1,300 milligrams total daily intake.
+[0:18 - 0:19] This is one of the main drivers
+[0:19 - 0:20] of hydroxyapatite formation,
+[0:20 - 0:22] which is very crucial for bone building.
+[0:22 - 0:25] The third supplement is gonna be 600 IUs daily of D3.
+[0:25 - 0:27] Fourth is gonna be 400 milligrams of magnesium daily.
+[0:27 - 0:29] Number five is 11 milligrams daily of zinc.
+[0:29 - 0:31] Follow if you want free LuxMax guides and real information.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] THE BEST
+[0:00] SUPPLEMENT
+[0:00] STACK
+[0:02] लि अत Bie
+[0:02 - 0:04] 7 YEARS ON
+[0:02 - 0:04] LOOKSMAX FORUMS
+[0:03] LEMENTS)
+[0:07] Yom
+[0:08] “ क्षय
+[0:12] HI: | ES THE
+[0:14] FOR 5ONE BUILDING
+[0:16] ह 1360 MILLIGRAMS
+[0:17] Pain
+[0:17] INTARE
+[0:18] Primary
+[0:18] APRTITE AN
+[0:18] (ACCRUAL
+[0:18] OFT
+[0:18 - 0:19] For
+[0:19] OR HY
+[0:19] 30४६४
+[0:19] OXVA
+[0:19] ATITE
+[0:19] FORMATION
+[0:20] Vane
+[0:20] HYDROXYAPATITE
+[0:24] fro
+[0:25] roy
+[0:26] DAILY
+[0:26 - 0:27] OF MAGNESIUM
+[0:27] Mag
+[0:29 - 0:31] ‘SUPPORTS NORMAL GROWTH AND BONE FORMING PROCESSES
+[0:30] WANT FREE 753
+[0:30] OKS
+[0:30 - 0:31] ESSES
+[0:30 - 0:31] (200 2.८ ero sae Ta
+[0:30 - 0:31] asa women ene
+[0:30 - 0:31] INoREASE THE AMOUNT OF OETARY CALCIUM AVAILABLE FOR SKELETAL MINERALIZATION
+[0:30 - 0:31] nan cLcu aconron DE uid NERAEATIN OM AON DOENCENC.
+[0:30 - 0:31] ‘SUPPLEMENTATION I MOST DEFENSIBLE WHEN DIETARY INTAKE! INADEQUATE.
+[0:30 - 0:31] PRIMARY MINERAL FOR HYDROXYAPATITE AND HAS DIRECT EVIDENCE FOR,
+[0:30 - 0:31] INCREASED BONE MINERAL ACCRUAL WHEN INTAKE IS LOW.
+[0:31] INFORMATION

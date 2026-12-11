@@ -1,0 +1,34 @@
+# model: ggml-large-v3
+========================================================================
+[34] https://www.instagram.com/reel/DgWFprosMNd/
+STATUS: OK
+DURATION: 0:13   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] After being on forums for seven years, I hear a lot of people overcomplicating and confusing what actually causes hollow cheeks.
+[0:06 - 0:13] Hollow cheeks are only caused realistically by zygomatic projection, facial leanness, as well as facial bloat.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] AFTER," ON
+[0:00 - 0:02] what:
+[0:00 - 0:02] ACTUALLY,
+[0:00 - 0:02] causesjhollow{cheeks
+[0:00 - 0:03] LOOKSMAX.ORG
+[0:00 - 0:03] HEAD RATER OF
+[0:01] FORUMS EE
+[0:02] ई' LOT OF
+[0:03] cesmaipeans
+[0:03] oe ome
+[0:03] PEOPLE OVERGOMBUCATING AND
+[0:05] WHAT scUMLY
+[0:06] HOLLOW Geeks
+[0:07] HOLLOW, हि ARE
+[0:08] ONLY | =
+[0:09] ‘OJECTION
+[0:09 - 0:10] BY ZVGOMATIC
+[0:11] TRAN
+[0:11] FACIAL LEANNESS AS
+[0:12] FRR,
+[0:12] moe
+[0:12] WELLAS)

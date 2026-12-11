@@ -1,0 +1,95 @@
+# model: ggml-large-v3
+========================================================================
+[62] https://www.instagram.com/reel/Df5dVwqB4Z9/
+STATUS: OK
+DURATION: 0:44   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] You've tried every skincare routine, but none of them have really worked for you.
+[0:03 - 0:08] Well, 85% of men aged 15 to 25 have hormonal acne sometime throughout that period.
+[0:08 - 0:09] So let's see if that's you.
+[0:09 - 0:13] A very good way to test if your acne is hormonal is by where it is appearing on your body.
+[0:13 - 0:16] If it's appearing around your mandible or your chest or your back,
+[0:16 - 0:18] there's a good chance that it is hormonal acne.
+[0:18 - 0:21] Simplified, when our body has more testosterone, we have more oil production,
+[0:21 - 0:24] and our pores don't unclog as easily.
+[0:24 - 0:25] This leads to inflammation and acne.
+[0:25 - 0:27] So how can we easily fix this?
+[0:27 - 0:31] Well, there's things that are topical antiandrogens, as well as things like isotretinoin,
+[0:31 - 0:34] which is an oral pill, which will lower your oil production.
+[0:34 - 0:36] So these things are really going to take you very far.
+[0:36 - 0:40] Here's an AM and PM guide for my natural fellas, as well as my fellas on gear,
+[0:40 - 0:41] that I've written up for y'all.
+[0:41 - 0:44] Stay tuned because next video is going to be over a proper diet to reduce acne.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] Pp SKIN
+[0:01] ad R
+[0:02] THEM HAVE REALLY
+[0:02] Ty आआ
+[0:03] a. 2a
+[0:04] MEN AGE 1
+[0:05] TO HAVE
+[0:09] ४०७
+[0:13] IF IT'S APPEARING
+[0:16] OR|YOUR|B
+[0:17] Lay a
+[0:17] ONAL’
+[0:18] SIMI
+[0:18 - 0:24] HORMONAL ACNE
+[0:19] ‘ afi
+[0:19] OUR
+[0:20] ris
+[0:20] ORE
+[0:21] uu i
+[0:21] IL PRODUCTION
+[0:21 - 0:23] HORA
+[0:21 - 0:23] feces
+[0:21 - 0:23] once
+[0:21 - 0:23] ren
+[0:21 - 0:23] Anon
+[0:21 - 0:23] jonve
+[0:21 - 0:25] IWoneases senum.
+[0:21 - 0:25] N+ INFLAMMATION
+[0:21 - 0:25] ATEOM PRODL
+[0:21 - 0:25] anorosen se
+[0:21 - 0:25] seoum
+[0:21 - 0:25] Noni 8.
+[0:22] IWoREASES SERUM «FOLLCULA
+[0:22] sonocens sh
+[0:22] DUCTION
+[0:22] [ANDROGEN SENSIVE CELLS TH
+[0:22] १०४६७ 80401 + SRONG
+[0:22] us sicnaune
+[0:22] InCULATING ANOROGEN RE
+[0:22] GEN SENSITIVE SKIN
+[0:22] ons
+[0:22] STERONE
+[0:22] user
+[0:22] EM ORWVEN ACNE
+[0:22] OUR
+[0:22] PORES
+[0:23] ACNE
+[0:23] (३०४००)
+[0:23] word iL
+[0:24] mae
+[0:24] LEADS TO
+[0:25] (1५६
+[0:25] noose
+[0:25] rece
+[0:25] oes
+[0:25] 1०5७४ DRWE
+[0:27] | ily
+[0:27] एवरतिहारष'5
+[0:29] Ard
+[0:30] 4! तक
+[0:31] THINGS t..
+[0:33] WHIC
+[0:35] GONNA
+[0:36] रह 1
+[0:37] ¥ JAN
+[0:39] 1 PEROIDE Wass PnEZERPT
+[0:41] STAY, TUNED,
+[0:41] CrRECRUSE
+[0:44] ACNE

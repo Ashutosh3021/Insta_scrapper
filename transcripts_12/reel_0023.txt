@@ -1,0 +1,76 @@
+# model: ggml-large-v3
+========================================================================
+[23] https://www.instagram.com/reel/DgYbI4aO6Qo/
+STATUS: OK
+DURATION: 0:37   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Part three of the ultimate frame guide. Now we are going over your rear delts. Rear delts are
+[0:04 - 0:08] very important because it adds volume to your shoulder, which is going to make your bideltoid
+[0:08 - 0:12] look bigger. The best thing that you can do for this is face pulls. You should do these three to
+[0:12 - 0:16] four times a week. Higher rep ranges tend to be better since your shoulder is a very unstable
+[0:16 - 0:20] joint. You won't be getting as many injuries as you otherwise would have. Think of this as
+[0:20 - 0:24] you're basically grabbing the rope in front of you and then pointing your thumbs back and pulling it
+[0:24 - 0:29] behind your head like this, feeling it really in your rear delts. Train these until failure or
+[0:29 - 0:34] 1RRIR, which means reps and reserves, and your shoulders will grow. Do this alongside part one
+[0:34 - 0:37] of the guide, which is lateral delt training, and you will have big shoulders.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ve UETIMATE
+[0:00] FRAME(GUIDE
+[0:00] pt3
+[0:00] PART 3 OF
+[0:01] THE ULTIMATE FRAME
+[0:02 - 0:03] GOING OVER YOUR
+[0:03] 1 UETI
+[0:03] FRA
+[0:04 - 0:05] REAR DELTS
+[0:04 - 0:37] 3-4 days per week
+[0:04 - 0:37] 2x12 for both movements
+[0:04 - 0:37] rear delt cable fly:
+[0:04 - 0:37] keep tension on rear delt 3 second
+[0:04 - 0:37] essentric 0.5 second hold
+[0:04 - 0:37] FACE PULLS:
+[0:04 - 0:37] essentric 0.5 second hold do this on cable
+[0:05] BECAUSE IT|ADDS
+[0:06] VOLUME TO
+[0:07] MAKE
+[0:08] DELTOID
+[0:08] BIGGER
+[0:09] ila
+[0:09] ‘THE BEST THING
+[0:11] YOU SHOULD
+[0:12] च्ब्ज्जु
+[0:12] FOUR TIMES A
+[0:13] HIGHER REP.RANGES
+[0:13] vy X
+[0:14] YOUR SHOULDER
+[0:15] AVERY
+[0:15] 19 ३
+[0:16] ‘UNSTABLE
+[0:17] है re)
+[0:17] ‘GETTING AS UH
+[0:18] AS YOU
+[0:19] OTHERWISE
+[0:19] HAVE
+[0:21] YOU'RE
+[0:21] GRABBING
+[0:22] lal
+[0:22] THE ROPE |
+[0:23] Bow
+[0:23] AND THEN
+[0:24] “hey
+[0:24] ) PULLING IT
+[0:25] ” BEHIND YOUR HEAD
+[0:26] FEELING T REALLY
+[0:28] TRAIN THESE T|
+[0:29] FAILURE OR
+[0:30] MEANS REPS
+[0:31] ‘AND
+[0:32] AND YOUR
+[0:33] ALONGSIDE
+[0:34] RT: OF
+[0:35] WHICH IS
+[0:36] ‘AND YOU WILL
+[0:37] HAVE BIG

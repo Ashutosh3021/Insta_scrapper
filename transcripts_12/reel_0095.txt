@@ -1,0 +1,371 @@
+# model: ggml-large-v3
+========================================================================
+[95] https://www.instagram.com/reel/DfngOaOhwym/
+STATUS: OK
+DURATION: 0:31   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Every looks maxer nowadays is obsessed with Marmot
+[0:02 - 0:03] because it gives you three to eight millimeters
+[0:03 - 0:06] of maxilla expansion and potentially one to two millimeters
+[0:06 - 0:08] of maxilla forward projection.
+[0:08 - 0:10] But what are the best orthopedic options
+[0:10 - 0:11] if you're just looking for forward projection?
+[0:11 - 0:14] Well, for upper jaw and maxilla forward growth,
+[0:14 - 0:15] I would suggest something like an Alt-Ramic
+[0:15 - 0:17] with a face mask or a bone-anchored
+[0:17 - 0:19] maxilla projection device, also referred to as a BAMP.
+[0:19 - 0:22] If you have a malocclusion or a overjet,
+[0:22 - 0:25] I suggest something like a TwinBlock or a Herbst appliance.
+[0:25 - 0:27] If you're looking for counterclockwise rotation,
+[0:27 - 0:30] I suggest something like a TAD-assisted molar intrusion.
+[0:30 - 0:31] Talk to your ortho before trying any of these things and follow.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Pay’
+[0:00] EVERY LOOKMAXER
+[0:00] \e ew
+[0:00 - 0:01] BESTsORTHOPEDICS
+[0:00 - 0:01] FOR/EVERYsTYPE OF
+[0:00 - 0:01] EORWARD GROWTH
+[0:01] yap
+[0:01] 1S OBSESSED WITH
+[0:02] (Miniscrew-Assisted
+[0:02] BECAUSE IT GIVES
+[0:02 - 0:03] 7 YEARS ON
+[0:02 - 0:03] LOOKSMAX FORUMS
+[0:03] MARPE
+[0:03] (Miniscrew-Assisted Rapid Palatal Expansion)
+[0:03] 3108
+[0:04] “MILLIMETERS OF MAXILLA
+[0:05] AND ad
+[0:07] छा aon
+[0:07] ce OF MAXILLA
+[0:08] * FORWARD PROJECTION
+[0:09] 493
+[0:09] THE BEST ORTHOPEDIC
+[0:10] ‘IF =) JUST
+[0:11] * LOOKING FOR FORWARD
+[0:12] inspiron नल... cr pit tn,
+[0:12] nan न ge very nny nd
+[0:12] ae a
+[0:12] SS eT
+[0:12] net अल कली: १.०८ १०४०००००-० nen ee eng
+[0:12] 108७६: ७ व
+[0:12] ny a sin an tr i pi कम
+[0:12] eer paca asaya trea ae
+[0:12] TAD-suppar
+[0:12] ८ reyes
+[0:12] ne in et ae acai ng
+[0:12] me see pest cre ani et
+[0:12] mtg Serrscndeeetay oe
+[0:12] 3 erie ny cme
+[0:12] eet emo
+[0:12] Jom ere neg
+[0:12] FOR UPPER
+[0:12 - 0:13] लय ३३20-77
+[0:12 - 0:13] tnt coma se aoe ge peg a pean
+[0:12 - 0:13] ni nt ptt ar nest eth pe en
+[0:12 - 0:13] Maxtary distraction osteogenesis
+[0:12 - 0:13] tine pet na ae ages il en emmy
+[0:12 - 0:14] Reverse pul
+[0:12 - 0:14] mask
+[0:12 - 0:16] {eer |manilary advancement
+[0:12 - 0:19] Upper-Jaw / Midface Forward Growth
+[0:12 - 0:19] ME’ facemask
+[0:12 - 0:19] iybrid ran facomask
+[0:13] inspiron nantes cp pi on,
+[0:13] nan met engine ge erp pny ne
+[0:13] Pee cic
+[0:13] SI eT
+[0:13] ‘ete mtn eh scm nen mee eg
+[0:13] 10६७६: ७०
+[0:13] ny na sin ret i pi कु
+[0:13] cer paca Faia Sceptre ae
+[0:13] pete renee
+[0:13] cae
+[0:13] ne pn ०७००: >27227:722 2 20९००००००-न०«
+[0:13] me te peat cre aaa ee
+[0:13] matteo Serrcn deems ae
+[0:13] otter ie iy cage
+[0:13] eertecnrs
+[0:13] Foc err neg
+[0:13] JAW AND Hn)
+[0:13 - 0:19] ‘AO supported facemask
+[0:14] tn princi ante
+[0:14] aes
+[0:14] forte
+[0:14] dane
+[0:14] ‘symone
+[0:14] tei comma se aon
+[0:14] mack
+[0:14] yoann अर
+[0:14] pep pore
+[0:14] Sere
+[0:14] nit pe nate
+[0:14] erry niece tee
+[0:14] mee
+[0:14] war
+[0:14] nas
+[0:14] i sn
+[0:14] Stee ms मल
+[0:14] हिल
+[0:14] Leeman
+[0:14] itp
+[0:14] meteor
+[0:14] rsh ti
+[0:14] te ema
+[0:14] alee
+[0:14] ested ing
+[0:14] pone
+[0:14] sete ne
+[0:14] Tytaiesion
+[0:14] Matar astraction ot
+[0:14] oor
+[0:14] onesie
+[0:14] rasa
+[0:14] pater leeoct
+[0:14] ‘efor masilary advance
+[0:14] tine yeh eg na tae aspen el en emmy
+[0:14] Fomor neg
+[0:14] SUGGEST
+[0:15] ‘maya porno
+[0:15] ‘net mtomet ८3:८८ अ>००>'-“ जल आज अब
+[0:15] eine
+[0:15] nny nn sn nyt i pie कम
+[0:15] 12%:-*7 777 1:: 77777: 7००२7]
+[0:15] nat et renin tere er acne at ws th न
+[0:15] pote ery
+[0:15] ne pn tt ae
+[0:15] anne ing
+[0:15] ‘tether en ty Caen getter ehh rly
+[0:15] ees
+[0:15] ti veh eg na ta agape ied enone
+[0:15] ooso see
+[0:15] आला
+[0:15 - 0:16] eprint ern
+[0:15 - 0:16] Reverse pul facemask
+[0:15 - 0:16] tt annem,
+[0:15 - 0:16] न्््
+[0:15 - 0:16] 14700 8७४०
+[0:15 - 0:16] 12.10 distract
+[0:15 - 0:18] tet sg paps ten re aati
+[0:15 - 0:19] naan mea engin pe verge pny ptt
+[0:15 - 0:19] 40६ facemask
+[0:15 - 0:19] tnt mma se ae ee peng te ean
+[0:15 - 0:19] TMARPETMSE facemask
+[0:16] सेफ :पेे॑े पा
+[0:16] edt mtn eee mene nei mee ne
+[0:16] peered
+[0:16] ey na sn tn cst i pi
+[0:16] en Ly Sor pa 7००२1
+[0:16] mat et reenter ocean at ws th pepe
+[0:16] pote remeron
+[0:16] ne pn tet पफ
+[0:16] ned ng
+[0:16] Ses
+[0:16] 7 777777::;/: 3
+[0:16] esteogeneis
+[0:16] ether nn ty ames pattem hh rely
+[0:16] rt rong
+[0:16] ti phe na tn agape ie enemy
+[0:16] oose sea
+[0:17] wnt
+[0:17] tt te
+[0:17] पम्प
+[0:17] roo
+[0:17] ey roe
+[0:17] tet comet
+[0:17] soe
+[0:17] vane
+[0:17] et itetn ome,
+[0:17] “SANCHORED
+[0:18] Pa pecictony
+[0:18] ‘et emt eg enone nei mee ne
+[0:18] bo 77
+[0:18] ey a sin nyt i pi
+[0:18] er paca Faia Sepa tect ae
+[0:18] mat et renin tree acne at ws th न
+[0:18] pote remy
+[0:18] mie
+[0:18] See
+[0:18] ether nn ty Camas patent कु
+[0:18] धन्य
+[0:18] 2 advance
+[0:18] ti poh gn na ta a gee
+[0:18] pen ncaa
+[0:18 - 0:19] Reverse pula
+[0:18 - 0:19] enya ent cng eee trio
+[0:18 - 0:19] ne pn tet ae
+[0:18 - 0:19] Bolas pat
+[0:18 - 0:19] ectigtanetton trae coma ae
+[0:18 - 0:19] 21060 distraction oteogenesie
+[0:18 - 0:19] व्यय
+[0:18 - 0:19] ‘somone
+[0:18 - 0:19] a ne ety
+[0:19] Soe ee
+[0:19] जि अब बज ८3:८८ अ>० ००.“ लक नल अब
+[0:19] 777
+[0:19] ty a sin nce ei pie ला
+[0:19] मध्य ८:८5: पे ae
+[0:19] न्््
+[0:19] mat et rani tee racecars th pepe
+[0:19] pote remeron
+[0:19] aie
+[0:19] et stg paps mt re eee
+[0:19] tte ser iene Sa
+[0:19] tetera
+[0:19] prepared
+[0:19] Teor | manly advance
+[0:19] ti php na ta ges
+[0:19] oa ncaa
+[0:19] ASA
+[0:20] भ्म््भ्प्य्प्स्््प््ं्पय
+[0:20] nce est meat ity oe den
+[0:20] mera
+[0:20] sr perry
+[0:20] etn gems
+[0:20] wep man pound mma?
+[0:20] at tg yt tay ed
+[0:20] 77% 777:
+[0:20] en poopie eat cats eens png gl
+[0:20] macecote
+[0:20] re prin in pon tk dpm pity 4
+[0:20] Frankel
+[0:20] ea regen as onary tf ply
+[0:20] eta
+[0:20] a pence ce apenas ety em
+[0:20] च्य्य्य्य्ल्ः
+[0:20] IF YOU
+[0:20 - 0:21] nei pt mani nomi aaron carci yt
+[0:20 - 0:21] Herbst appliance
+[0:20 - 0:21] tana
+[0:20 - 0:21] ostium oscatcome
+[0:20 - 0:21] ionator
+[0:20 - 0:21] Functional clear aligners
+[0:20 - 0:21] 8550 mandibular advancement
+[0:20 - 0:21] Mandibular dletracton osteogenese
+[0:20 - 0:21] ates mn enn she gut gn re cme en
+[0:20 - 0:24] Thin Block
+[0:20 - 0:24] ‘Activator
+[0:20 - 0:25] Lower-Jaw Forward Growth
+[0:21] ‘Sprayer caaipema case poe
+[0:21] nce east matty wd
+[0:21] mere ermt
+[0:21] se parry
+[0:21] wager man posed pam? nt
+[0:21] ety pnp md rn
+[0:21] oly
+[0:21] seca 777:
+[0:21] en pecan ater
+[0:21] ene etnies my
+[0:21] panes
+[0:21] ety i i pen tk depen pity 4
+[0:21] es esgeanee as onary ply
+[0:21] Sea
+[0:21] a लव य००० ००-१८“: आम
+[0:21] saree
+[0:22] nara
+[0:22] Mandibular
+[0:22] ones
+[0:22] nate en
+[0:22] lie
+[0:22] SOMETHING
+[0:23] ne gh ani
+[0:23] aoc
+[0:23] rey
+[0:23] myhome
+[0:23] cnn pa wn snl
+[0:23] aren
+[0:23] winomed
+[0:23] Perens
+[0:23] Sree ar
+[0:23] tn pearson
+[0:23] tet
+[0:23] sna
+[0:23] dee
+[0:23] a pine oe
+[0:23] ate me
+[0:23] (304४
+[0:23] LIKE A
+[0:23 - 0:24] etree
+[0:23 - 0:24] ction osteogenesis
+[0:24] nent mth mandi
+[0:24] arte et
+[0:24] pret
+[0:24] पान
+[0:24] tana
+[0:24] perm
+[0:24] pr ermaniy nast
+[0:24] ionator
+[0:24] dng pen
+[0:24] srt
+[0:24] ter
+[0:24] ttm
+[0:24] nin pena ०»
+[0:24] stapes ety
+[0:24] Frankel
+[0:24] pot n rin cs
+[0:24] eee mina
+[0:24] Functional ara
+[0:24] 3550 m
+[0:24] rncement
+[0:24] et pnt
+[0:24] Man
+[0:24] 5 02032:
+[0:24] tt re madn पे
+[0:24] “27०० cme
+[0:24] EAS
+[0:24] OR A
+[0:24 - 0:29] ere
+[0:25] mtn
+[0:25] Mangibul
+[0:25] sie
+[0:25] ronson
+[0:25] rr ay
+[0:25] YOU'RE LOOKING
+[0:25] yen
+[0:25] Beis
+[0:26] treo
+[0:26] FOR COUNTERCLOCKWISE
+[0:26] ROTATION
+[0:26 - 0:27] aye
+[0:26 - 0:31] Forward Rotation / Projection
+[0:26 - 0:31] ‘TaD-asssted mola Intrusion
+[0:27] I SUGGEST SOMETHING
+[0:27 - 0:29] nat
+[0:27 - 0:29] (०००
+[0:28] eta
+[0:28] are
+[0:28] ner een omy
+[0:28] LIKE A TAD
+[0:29] fs, MOLAR
+[0:29] INTRUSION
+[0:30] 234 etn
+[0:30] ary
+[0:30] onder
+[0:30] vcs arg
+[0:30] eae
+[0:30] ouneateb comen
+[0:30 - 0:31] reer
+[0:31] ed terb
+[0:31] eh eed er
+[0:31] scShcceeramicatnyoeatt com
+[0:31] tn en nt eet erg pc ng
+[0:31] Posterior maxillary impaction
+[0:31] “seroma
+[0:31] ated
+[0:31] counterclockwise
+[0:31] 20 ofboth jay
+[0:31] tramp ecu nome
+[0:31] "oni
+[0:31] fap
+[0:31] conan
+[0:31] Maxillomandibular svar
+[0:31] ment
+[0:31] oak emne coer np bo
+[0:31] ध्य्््प्
+[0:31] ad mer nt cet an peg pn agg a ety
+[0:31] ‘Advancement genioplasty
+[0:31] पिया 4४८८८

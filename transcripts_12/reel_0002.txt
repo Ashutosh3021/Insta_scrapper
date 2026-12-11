@@ -1,0 +1,232 @@
+# model: ggml-large-v3
+========================================================================
+[2] https://www.instagram.com/reel/Dgvj_pChnG2/
+STATUS: OK
+DURATION: 0:52   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] There's a way to fix recessed infra-orbitals and get rid of eye bags that has never been
+[0:03 - 0:07] talked about on social media, and it's not hope, and it is fully science-based.
+[0:07 - 0:10] So make sure to save the video because you'll never see something like this again.
+[0:10 - 0:14] It is called rosiglitazone, and it was originally derived for people with type 2 diabetes to
+[0:14 - 0:17] have better insulin sensitivity, which is a benefit in its own.
+[0:17 - 0:20] The way it works is it activates something called PPARY.
+[0:20 - 0:25] This is a receptor inside of your cells that switches on genetic programs for developing
+[0:25 - 0:26] as well as maintaining fat cells.
+[0:27 - 0:31] In vitro, so not in a living human, but on fat cells that are outside of the human body,
+[0:31 - 0:34] it already has been through trials and showed that it increases the amount of fat in that
+[0:34 - 0:34] area.
+[0:34 - 0:38] But how does this actually help with recessed infra-orbitals as well as eye bags?
+[0:38 - 0:42] Well, if you have more fat deposits under your eyes, you're not going to have eye bags
+[0:42 - 0:45] since it is usually caused by a lack of bone underneath.
+[0:45 - 0:49] So by applying something like rosiglitazone topically, you're able to bring back the
+[0:49 - 0:52] fullness in your under eye and give yourself more under eyelid support.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] THERE'SYA\WA Yah O\e|X
+[0:00] (€६5550,
+[0:00] Zam
+[0:00 - 0:01] UNDER EVE QUESTION
+[0:00 - 0:01] Can a diabetes drug fix eye
+[0:00 - 0:01] baas?
+[0:00 - 0:01] Rosiglitazone and the science of fat cells,
+[0:01] जल fy
+[0:01] ४४१६ 21122
+[0:01] RECESSED)
+[0:01] INERAORBITAL
+[0:02] IANDIGET{RI
+[0:02] 92७ EY!
+[0:02 - 0:03] ANATOMY.
+[0:02 - 0:03] Hollows and bags
+[0:02 - 0:03] Ahollowis a groove. A bag is a bulge.
+[0:03] 48 Fa
+[0:03] ॥।।1/1॥112511£४६२/8£८।४
+[0:03] ॥5॥॥६०58०0७1॥2॥1
+[0:03] ISOCIAINMEDIAY
+[0:04] iT HA TEHAS|NEVERIBEEN
+[0:04] TAL KEDYABOUW TS
+[0:04] क्र
+[0:04] 50221॥514॥/८ 210:
+[0:04 - 0:05] THE QUESTION
+[0:04 - 0:05] What could change?
+[0:04 - 0:05] The discussion is about under-eye contour.
+[0:05] ZA. है: Ie
+[0:05 - 0:06] ITgIS]EULLY@SCIENCES
+[0:05 - 0:07] AND}ITJSINOTs (CORE! AND)
+[0:06 - 0:07] acell
+[0:06 - 0:08] FROM CLAIM TO MECHANISM
+[0:06 - 0:08] The idea starts with fat cells
+[0:06 - 0:08] Follow what the drug does inside a cell.
+[0:06 - 0:08] Conceptual ilastation of lipid droplets
+[0:07] ITJISTEUUILVYASCIENCESIE
+[0:07] BASED’
+[0:08] 'SO)]MAKE:! $e, ILOJSAVE!
+[0:08] Wus
+[0:09] First, what rosi
+[0:09] (३2०1९ does.
+[0:09] 8:८/01550/०0॥॥३॥४६४६२.
+[0:09 - 0:10] ‘coMING UP
+[0:09 - 0:10] The evidence behind the
+[0:09 - 0:10] claim
+[0:09 - 0:10] 'SEEISOMETHINGIUIKE!
+[0:09 - 0:10] sT HISTAGAIN
+[0:10] First, what rosiglitazone does.
+[0:10] IBECAUSE)YOU/LIANEVER
+[0:11 - 0:12] ‘THE DRUG
+[0:11 - 0:12] Rosiglitazone
+[0:11 - 0:12] A medicine for type 2 diabetes
+[0:13] Diaseres
+[0:13] FORIPEOPRLE! a Ws 4,
+[0:13 - 0:14] Type 2 diabetes
+[0:13 - 0:14] Its established use is blood sugar control.
+[0:14] DIABETES
+[0:14] FOR: a WHS
+[0:15] OHAVEBETTER Wa
+[0:15 - 0:16] INsuUN
+[0:15 - 0:16] INSULINISENSITIVITW,
+[0:15 - 0:16] Helps the body respond to insulin.
+[0:15 - 0:16] Insulin signal
+[0:15 - 0:16] Cell response
+[0:17] a ISYAYBENERITSIN
+[0:17] ITSIOWN)
+[0:17 - 0:18] Next
+[0:17 - 0:18] From insulin to fat cells
+[0:17 - 0:18] The same receptor regulates other cell functions.
+[0:17 - 0:25] = Gone activity
+[0:17 - 0:25] Conceptual pathway
+[0:18] TE ™ ITAWORK:
+[0:18] IXCTIV ATES ae
+[0:18] SOMETHINGJCAUIED)
+[0:18] ae AA
+[0:18 - 0:19] PPARIr
+[0:19] ARY,
+[0:19] iT HE mE IT WORKSISI
+[0:19] ISHIT
+[0:19] ACTIVATE:
+[0:19] wae
+[0:19] AUED)
+[0:19 - 0:21] ‘THE MECHANISM
+[0:19 - 0:21] Meet PPARy
+[0:19 - 0:21] Rosiglitazone activates this receptor.
+[0:20] १00
+[0:20] iT HE\WAY mm WOR!
+[0:20] KSI
+[0:20] STISHT
+[0:20] IAGTIVATES}
+[0:20] hae CAUTED मई
+[0:21] क्षण
+[0:21] THIS: कल VA
+[0:21 - 0:22] INSIDEJOR WV OURICELUS)
+[0:22] (THISTISYANREGERT.OR)
+[0:22 - 0:23] INSIDE THE CELL
+[0:22 - 0:23] A receptor in the nucleus
+[0:22 - 0:23] PPARy helps regulate gene activity
+[0:22 - 0:25] Rosiglitazone ~
+[0:22 - 0:25] PPARY
+[0:23] =_ SWIT.CHESION)
+[0:23 - 0:24] ‘GENETIC]PROGRAMSIFOR}
+[0:23 - 0:24] DEVEWVOPING)
+[0:24] iT HATRSWIT.CHESION
+[0:24 - 0:25] Genes change their activity
+[0:24 - 0:25] ‘Some of those genes help fat cells develop.
+[0:25] Wd है AS}
+[0:25] hin
+[0:25] FATECEUISIINIVITR
+[0:26] AS} a AS!
+[0:26] MAINTAINING Iam
+[0:26] FATECELIUS)
+[0:26] ITRO
+[0:26 - 0:28] FAT CELLS
+[0:26 - 0:28] Fat cell development
+[0:26 - 0:28] Researchers can observe this in a dish.
+[0:26 - 0:28] Conceptual ilustration of lip droplets
+[0:29] BUTION) = CELES THAT
+[0:29] FARE:
+[0:29] OUTS!
+[0:29] Pain
+[0:29 - 0:30] In vitro means in the lab
+[0:29 - 0:30] Researchers studied cells outside the body.
+[0:29 - 0:30] BODY,
+[0:29 - 0:32] “THE EXPERIMENT.
+[0:30] =e (00
+[0:30] ARI
+[0:30] MSRP /
+[0:30] OUTSIDESORATHEIHUMAN)
+[0:31] Conceptual ilustration of lipid droplet
+[0:31 - 0:32] What did the cells do?
+[0:31 - 0:32] Fat cell differentiation and lipid sce increased.
+[0:32] न ला lipid droplet
+[0:33] THA TY
+[0:33] - HE! V4
+[0:33] 1 है AREA
+[0:33] प्र
+[0:33 - 0:34] ‘THe sTuDy
+[0:33 - 0:34] What did researchers test?
+[0:33 - 0:34] Cultured cells and a mouse model.
+[0:33 - 0:34] AMOUNTIORIFA GIN im
+[0:34] eae |
+[0:34] THA TgITSINCREASES)T HE} v4
+[0:34] BI HATPARE AY
+[0:35] ‘Anatomy and
+[0:35] BUTJHOWIDOESITHIS:
+[0:35] TUALING HEME
+[0:35 - 0:37] ‘THE UNDER-EYE QUESTION,
+[0:35 - 0:37] What would that change?
+[0:35 - 0:37] Anatomy and soft tissue affect under-eye contour,
+[0:36] e.. RECESSED)
+[0:36] Bat
+[0:38] _ pareipoae AGS?
+[0:38 - 0:39] ‘TWO DIFFERENT FEATURES.
+[0:38 - 0:39] A hollow and a bag
+[0:38 - 0:39] ‘One is a groove. The other is a bulge.
+[0:39] FYKow) ~ IMOREIFATg
+[0:39] DEPOSITSIUNDER}VOUR)
+[0:39] EYES:
+[0:40 - 0:41] THE PROPOSED MECHANISM
+[0:40 - 0:41] Changing soft-tissue volume
+[0:40 - 0:41] The theory is that fullness could change contour.
+[0:40 - 0:41] Conceptual ilustration of lipid droplet
+[0:41] fon)
+[0:42] 0 OU/REINOTEGONNA
+[0:42] हे ८(८/८5/051
+[0:42 - 0:43] Bone and soft tissue
+[0:42 - 0:43] Both shape the transition from eyelid to cheek.
+[0:42 - 0:46] LUNDER-EVE ANATOMY.
+[0:43] BYJA\UACK:
+[0:43] BONE! A
+[0:43] CNEERNEAUA ..
+[0:43 - 0:44] = ITISJUSUALLY
+[0:43 - 0:45] CAUSED IG
+[0:44] 1 है|,
+[0:44 - 0:45] Fat, skin, and other tissues shape the lower lid
+[0:44 - 0:45] BYJAWWACKYORJBONE!
+[0:44 - 0:46] Eyelid support
+[0:45] SINCENTy ISJUSUALLLY¢
+[0:45] WaT:
+[0:46] Fat, skin, and other
+[0:46] tues shape the lower lid.
+[0:46 - 0:48] BASOMETHING
+[0:46 - 0:48] LIKE/ROSIGLITAZONE!
+[0:46 - 0:48] ITOPICALILYA
+[0:47 - 0:48] A topical use?
+[0:47 - 0:48] The proposal is to change local tissue volume.
+[0:47 - 0:48] 'SO]BYZARRLYING:
+[0:47 - 0:50] THE HYPOTHESIS
+[0:49] YY OUJRETABLESTO BRING
+[0:49] BACK@THE|FULLNESS)
+[0:49 - 0:50] Under-eye fullness
+[0:49 - 0:50] The proposed cosmetic etfect is a change in
+[0:49 - 0:50] contour.
+[0:50] Y eae UNDERIEY Elam
+[0:51] — YOURSELF
+[0:51] MORE UNDERIEVEUID जन
+[0:51 - 0:52] THE QUESTION
+[0:51 - 0:52] Does that translate to
+[0:51 - 0:52] people?
+[0:51 - 0:52] Here is what the studies can tell us.
+[0:52] pe 5
+[0:52] AND, pe. Pane
+[0:52] MOREJUNDERIEY ELIDA
+[0:52] wus
+[0:52] 1 हि

@@ -1,0 +1,145 @@
+# model: ggml-large-v3
+========================================================================
+[97] https://www.instagram.com/reel/DfkopfWJIFw/
+STATUS: OK
+DURATION: 2:09   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Erdofinitib will cause you to grow much taller than you otherwise would have,
+[0:03 - 0:07] but are the side effects actually worth the risk? Well, I did all the research so you don't have to
+[0:07 - 0:11] lock in. Make sure to save the video because there's a good chance that this will get taken
+[0:11 - 0:15] down, but you will never find the video as informative as this one. Erdofinitib is known
+[0:15 - 0:22] as a FGFR pan inhibitor, so this means it inhibits FGFR 1, 2, 3, and 4. Inhibiting FGFR 1 and 2
+[0:22 - 0:27] leads to side effects like retinal toxicity as well as hyperphosphatemia. FGFR 3 is what puts
+[0:27 - 0:31] a brake on your skeletal development, so by inhibiting this, you're going to be growing
+[0:31 - 0:35] much more bone and getting much more longitudinal bone length, but this doesn't come without the
+[0:35 - 0:40] side effects, so let's jump into those. The inhibition of FGFR 1 leads to side effects like
+[0:40 - 0:46] hyperphosphatemia. In studies, there was a 64% to 80% chance of gaining hyperphosphatemia of any
+[0:46 - 0:51] type and there was a 2% to 5% chance of gaining hyperphosphatemia at the grade of 3. This means
+[0:51 - 0:56] that calcium is getting deposited into your skin. This is obviously not good. People will try things
+[0:56 - 0:57] like a low-phosphate diet or a low-phosphate diet. People will try things like a low-phosphate diet or
+[0:57 - 1:02] they'll even try things like taking a phosphate binder, but this will not fully reduce the side
+[1:02 - 1:07] effects. Inhibition of FGFR 2 actually has some pretty interesting side effects, but also has
+[1:07 - 1:12] the ability to grow the maxilla. This being said, the retinal toxicity side effect cannot really be
+[1:12 - 1:16] overlooked. There was a 20% chance of people getting retinal toxicity, and on top of this,
+[1:16 - 1:20] people will always try to get liquid tears or something to counteract this,
+[1:20 - 1:23] but that doesn't actually solve the root issue. In trials, the only thing that they
+[1:23 - 1:27] were able to do to actually get rid of the retinal toxicity aspect is by lowering the
+[1:27 - 1:32] dose. So liquid tears aren't really going to do anything for that. FGFR 3 inhibition is what people
+[1:32 - 1:37] actually really look for because it is what makes you grow taller. People in studies have grown up
+[1:37 - 1:42] to seven inches in only six months using FGFR 3 inhibitors like ertifinitib, but the bone that you
+[1:42 - 1:48] are actually getting is very erratic and is often leading to things like scoliosis and stuff like
+[1:48 - 1:52] that. Although this is kind of, you know, nitpicked out of specific studies where people were taking
+[1:52 - 1:57] high doses. But does that mean that FGFR 3 inhibitors like ertifinitib are really worth it?
+[1:57 - 2:01] In my opinion, no, there are way better things that doctors use for idiopathic short stature,
+[2:01 - 2:05] such as growth hormone paired with an aromatase inhibitor. If you go to my page, I have way more
+[2:05 - 2:09] stuff about that, but also follow along if you want to be tapped in and know all.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] IB Wi
+[0:00] CAUSE
+[0:01] YOU TO
+[0:02] THAN YOU
+[0:02] OTHERWISE
+[0:03] 7 YEARS ON
+[0:03] LOOKSMAX FORUMS
+[0:03] WOULD HAVE
+[0:04] hae
+[0:04] =! जाला
+[0:04] SIDE
+[0:04] EFF!
+[0:04] 39.3
+[0:04] Sere
+[0:04] ACTUALL
+[0:05] WORTH THE RISK
+[0:06] Sa Wr
+[0:06] ALL THE RESEARCH
+[0:08] डे जे
+[0:09] SAVE 4
+[0:10] CHANCE
+[0:10] THAT.
+[0:11] 601
+[0:11] WILL GET TA
+[0:12] pases
+[0:12] YOU WILL
+[0:13] va 85
+[0:14] AS nth l
+[0:15] श्र
+[0:15] ERDA IS ॥(४0
+[0:18] Sst
+[0:18] SO THIS
+[0:22] INHIBITING FGFRI
+[0:22] AND
+[0:23] 2 LEADS TO
+[0:28] का P\ELY
+[0:32] MORE
+[0:34] BUT THIS aos
+[0:36] LET'S JU!
+[0:37] क्र
+[0:38] THE INHIBITION OF.
+[0:39] .FR1 LEADS
+[0:40] HYPERPHOSPHATEMI
+[0:42] aay
+[0:43] 64 TO x
+[0:44] OF G IG
+[0:46] HYPERPHOSPH
+[0:49] ATT
+[0:50 - 0:53] HYPERPHOSPHATEMI
+[0:51] GRADE OF TH
+[0:53] car
+[0:54] perphosph
+[0:54] (STOBVIOUSLY
+[0:56 - 0:58] ‘perphosphatemio|
+[0:57] Low <=
+[0:57] ome
+[0:58] THINGS LIKE
+[0:59] ero
+[0:59] 6 है
+[0:59] TRY THINGS ६
+[1:00] PHOS'
+[1:01] BUT ~~) rT
+[1:02] ‘perphosphatemio
+[1:02] OT FU
+[1:03] & FGFR2
+[1:04] INHIBITION
+[1:05] ACTUALLY HAS
+[1:07] THE
+[1:09] THIS
+[1:15] neve हे a % t4
+[1:15] रहे
+[1:17] PEOPLE WILL
+[1:19] OR SOME
+[1:23] ONLY THING %
+[1:28] wow
+[1:28] D a AREN(T
+[1:30] ANYTHING F
+[1:30] eel
+[1:35] GROW T
+[1:38] aaa
+[1:42] BUT
+[1:43] Ree
+[1:44] ” ERRATIC)
+[1:45] AND IS 0]
+[1:47] LIKE
+[1:52] WHERE a WERE!
+[1:54 - 1:55] MEAN THAT FGER3:
+[1:55] GERS
+[1:56] LIKE'ER!
+[1:56] TINIB
+[1:57] ate
+[1:57] REALLY WORTH IT.
+[1:59] BETTER THIN
+[1:59] THAT
+[2:00] DOCTORS\USE:
+[2:01] FOR IDIOPATHIC
+[2:02] SUCH AS GR
+[2:03] PAIRED WITHIAN
+[2:04] AROMATASE
+[2:04] INHIBITOF
+[2:05] TO MY
+[2:06] MORE STUFF |
+[2:07] pie
+[2:07] W AL
+[2:08] BET.
+[2:08] ० IN

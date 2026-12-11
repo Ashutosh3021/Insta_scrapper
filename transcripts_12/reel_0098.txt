@@ -1,0 +1,212 @@
+# model: ggml-large-v3
+========================================================================
+[98] https://www.instagram.com/reel/Dfkdht_PPF2/
+STATUS: OK
+DURATION: 1:25   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Tyra 300 will objectively cause you to grow much taller than you otherwise would have,
+[0:03 - 0:07] but are the side effects actually worth the risk? Well, I did all the research so you don't have to.
+[0:07 - 0:11] Let's jump into it. Make sure to save the video because there's a good chance that this gets
+[0:11 - 0:14] taken down just like a bunch of my old previous videos, but this is the most informative video
+[0:14 - 0:20] you will ever see on Tyra 300 for any social media. Tyra 300 is an FGFR3 inhibitor. It's
+[0:20 - 0:24] different from things like ertifinative because this is an FGFR pan inhibitor, which means it's
+[0:24 - 0:29] going to inhibit FGFR1 and 2. When you inhibit FGFR1 as well as 2, you get side effects like
+[0:29 - 0:33] retinal toxicity and hyperphosphatemia. Tyra 300, on the other hand, does not have this side effect
+[0:33 - 0:39] due to it only suppressing FGFR3. FGFR3 usually puts a brake on your skeletal development. By
+[0:39 - 0:43] taking an FGFR3 inhibitor, you are unloading this brake and you will get a lot more growth velocity
+[0:43 - 0:48] as well as a higher full adult height. This makes it so your growth plate cells can divide more
+[0:48 - 0:52] frequently. This is why FGFR3 inhibition will make you taller, but this does not come without its
+[0:52 - 0:58] side effects. Tyra 300 side effects include dry mouth, diarrhea, having AST and ALT increases, which are
+[0:58 - 1:03] all the same. FGFR3 inhibitors also have a 10% chance of a severe adverse event in trials.
+[1:03 - 1:07] They didn't actually disclose what all of these severe adverse events were, and what that means
+[1:07 - 1:12] for me is that they didn't want to disclose them because they were too bad. So honestly, I think
+[1:12 - 1:16] there are much better alternatives for growing weight taller, such as growth hormone paired with
+[1:16 - 1:19] an aromatase inhibitor, which is what doctors actually use for idiopathic short stature.
+[1:19 - 1:23] But let me know what you guys think in the comments and follow along to learn all.
+[1:23 - 1:25] I'm on my road back to 35k because I got banned.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ya iLYRA;300
+[0:00] WORTH
+[0:02] GROW MUCH TALLER
+[0:04] SIDE EFFECTS ony
+[0:05] Ta a a
+[0:06] ALL THE RESEARCH
+[0:07] HAVE TO
+[0:08] MAKE SURE
+[0:09] ८०९.
+[0:09] है | a
+[0:09] VIDEO
+[0:10] GOOD CHANCE
+[0:11] SON
+[0:11] TAKEN DOWN
+[0:12] OLD en VIDEOS
+[0:13] Post removed
+[0:13] THIS IS THE
+[0:14] Post
+[0:14] MOST INFORI
+[0:14] E VIDEO
+[0:16] ON TYRA’
+[0:17] Post removed
+[0:17] FOR ANY SOCIAL
+[0:18] NTH PLA
+[0:18] sTES CONTA
+[0:18] CARTILAGE CELLS
+[0:18] HONOR
+[0:18] ovTES) TH
+[0:18] GFR3 ACTS AS THE
+[0:18] BRAK:
+[0:18] THIS PROCES:
+[0:18] TYRA 3001S
+[0:18 - 0:20] PROLIFERATE (DIVIDE)
+[0:18 - 0:20] ENLARGE (HYPERTROPHY)
+[0:18 - 0:20] BECOME REPLACED BY BONE (ENDOCHONDRAL OSSIFICATION)
+[0:18 - 0:20] SLOWING CHONDROCYTE PROLIFERATION.
+[0:18 - 0:20] PROMOTING EARLIER MATURATION
+[0:18 - 0:20] LIMITING OVERALL LONGITUDINAL BONE GROWTH
+[0:19] AN FGFR3 INHIBITOR
+[0:19 - 0:20] (GROWTH PLATES CONTAIN CARTILAGE CELLS (CHONDROCYTES) THAT:
+[0:19 - 0:20] FGFR3 ACTS AS THE "BRAKE" ON THIS PROCESS 6)
+[0:20] IT'S DIFFERENT FROM
+[0:21] eat
+[0:21] THINGS LIKE ERDA
+[0:22] AN FGFR PAN
+[0:24 - 0:25] GONNA INHIBIT FGFR1
+[0:26] WHEN YOU INHIBIT
+[0:27] FGFR1 AS WELL!
+[0:27] erg
+[0:28] YOU GET BS |
+[0:29] ७४६०.
+[0:29] TOXICITY
+[0:30] TAKING ERDAFITINIB. RPE PUMP FUNCTION BECOM
+[0:30] AND
+[0:30] HYPERPHOSPHATEMIA
+[0:30 - 0:31] F SIGNALING HELPS
+[0:30 - 0:31] UN THE RPE
+[0:30 - 0:31] PUMPS FLUID OUT OF THE RETINA,
+[0:30 - 0:31] MAINTAINS THE BLOOD RETINA BARRIER.
+[0:30 - 0:31] ‘SUPPORTS PHOTORECEPTOR CELLS.
+[0:30 - 0:31] Pas
+[0:30 - 0:31] FGF23 > FGFR1 (WITH KLOTHO) IN THE KIDNEY >
+[0:30 - 0:31] KIDNEYS EXCRETE PHOSPHATE
+[0:30 - 0:31] VITAMIN D PRODUCTION DECREASES
+[0:30 - 0:31] WHEN ERDAFITINIB BLOCKS FGFR SIGNALING:
+[0:30 - 0:31] FGF23 CAN NO LONGER WORK AS WELL
+[0:30 - 0:31] KIDNEYS RETAIN PHOSPHA’
+[0:30 - 0:31] act
+[0:30 - 0:31] VE VITAMIN D INCREAS!
+[0:30 - 0:31] INTESTINAL PHOSPHATE.
+[0:30 - 0:31] BSORPTION INCREASES.
+[0:30 - 0:31] BLOOD PHOSPHAT!
+[0:30 - 0:31] RISES
+[0:30 - 0:31] LOW PHOSPHATE DIET
+[0:30 - 0:31] DOSE REDUCTION
+[0:30 - 0:31] PHOSPHATE BINDERS
+[0:31] TAKING
+[0:31] (8 RPE PUMP FUNCTION BECON
+[0:31] TYRA 300 ON
+[0:32] DOES "Sh
+[0:33] THIS SIDE EFFECT
+[0:34] es FOR SUPPRESSING
+[0:35] Oe S
+[0:36] GRO
+[0:36] TH PLATES CONTAIN CARTIL
+[0:36] (GE CELLS (CHONDROCYTES) THAT:
+[0:36] RAK:
+[0:36] THIS PROCES:
+[0:36] FGFR3 ACTS AS THE’
+[0:36] FGFR3 USUALLY PUTS} |
+[0:36 - 0:44] ‘+ PROLIFERATE (DIVIDE)
+[0:36 - 0:44] ‘+ ENLARGE (HYPERTROPHY)
+[0:36 - 0:44] ‘+ BECOME REPLACED BY BONE (ENDOCHONDRAL OSSIFICATION)
+[0:36 - 0:44] ‘+ SLOWING CHONDROCYTE PROLIFERATION
+[0:36 - 0:44] ‘+ PROMOTING EARLIER MATURATION
+[0:36 - 0:44] + LIMITING OVERALL LONGITUDINAL BONE GROWTH
+[0:37] FGFR3 ” PUTS
+[0:37 - 0:41] (GROWTH PLATES CONTAIN CARTILAGE CELLS (CHONDROCYTES) THAT:
+[0:37 - 0:41] FGFR3 ACTS AS THE "BRAKE" ON THIS PROCESS BY:
+[0:38] YOUR SKELETAL
+[0:38] DEVELOPMENT)
+[0:38 - 0:39] BON
+[0:39] BY | ४“
+[0:40] FGFR3 INHIBITOR
+[0:40 - 0:41] {ONE
+[0:41] Ly sto
+[0:41] ROWTH
+[0:41] YOU ARE UNLOADING
+[0:42] IPP
+[0:42] ET ALOT
+[0:42 - 0:44] GROWTH PLATES CONT:
+[0:42 - 0:44] IN CARTILAGE CELLS (CHONDROCYTES) THAT:
+[0:42 - 0:44] FGFR3 ACTS.
+[0:42 - 0:44] THE “BRAKE
+[0:42 - 0:44] ON THI
+[0:42 - 0:44] PRoces:
+[0:43] MORE GROWTH VE! h
+[0:45] ees
+[0:45] ADULT HEIGHT
+[0:45 - 0:52] TYRA-300 ENTERS THE CELL
+[0:45 - 0:52] BINDS TO FGFRS'S ATP BINDING SITE
+[0:45 - 0:52] ‘STOPS FGFR3 FROM PROPERLY ACTIVATING ITSELF
+[0:45 - 0:52] FGFR3 SIGNALING DECREASES
+[0:45 - 0:52] GROWTH PLATE CELLS CAN DIVIDE AND GROW MORE
+[0:45 - 0:52] ‘TARGETS FGFR3 PATHWAY MUCH MORE SELECTIVELY.
+[0:46] $0 YOUR a
+[0:47] CELLS CAN DIVIDE
+[0:48] MORE nea शक
+[0:49 - 0:50] FGFR3 INHIBITION bs |
+[0:50] "wed
+[0:51] MAKE YOU TALLER
+[0:52] NOT COME हि
+[0:53] ॥ Ney
+[0:53] T6A300 SIDE है
+[0:53 - 0:54] ANY TREATMENT RELATED SIDE EFFECT: 78%
+[0:54] a Ion
+[0:54] TGA300 SIDE EFFECTS ‘
+[0:55] ANY TREATMEN?
+[0:55] IDE EFFECT: 7
+[0:55] INCLUDE DRY ॥ हि
+[0:57] APR:
+[0:57] ALT INCREASES WHICH
+[0:58] ARE LIVER ~
+[0:59] BUT WHAT
+[1:00] BITS =
+[1:01] gam
+[1:02] Sox
+[1:03] I TRIALS ~
+[1:04] DISCLOSE
+[1:06] THESE SEVERE ADVE!
+[1:07] AND Wk
+[1:08] MEANS FOR
+[1:09] Som
+[1:09] aN HEM
+[1:11] J Se
+[1:11] $0 SO HONESTLY
+[1:12] PUREI
+[1:12] NAIL
+[1:12] I THINK THERE
+[1:12 - 1:14] THI
+[1:13] ALTERNATIVES
+[1:14] fae
+[1:14] TALLER SUCH AS
+[1:16] ey AN AROMATASE
+[1:17] IN BIO
+[1:17] कहे,
+[1:17] DOCTORS ACTUALLY USE
+[1:18] 1 BIO
+[1:18] DOCTORS जज
+[1:19] FREE
+[1:19] IN I
+[1:19] SHORT aN
+[1:20] BUT LET ME
+[1:20 - 1:21] IES IN |
+[1:21] REI
+[1:21] ढ़ 9,
+[1:21] THE “ee
+[1:22] है S
+[1:22] फ््े
+[1:24] REI
+[1:24] ES IN |
+[1:24] हि BACK 10

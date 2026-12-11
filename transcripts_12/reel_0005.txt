@@ -1,0 +1,252 @@
+# model: ggml-large-v3
+========================================================================
+[5] https://www.instagram.com/reel/DgtI_JUhFbc/
+STATUS: OK
+DURATION: 0:54   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Did people actually just discover a better version of IRTA that could keep your plates
+[0:04 - 0:09] open forever? It's called a SAGE-21K, and it directly activates something called your
+[0:09 - 0:13] Indian hedgehog pathway through something called smoothing. But why is this important?
+[0:13 - 0:19] Activating the hedgehog signaling pathway causes something called GLI transcription factors to
+[0:19 - 0:24] increase. This is important because it makes your chondrocytes inside of your growth plate,
+[0:24 - 0:29] as well as stem cells, divide more frequently and then mature slower, which will make them
+[0:29 - 0:34] have a longer life of actually building bone. This means that more cartilage columns are going
+[0:34 - 0:39] to form before eventually being replaced by bone, which would make somebody taller while
+[0:39 - 0:44] their growth plates are still open. But can it keep your plates open forever? Well, the answer
+[0:44 - 0:50] is no. It doesn't stop estrogen from closing your plates, so the plates will still close.
+[0:50 - 0:54] This is also a very dangerous compound, so don't try anything I said in this video.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] id “fs ple 3 ely Just
+[0:00 - 0:01] P cum
+[0:00 - 0:02] Growth plates open forever?
+[0:00 - 0:02] Testing a claim about SAG 21k
+[0:00 - 0:02] ‘THE GROWTH PLATE QUESTION,
+[0:01] vin
+[0:01] id people actually ist
+[0:02] Z cua
+[0:02] Iscover a ‘>
+[0:02] of erdafitinib
+[0:03] iscover a better
+[0:03] of abate
+[0:03 - 0:05] ह CHECK
+[0:03 - 0:05] Human height benefit unprov
+[0:03 - 0:05] Erdafitinib and SAG 21k have different targets.
+[0:03 - 0:05] HUMAN BENEFIT UNCONFIRMED
+[0:04] hat could
+[0:04] your
+[0:04] plates ope
+[0:04] ever?
+[0:04] क्र
+[0:05] that could keep ne
+[0:05] plates open forever?
+[0:06 - 0:07] “a ‘coMPOUND
+[0:06 - 0:07] SAG 21k
+[0:06 - 0:07] ‘A Smoothened agonist studied in lab models.
+[0:06 - 0:10] + smo
+[0:06 - 0:15] Conceptual ustaton / notte cle
+[0:07] conceptual station / 0७५७ ३७४४७
+[0:07] sect . 4
+[0:07 - 0:08] id it directly
+[0:07 - 0:08] ates
+[0:08] something
+[0:08 - 0:10] HEDGEHOG SIGNALING
+[0:08 - 0:10] Indian hedgehog (IHH)
+[0:08 - 0:10] AA signal involved in growth-plate development.
+[0:08 - 0:10] PICHT +
+[0:09] jan
+[0:09] WEN
+[0:09 - 0:10] hedgehog pi
+[0:09 - 0:12] called your In
+[0:11] sl दिकिनी (
+[0:11] ac [EE a
+[0:11] concept Mutation / not scale
+[0:11] ‘ough somethin
+[0:11 - 0:13] Smoothened (SMO)
+[0:11 - 0:13] SAG 21k acts at Smoothened.
+[0:11 - 0:14] “al SIGNALING
+[0:12] ac ० व
+[0:12] igh somet!
+[0:12] Smoothen
+[0:13] ac - छत a
+[0:13] it why is this iment?
+[0:14] wa - शा इज «७
+[0:14] Conceptual &8७3000 / 0७00० cle
+[0:14] ‘tivating the 11९496
+[0:14] श्र
+[0:14 - 0:15] From signal to response
+[0:14 - 0:15] IHH regulates SMO through Patched (PTCH?).
+[0:14 - 0:15] signaling pathway
+[0:15] wa pro इज «७
+[0:15] ivating the a
+[0:16] ses a
+[0:16] led
+[0:16 - 0:17] GLI
+[0:16 - 0:18] GLI transcription factors
+[0:16 - 0:18] 611 proteins help regulate gene expression.
+[0:16 - 0:18] 1HH
+[0:16 - 0:18] = PTCHT +
+[0:16 - 0:18] ‘smo
+[0:16 - 0:18] Conceptual &8७3000, / not scale
+[0:17] fauses something called)
+[0:18 - 0:19] increase.
+[0:19] ह CHECK
+[0:19] नमी
+[0:19] Pathway activity is measurabl
+[0:19] ‘Adult height is a separate clinical outcome.
+[0:19] HUMAN BENEFIT UNCONFIRMED
+[0:19] wNX
+[0:19] anscription
+[0:19] irs to
+[0:20] is impot
+[0:20] it make:
+[0:20 - 0:21] chond
+[0:20 - 0:22] Where cartilage cells divide
+[0:20 - 0:22] Chondrocytes sit in cartilage near bone ends.
+[0:20 - 0:22] ‘OPEN,
+[0:20 - 0:22] “Baw it because
+[0:20 - 0:29] Conceptual tstaton / notte scale
+[0:20 - 0:30] ‘a PLATE
+[0:21] is impr
+[0:21] it mal
+[0:21] our
+[0:21] ytes
+[0:22] Conceptual staton / 0७0३० sale
+[0:22] 0५1
+[0:22] mehr ses
+[0:22 - 0:23] (GROWTH PLATE
+[0:23] GONE
+[0:23] insid
+[0:23] growth
+[0:23 - 0:24] MoS
+[0:23 - 0:25] The resting zone
+[0:23 - 0:25] Progenitor cells supply new chondrocytes.
+[0:23 - 0:28] 333
+[0:23 - 0:36] ENLARGING
+[0:24] is well ee cells,
+[0:24 - 0:30] 80NE
+[0:24 - 0:36] fesTING
+[0:25] concpulurvaton / nto le
+[0:25] as well a
+[0:25] cells,
+[0:25 - 0:36] MONG
+[0:26] ivide more fr
+[0:26] ind then mature
+[0:26 - 0:28] The proliferative zone
+[0:26 - 0:28] Dividing chondrocytes stack into columns.
+[0:27] eee
+[0:27] ide more:
+[0:27] id then “si
+[0:27 - 0:28] quently
+[0:27 - 0:28] slower,
+[0:28] siete
+[0:29] GROWTH PLATE
+[0:29] oes
+[0:29] see
+[0:29] ose
+[0:29] life
+[0:29 - 0:30] The hypertrophic zone
+[0:29 - 0:30] Chondrocytes enlarge as they mature.
+[0:29 - 0:30] will
+[0:29 - 0:30] them have
+[0:30] alon
+[0:30 - 0:32] Conceptual ustaton / 0७0३० scale
+[0:31] we bone.
+[0:31 - 0:33] Cartilage is a scaffold
+[0:31 - 0:33] New bone gradually replaces the scaffold.
+[0:31 - 0:36] "I LENGTHENING
+[0:32] This means
+[0:33] at more * जे
+[0:33] columns
+[0:33] are going to form
+[0:33 - 0:34] Conceptual &8७3000 / 0७00० cle
+[0:34] rtilage
+[0:34] J Bom
+[0:34 - 0:36] Cartilage to bone
+[0:34 - 0:36] A normal process called endochondral ossification.
+[0:35] Conceptual ustaton / 000३० scale
+[0:35] fore ev
+[0:35] ye 9
+[0:35] Tore
+[0:35 - 0:36] 333
+[0:35 - 0:36] one,
+[0:35 - 0:36] being
+[0:35 - 0:37] replace
+[0:36] conceptual &803000 / notto 5९४७
+[0:37] a aA
+[0:37] EVIDENCE CHECK.
+[0:37] fore भर
+[0:37] IF ing
+[0:37] ry bi
+[0:37 - 0:38] Final height is unproven
+[0:37 - 0:38] Cell and mouse studies cannot establish this in
+[0:37 - 0:38] people.
+[0:37 - 0:38] HUMAN BENEFIT UNCONFIRMED
+[0:38] al CHECK
+[0:38] ould
+[0:38] jebody ote
+[0:39] (GROWTH PLATE
+[0:39] conception /rtio sce
+[0:39] lh plates
+[0:39] are sti
+[0:39 - 0:40] le their gro’
+[0:39 - 0:41] An open plate has cartilage
+[0:39 - 0:41] Long bones lengthen at open growth plates.
+[0:39 - 0:41] ‘OPEN
+[0:40] Nee
+[0:40] are still open.
+[0:40 - 0:41] z PLATE
+[0:40 - 0:41] Conceptual ustaton / not scale
+[0:41] our plates op:
+[0:42] Z ir
+[0:42] auf
+[0:42] in it
+[0:42] ‘our platés ०
+[0:42] ‘ever?
+[0:42 - 0:43] Can it stay open forever?
+[0:42 - 0:43] Human evidence for preventing fusion is lacking.
+[0:42 - 0:43] ‘THE GROWTH PLATE QUESTION,
+[0:43] 2 VERDICT
+[0:43] can it
+[0:43] es op!
+[0:43] Heat
+[0:44] ell, a is no.
+[0:44 - 0:46] Estrogen promotes fusion
+[0:44 - 0:46] This is part of normal skeletal maturation.
+[0:44 - 0:46] ‘OPEN
+[0:44 - 0:49] a PLATE CLOSURE
+[0:44 - 0:49] FUSED,
+[0:44 - 0:49] Conceptual Bstaton / 0000० scale
+[0:45] ell, the ao Bho.
+[0:46] loesn't stop »
+[0:46] om closing your plates,
+[0:47] GROWTH PLATE CLOSURE
+[0:47] joes!
+[0:47] strogen
+[0:47] m cl
+[0:47] ॥ plates,
+[0:47 - 0:49] Open plate to fused plate
+[0:47 - 0:49] ‘A fused growth plate no longer lengthens bone.
+[0:48] e pl.
+[0:48] till close.
+[0:50] the plates i"
+[0:50 - 0:52] Research compound
+[0:50 - 0:52] There is no established safe use for height gain.
+[0:50 - 0:54] "FOR RESEARCH USE
+[0:51] inten very
+[0:51] dan
+[0:51] pound
+[0:52] nee
+[0:52] ISO a’
+[0:52] dange|
+[0:52] und
+[0:53] als
+[0:53] jon't tr
+[0:53] in yay vi
+[0:53 - 0:54] Do not self-experiment
+[0:53 - 0:54] ‘SAG 21k has no proven human height benefit.
+[0:53 - 0:54] ing | said
+[0:54] n't try al
+[0:54] in this

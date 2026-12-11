@@ -1,0 +1,34 @@
+# model: ggml-large-v3
+========================================================================
+[46] https://www.instagram.com/reel/DgJP2IChjzA/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] the saddest thing with looks max influencers that nobody ever talks about is that they don't
+[0:04 - 0:08] actually want you to look better because when you start looking better you don't need them anymore
+[0:08 - 0:13] you don't need to buy their course and they can't make money off you that's why i do
+[0:13 - 0:18] all of my guides for completely free personally and i have a goal for every one of my followers
+[0:18 - 0:22] and that is that they life max so hard and they ascend so much that they don't need
+[0:22 - 0:27] to watch my videos anymore they just see me as a random guy and that's completely fine
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] THE SADDEST THING
+[0:00 - 0:02] THE SAD\TRUTH
+[0:00 - 0:02] ABOUT,
+[0:00 - 0:02] jLOOKSMAX INFLUENCERS;
+[0:01] 111६ SADATRUTH
+[0:01] WITH LUXE MAX
+[0:01 - 0:02] EAI
+[0:02] THAT NOBODY EVER
+[0:03] TALKS ABO
+[0:12] THAT'S WHY!
+[0:17] ष्छु
+[0:17] my न
+[0:19] THAT THEY LIFE
+[0:19] है ही]
+[0:23] VIDEOS
+[0:24] THEY JUST SEE
+[0:25] RANDOM GUY
+[0:26] OMPLETEL

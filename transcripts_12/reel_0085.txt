@@ -1,0 +1,16 @@
+# model: ggml-large-v3
+========================================================================
+[85] https://www.instagram.com/reel/DfqIcXqAJJW/
+STATUS: OK
+DURATION: 0:06   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[no speech detected - music or sound only]
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:06] POV you fly to Mumbai just
+[0:00 - 0:06] to get mogged
+[0:01] श्र
+[0:05] i ० (आह
+[0:06] i हर ए

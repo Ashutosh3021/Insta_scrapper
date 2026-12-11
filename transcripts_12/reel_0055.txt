@@ -1,0 +1,25 @@
+# model: ggml-large-v3
+========================================================================
+[55] https://www.instagram.com/reel/DgBLUJTvJiL/
+STATUS: OK
+DURATION: 0:19   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Dance, dance, dance, dance, dance, dance, dance, dance, dance, dance, dance, dance, dance.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 4 year full documented as
+[0:00] ension
+[0:01] m=mmi
+[0:01] ( Holy ascension good shit bhai
+[0:01] ॥ full
+[0:01] ior
+[0:01] अत फसल
+[0:02] Lets FUCKING 60! Insane transformation!
+[0:09] et a =
+[0:10] od BS
+[0:10] eae)
+[0:10] op vel
+[0:11] yy 4
+[0:15] PI =m

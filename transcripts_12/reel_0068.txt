@@ -1,0 +1,47 @@
+# model: ggml-large-v3
+========================================================================
+[68] https://www.instagram.com/reel/Df0Z2wuhWRO/
+STATUS: OK
+DURATION: 0:35   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] What do doctors actually use for people to become taller?
+[0:02 - 0:06] They use growth hormone, and growth hormone is extremely fearmonger in the Luxmax community
+[0:06 - 0:08] because they say it closes your plates faster.
+[0:08 - 0:12] But at the same time, these are the same people running 30 IUs, so who really cares what they
+[0:12 - 0:13] say?
+[0:13 - 0:14] Does it close your plates faster?
+[0:14 - 0:18] Yes, potentially, if you don't take an aromatase inhibitor, because growth hormone, it activates
+[0:18 - 0:23] something called CYP19A1, which is directly corresponding to your aromatization.
+[0:23 - 0:26] Aromatization is when testosterone turns into estrogen.
+[0:26 - 0:27] Estrogen closes your plates.
+[0:28 - 0:31] That's a very brief explanation of it, but doctors use growth hormone paired with an
+[0:31 - 0:34] aromatase inhibitor to make people grow taller to this day.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Bet
+[0:01] ine BALE
+[0:03] GRO
+[0:03] फैल 1710)2/0णौ
+[0:04] ronment,
+[0:05] an छा
+[0:06] a ५००० q
+[0:08] IT CLOSES YOUR PLATES
+[0:08] FASTER
+[0:13] Dosis ol
+[0:14] your Maser
+[0:19 - 0:24] FULL VIDEO ON
+[0:19 - 0:24] YOUTUBE
+[0:20] 900 whithis
+[0:20 - 0:23] cyPr9At
+[0:21] corresponding to
+[0:23] ‘aromatization.
+[0:24] over ]
+[0:25] Aromataeeiiis when
+[0:25 - 0:27] Full videoonmy YouTube >
+[0:27] Estrogen 72. your plates.
+[0:30] noite),
+[0:32] aromatase inhibitor to
+[0:33] श्छ
+[0:34] हर के

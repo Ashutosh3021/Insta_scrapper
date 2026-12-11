@@ -1,0 +1,82 @@
+# model: ggml-large-v3
+========================================================================
+[53] https://www.instagram.com/reel/DgBLup5ODYU/
+STATUS: OK
+DURATION: 0:30   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] looks masters that don't know these five ratios can't even really claim to be looks match coming
+[0:03 - 0:06] from someone who's been in the community for seven years the first one is facial thirds this is
+[0:06 - 0:11] measured from hairline to top of the eyes from top of the eyes to bottom of the nose from bottom of
+[0:11 - 0:14] the nose to bottom of the chin the second one is facial width to height ratio it's the measurement
+[0:14 - 0:19] of your zygos divided by the ratio of your top lip to the top of your eyes the third one is the
+[0:19 - 0:23] golden ratio which is measured by your face height divided by your facial width the fourth one is
+[0:23 - 0:26] your gonial angle which is the angle between your ramus and your mandibula the fifth one is your
+[0:26 - 0:28] is your mental cervical angle,
+[0:28 - 0:30] which is the angle between your chin and your neck.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 01331] WO CTW
+[0:00 - 0:02] Headj\rated of
+[0:00 - 0:02] Looksmax:org
+[0:00 - 0:04] Sjratios}you
+[0:01 - 0:02] NEEDRTORKNOW
+[0:02] Titel
+[0:02] ees Sim
+[0:03 - 0:04] WS) WO Gh
+[0:04] spe
+[0:05] ay 4
+[0:06] 1S FACIALETHIRDS:
+[0:06] rat
+[0:06] Forehead
+[0:06] fed ०
+[0:07] FROMIHAI
+[0:07] rr 10
+[0:07] Facial t
+[0:07 - 0:08] ii 4
+[0:07 - 0:09] hou
+[0:08] TOPLOF-THEEYES.
+[0:09] FROM TOP, 4
+[0:09 - 0:11] 1. Fac
+[0:10] BOTTON|OF:
+[0:10] THE}
+[0:10] NOSE.
+[0:10] py lo
+[0:10] be rough
+[0:10 - 0:11] a लक
+[0:10 - 0:11] For
+[0:11] THE,NOS
+[0:11] ist
+[0:12] BOTTOM|OFsTHE(CHIN.
+[0:13] 1॥॥0॥७७09
+[0:13] pele |
+[0:14] IT'S THE\MEASUREMENT
+[0:15] OFYOUR'ZYGOS
+[0:16] RATIO ORY
+[0:16] YOUR
+[0:18] {YOUR EYES!
+[0:18] sive
+[0:19] IS THEGOLDENIRATIO,
+[0:20] WHICHIIS MEASURED
+[0:21] BY YOURIFACE
+[0:22] YOUR|FACIALAWIDTH
+[0:23] THE FOURTHIONE
+[0:24] WHICH'IS\THE
+[0:24] 125
+[0:24] 145°
+[0:24] (७३७७
+[0:24] 1७ mandibul
+[0:24] and
+[0:25] RAMUS AND)YOUR|MANDIBLE.
+[0:25] 105:
+[0:25] bul
+[0:26] THE/FIFTH ONE
+[0:26] Higher angle
+[0:27] IS YOUR MENTOCERVICAL ANGLE,
+[0:27] [९1६०
+[0:27] Highe
+[0:27] artes
+[0:27] der ne
+[0:28] WHICHISSTHE
+[0:29] CHIN/AND:YOURNECK.

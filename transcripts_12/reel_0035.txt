@@ -1,0 +1,74 @@
+# model: ggml-large-v3
+========================================================================
+[35] https://www.instagram.com/reel/DgWFka0hSqk/
+STATUS: OK
+DURATION: 0:30   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] You need to slow down or you're never going to ascend.
+[0:02 - 0:05] Why are you trying to rush towards something that can only be built with time?
+[0:05 - 0:09] In this haste, you are actually losing what is going to get you there in the first place.
+[0:09 - 0:13] The first thing that people always want before they start looks maxing is abs.
+[0:13 - 0:15] They want to get abs in five minutes, but you know what they figure out?
+[0:15 - 0:18] Oh, I'm not going to get the abs in five minutes, am I?
+[0:18 - 0:20] So what makes your entire ascension different from that?
+[0:20 - 0:21] Absolutely nothing.
+[0:21 - 0:25] So when you're rushing towards the end goal, you're losing what's actually going to get you there.
+[0:25 - 0:28] You're looking for shortcuts, even though there's probably a 99% chance
+[0:28 - 0:30] You already know exactly what you need to do.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] YOU NEED TO
+[0:00 - 0:02] MY4MESSAGE
+[0:00 - 0:02] (LOJEVERY,
+[0:00 - 0:02] ७५ LOOKSMAXERY
+[0:01] 7 YE,
+[0:01] SLOW DOWN OR
+[0:01 - 0:03] LOOKSMAX FORUMS.
+[0:02] TO ASCEND
+[0:03] \ ~~ TRYING TO RUSH
+[0:04] ESS
+[0:04] THAT CAN ONLY
+[0:05] y छः
+[0:05] BE BUILT WITH
+[0:06] IN THIS HASTE
+[0:07] in ~~ YOU ARE ACTUALLY
+[0:08] ५५८ Xv
+[0:08] TO GET-YOU
+[0:09] FIRST PLACE
+[0:10] pers
+[0:10] THE FIRST THING
+[0:10 - 0:12] TIME
+[0:10 - 0:12] CONSISTENCY
+[0:10 - 0:12] EFFO!
+[0:10 - 0:12] KNOWLEDGE
+[0:11] छः Xv
+[0:11] \ “THAT PEOPLE ALWAYS
+[0:12] iN ~ BEFORE THEY START
+[0:13] IS ABS THEY
+[0:14] ABS IN FIVE
+[0:15] MIN
+[0:15] eal
+[0:15] Wyn
+[0:15] iN ‘ WHAT THEY FIGURE
+[0:15 - 0:17] CNN
+[0:16] OHI'M NOT
+[0:16 - 0:17] Mit
+[0:17] ABS IN FIVE
+[0:18] BIRD
+[0:18] SO WHAT MAKES
+[0:19] \ YOUR ENTIRE ASCENSION
+[0:20] \ “DIFFERENT FROM THAT
+[0:20 - 0:21] 4 years ago at 17
+[0:21] \ “ABSOLUTELY NOTHING
+[0:22] \ “RUSHING TOWARDS THE
+[0:23] END GOAL
+[0:24] \ “ACTUALLY GONNA GET
+[0:25] ott
+[0:25] I\ ; YOU'RE LOOKING FOR
+[0:26] SHORTCUTS
+[0:27] PROBABLY A 99%
+[0:28] CHANCE
+[0:29] YOU ALREADY KNOW
+[0:30] NEED TO DO

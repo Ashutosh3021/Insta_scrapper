@@ -1,0 +1,137 @@
+# model: ggml-large-v3
+========================================================================
+[91] https://www.instagram.com/reel/DfntwUwBYo2/
+STATUS: OK
+DURATION: 0:47   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] The same drug shoved up women's vaginas during birth is also able to cause 34% more bone growth
+[0:05 - 0:09] past plate closure. So let's talk about PGE2. This video is not medical advice, seek out a doctor or
+[0:09 - 0:13] a medical professional before trying anything in this video. PGE2 injections cause EP4 as well as
+[0:13 - 0:18] EP2 to be activated. EP2 activation in studies shows an increase in osteoblast differentiation
+[0:18 - 0:23] as well as numerous studies that it increases bone mass. EP4 increases the amount of bone
+[0:23 - 0:27] building cells as well as speeding up the process in general. The craziest study we have shows an
+[0:27 - 0:33] increase of up to 34% in cortical bone area in rat studies which is absolutely insane for anything
+[0:33 - 0:37] to grow bone by that much. But how could this work past plate closure for bone growth? By activating
+[0:37 - 0:42] EP4 and EP2 our bones in our face still have remodeling cells. This activates them causing
+[0:42 - 0:46] them to grow bone after your sutures close. I don't ever hear anybody talk about this so drop
+[0:46 - 0:46] your thoughts in the comments.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] THE}
+[0:00] SAME(DRUG)
+[0:00 - 0:01] AFTER|PUBERTY,
+[0:01 - 0:02] 34%]MOREG
+[0:01 - 0:02] BONEMASS} |
+[0:02] AFTER खा
+[0:02] IS|ALSO/ABLE:
+[0:02 - 0:03] LOOKSMAX FORUMS
+[0:02 - 0:03] 7 YEARS ON
+[0:03] HTOJCAUSE,
+[0:06] ds ok
+[0:06] 111
+[0:08] NOT)MEDICALSADVIC
+[0:09] DISCLAIMER:
+[0:09] ORIMEDIC PROFESSIONAL!
+[0:09] जिया
+[0:10] BEFORE TRYING/ANY THING:
+[0:10] Wwe
+[0:11] BSORP
+[0:11] TION:
+[0:11] hea INJECTIONS CAUSE:
+[0:11 - 0:14] PGE2 / DINOPROSTONE ENTERS THE BLOODSTREAM (SUB Q INJECTION
+[0:11 - 0:14] [NEAR BONE) BINDING PROSTAGLANDIN EP RECEPTORS
+[0:11 - 0:14] [ACTIVATES PGE2 RECEPTORS ESPECIALLY (EP4 AND EP2) IN BONE
+[0:12] re INJECTIONS;
+[0:12] CAUSE.
+[0:12 - 0:14] ABSORPTION:
+[0:12 - 0:14] MAIN PATHWAY:
+[0:13] EP4 ACTIVATION:
+[0:13] 0६०8,
+[0:13] 00888
+[0:13] नरम 7 77
+[0:13] '60॥800000100 RATE
+[0:13] kad
+[0:13 - 0:14] STUDIES USING EP4 SELECTIVE AGONISTS HAVE INCREASED
+[0:14] ‘osveobiast nuMaen
+[0:14] uinenat aepostion Rate+
+[0:14] TDONEFOMUATION RATE
+[0:14] ron
+[0:14] (0 £P2 AGONISTS HAVE PRODUCED SU
+[0:14] STANTIAL
+[0:14] wit
+[0:14] Bisse
+[0:14 - 0:20] INCREASES OSTEOBLAST DIFFERENTIATION AND NEW BONE
+[0:14 - 0:25] {BONE FORMATION STUDIES
+[0:15] ६०4 /EP2 ACTIVATI
+[0:15] ING
+[0:15] EOGENIC DIFFERENTIATION +
+[0:15] FORMIN
+[0:15] IRE
+[0:15] INE FOR
+[0:15 - 0:16] ka ‘ACTIVATION IN
+[0:15 - 0:20] FORMATION. EP2 AGONISTS HAVE PRODUCED SUBSTANTIAL.
+[0:16 - 0:17] cAMP
+[0:16 - 0:17] \GNALING +>
+[0:16 - 0:19] PGE2> EPS / EP2 ACTIVATION
+[0:16 - 0:19] STEOGENIC DIFFERENTIATION + > ACTIVE BONE
+[0:16 - 0:19] FORMING SURFACES + > BONE FORMATION +
+[0:17] SHOWSJAN INCREASE:
+[0:18] INOSTEOBLAST,
+[0:18] DIFFERENTIATION
+[0:18 - 0:19] CAMP SIGNALING + >
+[0:19] omit
+[0:19] AS WELLIAS
+[0:20] AA THAT,
+[0:20] aaa
+[0:22] ka THE:
+[0:22 - 0:25] STUDIES USING EP4 SELECTIVE AGONISTS HAVE INCREASED
+[0:22 - 0:25] ‘OSTEOBLAST NUMBER +
+[0:22 - 0:25] MINERAL APPOSITION RATE+
+[0:23] Ag (CELLS
+[0:24] के डर
+[0:24] “ASWELUS
+[0:26] ७४ 10 ##
+[0:26] INCREASE
+[0:26] INCREASES IN TOTAL CC
+[0:26] LONG TERM RAT PoE
+[0:26] CAL
+[0:26] NTS PRODU
+[0:26] ३६७ DEPENDING ON EXPOSURE
+[0:26] ka STUDY!
+[0:26 - 0:33] https: lipubmed.ncbi.nim,nih.govit681704)
+[0:27 - 0:33] UP TO 34% INCREASE:
+[0:27 - 0:33] LONG TERM RAT PGE2 EXPERIMENTS PRODUCED +16% +255 +3496
+[0:27 - 0:33] INCREASES IN TOTAL CORTICAL BONE AREA DEPENDING ON EXPOSURE.
+[0:28] EXPOSURE
+[0:29] 549%
+[0:29] ORTICAL
+[0:30] seee
+[0:30] kd STUDIES
+[0:31] " 68 छ 09
+[0:31] के के
+[0:31] कर an
+[0:31] WHICH IS/ABSOLUTELY,
+[0:31 - 0:32] EXPOSURE
+[0:32] ha FOR/ANYTHI
+[0:33] GROW/BONE
+[0:34] 101॥0॥001/)
+[0:35] CLOSURE
+[0:36] IFOR|BONEGROWTH)
+[0:37] BY/AGTIVATING
+[0:37] IEE
+[0:37 - 0:41] PGE2 > ६24 / EP2 ACTIVATION > CAMP SIGNALING + >
+[0:37 - 0:41] OSTEOGENIC DIFFERENTIATION + > ACTIVE BONE
+[0:37 - 0:41] FORMING SURFACES + > BONE FORMATION +
+[0:38] FORMING SURFACES +
+[0:38] BONE FORMATION +
+[0:38] EP2)
+[0:39] kK TILL
+[0:41] Se ae
+[0:41] oe HIS)AGTIVATES}THEM
+[0:43] wily
+[0:43] IAFTER\YOUR
+[0:44] ‘SUTURES OF SKULL
+[0:45] ABOUT|THIS;
+[0:46] roll

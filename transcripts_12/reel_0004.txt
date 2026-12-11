@@ -1,0 +1,37 @@
+# model: ggml-large-v3
+========================================================================
+[4] https://www.instagram.com/reel/DgtJ5qip4FL/
+STATUS: OK
+DURATION: 0:09   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:09] Okay. Better. Best.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:01] okay
+[0:00 - 0:02] Masseter
+[0:00 - 0:02] Training
+[0:00 - 0:02] Best.
+[0:00 - 0:05] Okay. Better. Best.
+[0:01] cael "
+[0:01 - 0:02] BETTER
+[0:02] JAWLINE
+[0:02] 0५2!
+[0:02] saa a
+[0:02] Calorie
+[0:02] Deficit
+[0:04 - 0:06] Beta-carotene
+[0:05 - 0:09] BETTER
+[0:06] og afi
+[0:06] Sunlight
+[0:06] Better. Best.
+[0:06 - 0:08] Okay. *@ Be:
+[0:06 - 0:09] a Best.
+[0:07] bee
+[0:07 - 0:09] Whitening
+[0:07 - 0:09] Toothpaste
+[0:09] WHITER TEETH
+[0:09] 0५8)
+[0:09] ing
+[0:09] Okay. Better. Best.

@@ -1,0 +1,125 @@
+# model: ggml-large-v3
+========================================================================
+[11] https://www.instagram.com/reel/DgivDZehwEh/
+STATUS: OK
+DURATION: 1:20   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Your hairstyle is crucial for you to mock, but a lot of people don't know what hairstyle they
+[0:03 - 0:06] should even get in the first place. So I will be going over exactly how you figure out the
+[0:06 - 0:10] ideal hairstyle for you in this video. First, you want to measure your total facial width to
+[0:10 - 0:13] height ratio. Make sure you measure from the bottom of your chin to the top of your hairline
+[0:13 - 0:17] and then from your cheekbone to your cheekbone or zygote to zygote. If you have a high total
+[0:17 - 0:21] facial width to height ratio, that means you have a short slash wide face. If you have a low total
+[0:21 - 0:24] facial width to height ratio, that means you have a long or narrow face. A simple thing that you can
+[0:24 - 0:28] do is take your bi-zygomatic width, which is the width of your cheekbone to cheekbone, and if it
+[0:28 - 0:32] is wide, remove some side length, and if it is narrow, then add some side length to frame your
+[0:32 - 0:37] face better. If you have a flat skull on the back, what you can do is actually add more volume to
+[0:37 - 0:40] your hair and it'll actually make you look like you have a better skull than you really do. If
+[0:40 - 0:44] you're enjoying this guide, join my discord and my bio. I have hundreds more free guides for you
+[0:44 - 0:47] guys. Now let's get into what haircuts you should actually get based off of what I've just
+[0:47 - 0:51] mentioned. Well, if you have a short face with a wide bi-zygomatic width, avoid having hair on
+[0:51 - 0:55] your forehead, and what you can do is get things like fades on the side to frame your face better
+[0:55 - 0:58] and make it look a little bit taller than it actually is. If you have a tall face with a
+[0:58 - 1:02] narrow bi-zygomatic width, avoid having too much vertical height on your hair. To make your face
+[1:02 - 1:06] look even taller than it already is, what you can do is have things like a shag or a bro flow,
+[1:06 - 1:09] which I have on screen right now, which will frame your face much better. If you have an
+[1:09 - 1:13] ideal bi-zygomatic width, as well as an ideal total facial width to height ratio, you can
+[1:13 - 1:18] actually do a lot more than the other face shapes. I would just say avoid hair covering your eyebrows,
+[1:18 - 1:20] having little or no texture, or having very frizzy hair.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 4४22
+[0:00 - 0:08] HAIRCUT GUIDE
+[0:00 - 0:08] BY DEMARCUS KNOWS ALL
+[0:09] aA ७.
+[0:09 - 0:12] ow TFWHR = long/narrow face
+[0:09 - 0:23] Keep more hair on the sides and avoid too much height on top.
+[0:09 - 0:23] High TFWHR = short/wide face
+[0:09 - 0:23] Keep sides tighter and add controlled height/structure on top.
+[0:10 - 0:23] ace
+[0:13 - 0:23] Low TFWHR = long/narrow
+[0:24 - 0:32] Bizygomatic
+[0:24 - 0:32] Bigonial
+[0:24 - 0:32] If the bizygomatic width is wide, remove side width.
+[0:25 - 0:29] $2452 = ४०4
+[0:26 - 0:28] 5 मन च्की 6
+[0:30 - 0:32] PS ee ae ee
+[0:33 - 0:39] If the back of the skull is flat, adding volume
+[0:33 - 0:39] in the back helps create a rounder head
+[0:33 - 0:39] shape and makes the overall side profile
+[0:33 - 0:39] look more balanced.
+[0:40] See
+[0:42] है मा
+[0:44] zygos look even
+[0:44 - 0:56] Short face wide byzygomatic width
+[0:44 - 0:56] Ivy League cut
+[0:44 - 0:56] Hair on forehad it will make
+[0:44 - 0:56] Crew cut with slight volume
+[0:44 - 0:56] face
+[0:44 - 0:56] Modern slick back
+[0:44 - 0:56] look even more compact
+[0:44 - 0:56] Mid taper with pushed-up top.
+[0:44 - 0:56] Lenght on sides will
+[0:44 - 0:56] make
+[0:44 - 0:56] wider
+[0:45 - 0:54] 21805 look even
+[0:55 - 0:56] zygos look even
+[0:55 - 0:56] Lae
+[0:57 - 0:59] ari
+[0:57 - 0:59] too muc
+[0:57 - 0:59] 600
+[0:57 - 0:59] fri
+[0:57 - 1:00] Tall
+[0:57 - 1:00] ertical height
+[0:57 - 1:04] # cut
+[0:57 - 1:06] olf cut
+[0:57 - 1:08] AVOID:
+[0:57 - 1:08] BAD
+[0:59] Pip
+[1:00] nar
+[1:00] xtu
+[1:00 - 1:08] GOOD:
+[1:01 - 1:04] (height
+[1:01 - 1:04] taj
+[1:01 - 1:06] Tall fac
+[1:01 - 1:06] narrow biz)
+[1:01 - 1:06] matic w
+[1:01 - 1:06] ake
+[1:01 - 1:06] ok more
+[1:01 - 1:06] xturt
+[1:05] idth
+[1:05] tay
+[1:05 - 1:06] vert
+[1:06] coin
+[1:06 - 1:08] tap
+[1:06 - 1:08] fri
+[1:07 - 1:08] Tall
+[1:07 - 1:08] nari
+[1:07 - 1:08] 00 much ४
+[1:07 - 1:08] ertical height
+[1:07 - 1:08] arr
+[1:07 - 1:08] Cla:
+[1:07 - 1:08] cut
+[1:07 - 1:08] xtu
+[1:09] FLC
+[1:09 - 1:14] RINC
+[1:09 - 1:17] GOOD/TOP
+[1:10 - 1:12] CURLY
+[1:10 - 1:14] bri
+[1:10 - 1:14] mae
+[1:10 - 1:17] rin;
+[1:13 - 1:14] NGE
+[1:15 - 1:17] Lowt
+[1:15 - 1:19] Hair
+[1:15 - 1:19] erir
+[1:15 - 1:20] FLOW
+[1:18 - 1:19] )/TOP
+[1:18 - 1:20] RINGE
+[1:20] )OD/TOP
+[1:20] HID
+[1:20] TUR:
+[1:20] verin
+[1:20] WOLF
+[1:20] Mga

@@ -1,0 +1,24 @@
+# model: ggml-large-v3
+========================================================================
+[36] https://www.instagram.com/reel/DgWFlWFMzaM/
+STATUS: OK
+DURATION: 0:10   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Stop letting Luxmax influencers scam you to buy their Luxmaxing courses.
+[0:03 - 0:06] All of the information that they're selling you is already available online,
+[0:06 - 0:10] and it's all for free on my page, so go check me out.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] STOP LETTING LOOKSMAX
+[0:00 - 0:01] YOURE GETTING
+[0:00 - 0:01] SCAMMED
+[0:01] INFLUENCERS
+[0:02 - 0:03] BUY THEIR LUXMAXING
+[0:04] INFORMATION
+[0:05] YOU IS ALREADY
+[0:06] AVAILABLE ONLINE
+[0:07] ANDIT;S ALL
+[0:08] FOR FREE ON
+[0:09] MY, हल ५0

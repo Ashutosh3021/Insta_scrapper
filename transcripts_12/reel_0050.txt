@@ -1,0 +1,70 @@
+# model: ggml-large-v3
+========================================================================
+[50] https://www.instagram.com/reel/DgGQMPChpea/
+STATUS: OK
+DURATION: 0:32   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] There's a bone that sits behind your maxilla and it's shaped like a butterfly and it's
+[0:04 - 0:09] responsible for most people's facial unevenness, jaw imbalances, as well as sinus drainage
+[0:09 - 0:10] which causes bloating.
+[0:10 - 0:14] It is called your sphenoid bone and there's not a whole lot that you can actually do to
+[0:14 - 0:18] change it after development is over other than things like palate expanders or general
+[0:18 - 0:19] orthopedics.
+[0:19 - 0:23] The thing with this bone is that it is hard to interact with because it sits behind the
+[0:23 - 0:25] maxilla and it is very fragile.
+[0:25 - 0:30] This makes it very brutal for a lot of people because it's very hard to change if you aren't
+[0:30 - 0:31] money maxed.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] DEN|BONE
+[0:00] BCACIAL UNEVENNESS*
+[0:00 - 0:02] BEHIND YOUR
+[0:00 - 0:02] SITS BEHIND
+[0:00 - 0:02] | YOUR MAXILLA
+[0:01] “s UNEVENNESS"™
+[0:01 - 0:02] SST HE)HIDDEN|BONE
+[0:02] हि ७॥३६४८॥३॥३६५५०
+[0:02] AND IT":
+[0:03] LIKE A BUTTERFLY
+[0:06] ors
+[0:06] FACIAL UNEVENNESS
+[0:09] WHICHICAUSES BLOATING
+[0:11] sae
+[0:11] 1३010 a
+[0:11 - 0:12] THE SPHENOID BONE
+[0:12] AND THERE'S NOTA
+[0:13] Synch
+[0:13] ndro:
+[0:13] ICAL ADVICE
+[0:13] WHOLE LOT THAT
+[0:13 - 0:15] Postnatal Development of the Spheno-occipital
+[0:13 - 0:15] : A Histological Analysi
+[0:13 - 0:15] ISCLAIMER
+[0:13 - 0:15] NOTHING IN THIS VIDEO
+[0:13 - 0:15] 15 MEt
+[0:14] DO TO CHANGE IT
+[0:14 - 0:15] ‘Synchondr
+[0:14 - 0:15] ICAL
+[0:14 - 0:15] VICE
+[0:15] ili
+[0:15] AFTER DEVELOPMENT
+[0:16] OTHER THAN TH!
+[0:16] श्र
+[0:17] PALATE EXPANDERS
+[0:18 - 0:19] OR GENERAL ORTHOPEDICS
+[0:19] ” अछे
+[0:22] INTERACT WITH
+[0:23] BEHIND THE ¥
+[0:26] VERY BRUTAL
+[0:27] by YOU
+[0:27] FOR ALOT OF
+[0:28] le BRUIT:
+[0:28] PEOPLE BECAUSE
+[0:29] i YOU q
+[0:29] IGE
+[0:30] Seat
+[0:30] / YOU AREN'T
+[0:30] MOD
+[0:30] MAXED

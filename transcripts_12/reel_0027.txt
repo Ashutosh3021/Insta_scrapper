@@ -1,0 +1,107 @@
+# model: ggml-large-v3
+========================================================================
+[27] https://www.instagram.com/reel/DgWF0N7PJGc/
+STATUS: OK
+DURATION: 1:00   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] There's a height increase drug way better than ertifinidib that is used in clinical
+[0:03 - 0:05] trials to make people taller.
+[0:05 - 0:06] But what is it?
+[0:06 - 0:07] Is it safe?
+[0:07 - 0:08] And should you be doing it?
+[0:08 - 0:10] It's called infigredinib and it is an FGFR3 inhibitor.
+[0:10 - 0:14] If you don't know what that means, FGFR3 basically puts a pause or a break on your
+[0:14 - 0:16] skeletal development.
+[0:16 - 0:18] When you inhibit that, you're getting much more skeletal development.
+[0:18 - 0:20] So you're going to get taller and more bone mass.
+[0:20 - 0:25] It does this by inhibiting your FGFR3 pathway, but it also inhibits your FGFR1 as well as
+[0:25 - 0:26] 2.
+[0:26 - 0:27] It is not selective.
+[0:27 - 0:30] It is similar to something like ERDA, but why is it way better than ERDA?
+[0:30 - 0:33] Well, the reason is because they use a lot lower of a dose.
+[0:33 - 0:37] When you mess with your FGFR1 as well as 2 pathways, you're going to get side effects
+[0:37 - 0:40] like hyperphosphatemia or retinal toxicity.
+[0:40 - 0:43] But when you do a lower dose and you don't interfere with them as much, these side effects
+[0:43 - 0:44] go way down.
+[0:44 - 0:48] And so that is what they do in the clinical trials with this FGFR3 inhibitor.
+[0:48 - 0:49] But is it actually worth it?
+[0:49 - 0:52] Well, in my personal opinion, I feel like there are way better options that you could
+[0:52 - 0:55] be doing to increase your height, potentially something like growth hormone, which has been
+[0:55 - 0:57] used for idiopathic short stature.
+[0:57 - 1:00] This being said, I wouldn't do any of this without talking to a doctor first.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] INFIGRATINIB
+[0:00] THERE'S A ~
+[0:00 - 0:01] FULL
+[0:00 - 0:01] GUIDE
+[0:01] wre.
+[0:01] छठे
+[0:01] WAY
+[0:01] a TER\THAN
+[0:02] 7 YEARS ON
+[0:02] LOOKSMAX FORUMS.
+[0:02] THAT IS USED)
+[0:07] BE DO
+[0:08] INFIGRA
+[0:08] TINIB
+[0:13] beads ia
+[0:15] INFIGRATINIB
+[0:15] PAUSE
+[0:15] DEVELOPMEN'
+[0:16] pas
+[0:16] WHEN YOU INHIBIT
+[0:16 - 0:18] DISCLAIMER
+[0:16 - 0:18] NOTHING IN THIS VIDEO
+[0:16 - 0:18] IS MEDICAL ADVICE
+[0:17] ren wth
+[0:17] YOU'RE GETTING
+[0:17] MUCH
+[0:17 - 0:18] wun
+[0:18] ENCE: Fs
+[0:18] oplasia wt
+[0:18] 'छुछआ।
+[0:18] MORE SRELETAL
+[0:18] DEVELOPMENT
+[0:19] pe TALLER 4
+[0:23] BUT uo
+[0:27] Not
+[0:30] THAN ERDA
+[0:31] & THE REASON IS
+[0:32] ‘A\LOT/LOWER!
+[0:33] Peo
+[0:33] DOSING
+[0:33] ray
+[0:33] Sem.
+[0:33] OF/A\DOSE
+[0:34] Z VOU YOU
+[0:36] RIC RESEARCH:
+[0:36] 1g ray
+[0:36] weeks under
+[0:36] (08०७७ pers
+[0:36] sph
+[0:36] LIN
+[0:36] TIC
+[0:36] ent
+[0:36] Aron: FOFR nite
+[0:36] imo
+[0:36] iow peat
+[0:36] win
+[0:36] 0०302 ४५५
+[0:36] stele mon
+[0:36] AS: ATHWAYS
+[0:37] RISKS AND LIMITATIONS
+[0:37] YOUjRE CONNA GET
+[0:38] end
+[0:39] unt
+[0:41] ह A mm,
+[0:41] 1116
+[0:43] THESE
+[0:50] RSONAL OPINION
+[0:52] THAT YOU COULD
+[0:53] wy EASE
+[0:54] POTENTIALLY
+[0:54] SOMETHING LIKE -
+[0:56] ष्छ

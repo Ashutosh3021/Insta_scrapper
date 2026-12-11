@@ -1,0 +1,132 @@
+# model: ggml-large-v3
+========================================================================
+[45] https://www.instagram.com/reel/DgLr69ZRf2g/
+STATUS: OK
+DURATION: 1:00   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] Ranking Luxmax influencers that I have talked to on how likely they are to treat you well if you approach them in person.
+[0:05 - 0:09] Firstly, Bygonial. If you walked up to this guy, I feel like he would be pretty chill, bro.
+[0:09 - 0:12] He'd probably dap you up and give you a hug, so I'm putting him in A tier.
+[0:12 - 0:17] Dexpill. A very down-to-earth, cool guy. We actually have a lot more in common than people might see on the surface,
+[0:17 - 0:19] which I won't go into, but I'm also putting him in A tier.
+[0:19 - 0:24] Glass. Alright, I have met Glass in real life. I spent a whole week with the guy. I actually think he's super dope,
+[0:24 - 0:29] so I'm putting him in S tier. This is a little bit biased because I haven't met the other two in real life.
+[0:29 - 0:34] BP Pre-Med. So I have talked to this guy a bunch in DMs. Do I think he would be cool if you went up to him in real life?
+[0:34 - 0:38] I actually don't know. I feel like this guy could be hit or miss, so I'm going to throw him in B tier.
+[0:38 - 0:42] I've had good experiences with him, but I think it depends how you would walk up to him in real life.
+[0:42 - 0:47] Clavicular. Alright, this one's a little bit of an interesting one because it's actually fully up to you how he treats you.
+[0:47 - 0:52] If you go up and you're a complete jester, which I've seen, he'll treat you like you're a complete jester.
+[0:52 - 0:56] But if you go up and you're a genuine real person, he will treat you like a genuine real person,
+[0:56 - 0:59] and so he'll treat you like S tier. So I'm going to throw him in B for that.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Famine
+[0:00] BAN (a 4) bah
+[0:00 - 0:59] Ranking Looksmax influencers
+[0:01] BARN 7७ 4 igi
+[0:01 - 0:03] TRING
+[0:02] os have talked to
+[0:03] BARN १६ 42 ४8७७४
+[0:04] DAMN (a) 2) ig
+[0:04 - 0:05] se . ;pproach them
+[0:04 - 0:05] in person,
+[0:04 - 0:08] Famine
+[0:05] Tanna:
+[0:05] BARN Tal 43 ४७
+[0:06] Firstly, Bigonial
+[0:06] Aull
+[0:06] BARN fal
+[0:07] os Rate pte oe
+[0:07] BAPN Gal +.) ia
+[0:08] का like he would be
+[0:08] retty chil
+[0:08] BAPN Iai :
+[0:09] He'd probably dp you up
+[0:09] BAW a “9 ८
+[0:09 - 0:24] THRING
+[0:10] yaa
+[0:10 - 0:11] BARN fal ८) ४७७
+[0:12] os im
+[0:12] BAP a ‘2
+[0:13] Dexpilled. A very
+[0:13] rm की ५
+[0:13] e एव१ 7 2)
+[0:13] Byes
+[0:14] es than
+[0:14] ave alot more
+[0:14] छिप
+[0:14 - 0:17] BARN (a 42
+[0:15] in common than
+[0:15 - 0:18] Bese
+[0:16] BARN (a ८)
+[0:18] Tooksmax 1
+[0:18] MAPA a 23
+[0:19] 4 ee |
+[0:20] दफा
+[0:20] का Allright
+[0:20] Pia‘
+[0:21] eo life.
+[0:21 - 0:23] ja Fed & |
+[0:22] Pla 42
+[0:23] Za) be
+[0:23] Pala 43
+[0:23] mn ee,
+[0:24] er dope,
+[0:24] 0.6६ 1
+[0:25] Famine
+[0:25] ols putting him nS tir
+[0:27] os aven't met
+[0:27 - 0:29] ja feed & |
+[0:27 - 0:44] TRING
+[0:28 - 0:38] 80.७ ६ 1
+[0:31] a Howe aed tis 907
+[0:31 - 0:32] sie
+[0:32] a ened 6 ta]
+[0:33] be cool
+[0:33 - 0:34] 15 ie
+[0:35] os actually don't know.
+[0:35 - 0:38] धार
+[0:36] this guy
+[0:37] fe like this guy
+[0:39] Famine
+[0:39] el 3०4 experiences
+[0:39] Fal
+[0:40] el had good experiences
+[0:40] with ॥ im,
+[0:40] is ie
+[0:41] els
+[0:41] pends
+[0:41] mats
+[0:41] ees)
+[0:41 - 0:42] 80.७ ६ 1
+[0:41 - 0:43] धार
+[0:43] a” right,
+[0:43] a Fey ६ 1
+[0:43] pes)
+[0:44] sie
+[0:44] ja fey & |
+[0:45] may ‘one's alittle bit
+[0:45] ofan interesting one
+[0:45] ify
+[0:45 - 0:49] Famine
+[0:46 - 0:47] al it's actually fully up.
+[0:46 - 0:47] ५० you how he treats you.
+[0:48] ols ire
+[0:48 - 0:51] you're ३ complete jester.
+[0:49] ps 9 ०७० y
+[0:50 - 0:51] 80.& ६ 1
+[0:50 - 0:59] RING
+[0:52 - 0:54] ja Feed ६ 1
+[0:53] 4 genuine real person,
+[0:54] पहन
+[0:54 - 0:55] person.
+[0:55] छान
+[0:55] 80.७ ६ 1
+[0:56] els
+[0:56] is ie
+[0:56 - 0:57] a Fey & |
+[0:57] e | reat you
+[0:58] चार
+[0:58 - 0:59] 80.७ ६ 1

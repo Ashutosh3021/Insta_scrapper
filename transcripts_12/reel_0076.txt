@@ -1,0 +1,43 @@
+# model: ggml-large-v3
+========================================================================
+[76] https://www.instagram.com/reel/DfxlPAts3wX/
+STATUS: OK
+DURATION: 0:25   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Every looksmaxer is obsessed with growing taller, and it seems that they always will
+[0:03 - 0:05] either take ERDA or Growth Hormone.
+[0:05 - 0:10] ERDA is an FGFR3 inhibitor, FGFR3 is basically the pathway that puts a brake on bone growth,
+[0:10 - 0:12] so when you inhibit that, you'll grow way taller.
+[0:12 - 0:16] Growth Hormone, it increases the amount of IGF-1 as well as a plethora of other things,
+[0:16 - 0:19] and is used to treat idiopathic short stature medically.
+[0:19 - 0:21] So which one is going to be better?
+[0:21 - 0:24] It's obviously fucking Growth Hormone, and if you don't believe that, you're a complete
+[0:24 - 0:25] fool and you need to open a book.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ROWTH)
+[0:00] cay
+[0:00] EVERY
+[0:01] HGH
+[0:01] HEIGHTKGROWTH)
+[0:01] OBSESSED a
+[0:02] AND IT SEEMS
+[0:03] all
+[0:03] EITHER TAK!
+[0:07] gle
+[0:08] onourenat
+[0:10] (SO WHEN YOU
+[0:11] प्र
+[0:13] NAL
+[0:13] IMPROVED FAT
+[0:13] GROWTH
+[0:14] IGFI
+[0:15 - 0:16] GENERAL BONE GROWTH
+[0:15 - 0:16] LonGrTubINal
+[0:15 - 0:16] (BONE LENGTH
+[0:15 - 0:16] IMPROVED FAT LOSS.
+[0:16] OTHER Q
+[0:17] “है IS USED
+[0:21] FUCKIN

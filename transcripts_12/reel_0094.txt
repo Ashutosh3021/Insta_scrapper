@@ -1,0 +1,280 @@
+# model: ggml-large-v3
+========================================================================
+[94] https://www.instagram.com/reel/DfnmF6fhO1V/
+STATUS: OK
+DURATION: 1:21   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] Every looks maxer nowadays is obsessed with mark and palette expansion in general,
+[0:04 - 0:07] but how do you know what palette expander is correct for you and do you even need one?
+[0:07 - 0:12] Well, I'm going to be going over all of that in this video and follow and save before it
+[0:12 - 0:16] gets taken down. Everything in this video is in my free looks maxing guides that are in my bio,
+[0:16 - 0:20] but first we are going to be going over Invisalign. Invisalign only really gives you
+[0:20 - 0:25] one to three millimeters of expansion, but the good thing here is that it actually doesn't
+[0:25 - 0:29] stop working at any age. As long as your teeth are a little bit crowded, you can get some
+[0:29 - 0:34] expansion with Invisalign or just other appliances like Invisalign. When thinking
+[0:34 - 0:39] about surgical expansions like MARP, FME, and MSEs, we have to think about how fast we want
+[0:39 - 0:44] our palette to expand. A MARP is going to do this the fastest since it's a rapid expansion device.
+[0:44 - 0:49] An MSE is going to be doing this a little bit slower and an FME has the ability to not touch
+[0:49 - 0:53] your teeth while doing expansion, which is beneficial for a lot of people due to you having
+[0:53 - 0:58] to close that gap back up after you're done with your appliance by using things like braces. Here
+[0:59 - 1:03] are some more expanders that you could look into. When it comes to surgical expansion, this is going
+[1:03 - 1:10] to be giving you the biggest results. Things like EaseSARP or a Leftward One expansion is actually
+[1:10 - 1:14] going to be pretty beneficial if this is something that is inhibiting your breathing. If it's not,
+[1:14 - 1:18] realistically just talk to your ortho and see what is right for you. But follow along,
+[1:18 - 1:21] just got banned at 35K, so lock in and learn all.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:02] EVERY, UOOKSMAXER NOWADAYS
+[0:00 - 0:02] OBSESSED\WITH|MARPE ७
+[0:03] pes Tas
+[0:03] AND PALETTE EXRANSION IN GENERAL
+[0:04] ष्डु
+[0:04] BUT HOW BDO YOU हि
+[0:05] के कक ।
+[0:05] clio
+[0:05] WHAT PALETTE EXPANDER IS
+[0:05 - 0:06] CORRECT FOR YOU
+[0:06] WHAT PALETTE ky IS
+[0:07] ७००००
+[0:07] a आई
+[0:08] eneeeeee
+[0:08] ceneeeoettty
+[0:08] a मा
+[0:08] a LL
+[0:09 - 0:10] I'M GONNA BE GOING_OVER ALLS OF
+[0:09 - 0:10] THAT IN&sTHIS VIDEO
+[0:11] तन 5
+[0:11] AND FOLLOW /
+[0:11] lan
+[0:11] DOW
+[0:12] eeececeeneneeeeeet ५
+[0:12] AND FOLLOW AND SAVE
+[0:12] QIRE
+[0:12] SR तय =
+[0:12] FAWN
+[0:12] 1८८
+[0:12] | D OV JT
+[0:13 - 0:14] EVERYTHING IN THIS ” ISJIN| MY,
+[0:13 - 0:14] FREE KOOKS MAX
+[0:15 - 0:16] AND GUIDES THAT AREIN MY BIO
+[0:17] BUT FIRST WE ARE GONNA है GOING
+[0:17] OVER INVISALIGN
+[0:18] gneeeetseeeeeeneee *
+[0:18] Bes
+[0:18] BUT FIRST WE AR
+[0:18] Cc OVI
+[0:18] VAI DEVO’
+[0:18] बिल
+[0:18] iy Z
+[0:18] IMAL!
+[0:19] ६ ५६
+[0:20] Levee
+[0:20 - 0:22] ONLY REALLY GIVES YOUI}T.O;3
+[0:20 - 0:22] MILLIMETERS'OF EXPANSION
+[0:20 - 0:33] Expansion: ~1-3 mm (dental only)
+[0:20 - 0:33] Stops working: No age limit
+[0:21] Lanes
+[0:22] Exp:
+[0:22] 1-3 mm (dental only)
+[0:22] Expansi
+[0:22] Stop: ki
+[0:22] ge ll
+[0:23] BUT THE GOOD rine HERE
+[0:23 - 0:24] Ene:
+[0:24] 1 ON
+[0:24 - 0:25] IS THAT IT ACTUALLY,DOESN'T STOP
+[0:25] Levee
+[0:25] . STOP
+[0:25] WORKING
+[0:26] Aligner Expansion
+[0:26] Expansion:
+[0:26] mm (dental only)
+[0:27 - 0:30] Spark
+[0:27 - 0:30] Angel Aligner
+[0:27 - 0:33] Invisalign
+[0:28] eee
+[0:31] Levee
+[0:31 - 0:33] OR JUST OTHER APPLIANCES LIKE
+[0:34] WHEN THINKING ve SURGICAL
+[0:34 - 0:35] EXPANSIONS LIKE MARPE
+[0:35] yecome
+[0:35] Noes
+[0:35] Stop:
+[0:35] WHEN THINKING ABOUT
+[0:35] SURGICAL
+[0:35 - 0:37] ile
+[0:35 - 0:57] SKELETAL EXPANSION***
+[0:36] ite
+[0:36 - 0:37] 3-6 mm
+[0:36 - 0:37] 6-10 mm
+[0:36 - 0:37] FME AND MSES
+[0:36 - 0:46] Expansion: ~4-7 mm.
+[0:36 - 0:46] ‘Stops working: -25-30 (success decreases as sutures become
+[0:36 - 0:46] more interdigitated)
+[0:36 - 0:46] Expansion: -4-8 mm (up to -10 mm in some cases)
+[0:36 - 0:46] Stops working: ~30-35 (less predictable after this)
+[0:36 - 0:46] ‘Stops working: No established limit; designed to work after
+[0:36 - 0:46] suture fusion
+[0:36 - 0:46] ‘Stops working: -25-30
+[0:38] Stop:
+[0:38] king: -25-
+[0:38] becom
+[0:38] itated)
+[0:38] his)
+[0:38] king: Ne
+[0:38] k aft
+[0:38] Exp:
+[0:38] HOW FAST WE WANT OU
+[0:38] ALATE}TO
+[0:38] EXPAND
+[0:39] ३-6 mm
+[0:39] cos oa
+[0:39 - 0:46] MARPE
+[0:39 - 0:46] MSE
+[0:39 - 0:46] FME
+[0:39 - 0:46] Expansion: ~6-10 mm
+[0:39 - 0:46] Hybrid Hyrax
+[0:39 - 0:46] “7 mm
+[0:39 - 0:53] -25-30
+[0:40] Stops working: ~30-35 (less pret
+[0:40] able after this)
+[0:40] 55 Jana
+[0:40 - 0:45] 3-6 mm
+[0:41] swe Voi
+[0:41] VY व
+[0:41] Sty
+[0:42] श्छ
+[0:42] गाना
+[0:43] sue ora
+[0:44] -6-10 mm
+[0:44] ON|DEVICE
+[0:44] SINCE IT'S A RAPID EXPANSI
+[0:46] ३-6 mm
+[0:46] SS असल.
+[0:47 - 0:48] AND AN FME HAS S ABILITY TO)/NOT
+[0:47 - 0:49] ps ४०1०
+[0:47 - 0:49] becom
+[0:47 - 0:49] 16: 30-35 (le
+[0:47 - 0:49] dictable afte
+[0:47 - 0:49] Stop:
+[0:47 - 0:49] desigy
+[0:47 - 0:49] k aft
+[0:47 - 0:49] Exp:
+[0:47 - 0:49] TOUCH YOUR TEETH है
+[0:49] AND AN FME HAS & "ABILITY IKO)INIONE
+[0:50] 3-6 mm
+[0:50] ‘Stops working: No established limit; designed to work after
+[0:50] Stops working: -25-30
+[0:50] WHILE DOING EXPANSION
+[0:50 - 0:51] Expansion: ~3-6 mm
+[0:50 - 0:51] ‘Stops working: -25-30 (success decreases as sutures become
+[0:50 - 0:51] more interdigitated)
+[0:50 - 0:51] Expansion: ~4-8 mm (up to -10 mm in some cases)
+[0:50 - 0:51] Stops working: ~30-35 (less predictable after this)
+[0:50 - 0:51] 10 mm
+[0:50 - 0:51] suture fusion
+[0:50 - 0:51] -7 mm
+[0:51] Stops working: No establish
+[0:51] limit; designed to work after
+[0:51 - 0:52] WHICH IS BENEFICIAL FOR’A LOTSOF
+[0:51 - 0:52] PEOPLE
+[0:51 - 0:56] ‘Stops working: -२5-
+[0:52] king: -25-
+[0:52] k aft
+[0:52] 0204 OF
+[0:52] ate
+[0:52 - 0:54] Loses
+[0:52 - 0:56] Stop:
+[0:52 - 0:56] becom
+[0:52 - 0:56] itated)
+[0:52 - 0:56] Exp:
+[0:53] 6mm
+[0:53] 8 mm (up to -10 mm.
+[0:53] Stops ४५
+[0:53] vie
+[0:53 - 0:54] DUE TO YOU HAVING TO » OSE THAT,
+[0:53 - 0:54] GAP BACK UP.
+[0:53 - 0:56] Ste
+[0:53 - 0:56] 1d to work afte
+[0:55] IhYOUR
+[0:55 - 0:56] AFTER YOU'RE DONE WwitH YOUR
+[0:55 - 0:56] APPLIANCE
+[0:57] Expansion:
+[0:57] 6mm
+[0:57] ‘Stops working: -25-30 (success decreases as sutures become
+[0:57] more interdigitated)
+[0:57] -8 mm (up to ~10 mm in some cases)
+[0:57] ‘Stops working: ~30-35 (less predictable after this)
+[0:57] Expansion: ~6-10 mm
+[0:57] ‘Stops working: No established limit; designed to work after
+[0:57] suture fusion
+[0:57] “7 mm
+[0:57] Stops working: -25-30
+[0:57] Rc BRACES
+[0:57] BY USING THINGS
+[0:58 - 1:00] HERE ARE A FEW MORE EXPANDERS
+[0:58 - 1:00] THAT YOU COULD LOOK INTO
+[1:00 - 1:01] fuse)
+[1:01 - 1:02] WHEN IT COMESs«T.O;SURGICAL
+[1:01 - 1:08] EXPANSION}
+[1:02] ‘6-10 mm
+[1:02 - 1:03] Expansion: ~6-12 mm
+[1:02 - 1:06] Stops working: No age limit (works after fusion)
+[1:03] e reer ss after fusion)
+[1:03] Stops मलिक
+[1:03] lo ag
+[1:03] THIS IS GOING TO BE G
+[1:03] IVINGYY.OU THE
+[1:03] 7 हि
+[1:03 - 1:04] Oo mm
+[1:03 - 1:05] ge limit (we
+[1:03 - 1:05] BIGGEST RESULTS
+[1:03 - 1:07] Exp:
+[1:03 - 1:08] age limit (works after fusion)
+[1:03 - 1:08] Stops wi
+[1:03 - 1:15] Stops working:
+[1:04] ‘6-12
+[1:04] THIS IS GOING 10185 GIVING YOU)THE
+[1:05] ks after fusion)
+[1:05] fusion)
+[1:05] THIS IS GOING TO BE a WY OU STHE
+[1:06] Eom
+[1:06] zs 1
+[1:06 - 1:08] Expansion: ~6-10 mm
+[1:06 - 1:08] THINGS LIKE EASE SHAR
+[1:06 - 1:08] R A LEFORT
+[1:07] jo ag
+[1:07] THINGS LIKE EASE SHARPiOR: A LEFORT,
+[1:07 - 1:08] e tia gi ss after fusion)
+[1:07 - 1:08] Stops ean
+[1:08] lo ag
+[1:08] Eon
+[1:09] ige limit (we
+[1:09 - 1:11] ONE EXPANSION IS A GONNA
+[1:09 - 1:11] BE PRETTY BENEFICIAL’
+[1:09 - 1:13] fusion)
+[1:09 - 1:15] (works after fusion)
+[1:10] ONE EXPANSION IS ACTUALLY4GONNA
+[1:10 - 1:12] (8९ limit (we
+[1:12 - 1:13] IF THIS IS SOMETHING THAT IS
+[1:12 - 1:13] INHIBITING YOUR BREATHING
+[1:13] ge limit (w
+[1:13] ष्छ
+[1:14] प्र &2!
+[1:14] IF IT'S NOT.REALISTICALLY
+[1:14 - 1:15] Surgical Expansion
+[1:14 - 1:21] Expansion: ०6-12 mm
+[1:14 - 1:21] Stops working: No age limit (works after fusion)
+[1:15] 10 mi
+[1:15] JUST TALK TO YOUR ०रा। AND/}SEE
+[1:15] WHAT IS RIGHT FOR YOU
+[1:16 - 1:21] TALK TO YOU
+[1:16 - 1:21] ORTHO BEFORE TRYING
+[1:16 - 1:21] EASE
+[1:16 - 1:21] ANYTHING IN THIS VIDEO
+[1:16 - 1:21] SARPE
+[1:16 - 1:21] Segmental Le Fort | Expansion
+[1:17] erceceennenee
+[1:17] vy mw

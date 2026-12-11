@@ -1,0 +1,39 @@
+# model: ggml-large-v3
+========================================================================
+[88] https://www.instagram.com/reel/DfqFBJlt58w/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Something I've never seen talked about in the Looks Max community is the importance of facial muscles.
+[0:03 - 0:08] You know, your chin, your temporalis muscles, your masseters, your entire face has muscles in them.
+[0:08 - 0:13] And the bigger these muscles are, it will help with your dimorphism since men are more likely to gain muscle mass in their face,
+[0:13 - 0:18] as well as fixing things like maybe you have an advantageous facial width to height ratio.
+[0:18 - 0:19] Bang, you train your temporalis and your masseters.
+[0:19 - 0:21] Booyah, guess what? It's way better now.
+[0:21 - 0:27] I never see anybody talk about this, but I feel like this is a very crucial role in, you know, making you...
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] NEVER
+[0:00 - 0:02] HIGH|DIMORPHISM
+[0:01] हैँ
+[0:02] é yt
+[0:02] Se aa
+[0:02] IS THE IMPORTANCE
+[0:03] aaa
+[0:03] OF FAC
+[0:04] | LOO SSMAX F
+[0:04] YOU KNOW =
+[0:05] x TEMPORALI
+[0:05] MUSCLES
+[0:06] हक व
+[0:06 - 0:07] YOUR i '
+[0:14] As “wy
+[0:16] Tn m
+[0:16] EOUS
+[0:16] FACIAL
+[0:18] ag an
+[0:19] Te vou AND
+[0:20] n= TN
+[0:21] WAY BETTER NOW

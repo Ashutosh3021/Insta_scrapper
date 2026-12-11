@@ -1,0 +1,180 @@
+# model: ggml-large-v3
+========================================================================
+[70] https://www.instagram.com/reel/Df0VuPYhyPC/
+STATUS: OK
+DURATION: 0:54   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] - The secret to height growth
+[0:01 - 0:02] might be in a niche gate kept drug
+[0:02 - 0:03] that you've never heard of.
+[0:03 - 0:05] Nothing in this video is medical advice.
+[0:05 - 0:06] Be sure to like and follow if you liked the video.
+[0:06 - 0:09] Abalaparotide is a prescription injectable medication
+[0:09 - 0:12] for osteoporosis used to increase bone strength
+[0:12 - 0:13] as well as cause new bone growth.
+[0:13 - 0:16] Injecting this activates PTH1R signaling,
+[0:16 - 0:17] recruiting more osteoblasts,
+[0:17 - 0:18] causing them to stay alive longer,
+[0:18 - 0:20] as well as activating bone forming surfaces.
+[0:20 - 0:22] More osteoblast recruitment means
+[0:22 - 0:23] that there is going to be an increase
+[0:23 - 0:24] in bone mineralization.
+[0:24 - 0:27] An increase in osteoblast activity also means
+[0:27 - 0:28] that more collagen is being placed
+[0:28 - 0:30] in the bone matrix formations,
+[0:30 - 0:31] which are responsible for creating the new bone.
+[0:31 - 0:32] But it doesn't stop there
+[0:32 - 0:34] because it also affects your chondrocytes.
+[0:34 - 0:36] This delays chondrocyte maturation
+[0:36 - 0:38] as well as maintaining the proliferation pool.
+[0:38 - 0:40] This causes your chondrocytes to divide more
+[0:40 - 0:42] before the end of their lifetime,
+[0:42 - 0:43] causing more periosteal apposition.
+[0:43 - 0:46] In studies, it actually showed a 13 times increase
+[0:46 - 0:47] in people with osteoporosis
+[0:47 - 0:49] for the amount of periosteal surface
+[0:49 - 0:50] that is actively forming your bone.
+[0:50 - 0:53] This will result in an increased height and bone length
+[0:53 - 0:54] as well as bone mass.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] THE SECRET 10
+[0:00 - 0:03] INSANE "ता
+[0:00 - 0:03] GROWTH
+[0:02] GATE KEPT DRUG
+[0:03] HEARD OF
+[0:04] VIDEO IS MEDICAL
+[0:04 - 0:05] DISCLAIMER:
+[0:04 - 0:05] TALK TO A DOCTOR BEFORE
+[0:04 - 0:05] TRYING ANYTHING IN THIS VIDEO
+[0:05] LIKE AND FOLLOW
+[0:06] THE
+[0:07] ABELLOPARATIDE IS A
+[0:08 - 0:09] INJECTABLE MEDICATION
+[0:08 - 0:09] WFOR
+[0:10] OSTEOPOROSIS
+[0:11] USED TO INCREASE
+[0:12] viv i
+[0:12] AS WELL AS
+[0:13] ‘GROWTH
+[0:13 - 0:18] ACTIVE MINERALIZING SURFACES > INCREASED BONE
+[0:13 - 0:19] MAIN PATHWAY:
+[0:13 - 0:19] ACTIVATES PTHIR SIGNALING WHICH RECRUITS MORE
+[0:13 - 0:19] EXISTING OSTEOBLASTS TO STAY ALIVE LONGER AND ACTIVATES.
+[0:13 - 0:19] PREVIOUSLY INACTIVE BONE FORMING SURFACES.
+[0:13 - 0:19] PTHIR ACTIVATION > LOWER OSTEOBLAST APOPTOSIS +
+[0:13 - 0:19] INCREASED OSTEOBLAST RECRUITMENT > INCREASED
+[0:13 - 0:19] FORMATION RATE
+[0:14] ACTIVE MINERALIZING SURFAC
+[0:14] SS > INCREASED BONE
+[0:14] INJECTING THIS ACTIVATES
+[0:15] fae
+[0:15] PTH1R SIGNALING
+[0:16] RECRUITING MORE
+[0:16] OSTEOBLASTS
+[0:16 - 0:17] oom.
+[0:17] gli
+[0:17] CAUSING THEM TO
+[0:18] agg
+[0:18] ali ५
+[0:18] STAY ALIVE LONGER
+[0:19] ACTIVE MINERALIZING.
+[0:19] IRFACES > INCREASED BONE
+[0:19] ACTIVATING BONE
+[0:19] FORMING
+[0:20] nnev
+[0:20] ‘mate
+[0:20] SURFACES
+[0:20 - 0:22] ‘AMOUNT OF BON
+[0:20 - 0:22] Bone formation surfaces are specialized active areas where bone-
+[0:20 - 0:22] ‘imineralize it into hard tissue. These dynamic surfaces transition
+[0:20 - 0:22] between resting, resorbing, and forming states during skeletal
+[0:20 - 0:22] growth and remodeling, © youre
+[0:20 - 0:27] OSTEOBLAST EFFECT:
+[0:20 - 0:27] PTHIR SIGNALING INCREASES OSTEOBLAST RECRUITMENT MORE
+[0:20 - 0:27] ‘OSTEOBLASTS BECOME ACTIVE AND DEPOSIT OSTEOID INCREASING THE
+[0:20 - 0:27] [AMOUNT OF BONE SURFACE UNDERGOING MINERALIZATION.
+[0:21] Bone formation surfaces are
+[0:21] areas wh
+[0:21] eal
+[0:21] new organic matr
+[0:21] MORE OSTEOBLAST
+[0:21] RECRUITMENT
+[0:22] call
+[0:22] y organic
+[0:22] matt
+[0:22] MEANS THAT THERE
+[0:23 - 0:24] BE AN INCREASE
+[0:24] gli
+[0:24 - 0:27] MINERALIZATION AN
+[0:24 - 0:27] ‘CALCIUM AND PHOSPHATE ARE THEN DEPOSITED INTO THAT
+[0:24 - 0:27] [NEWLY PRODUCED MATRIX CONVERTING THE SOFT OSTEOID
+[0:24 - 0:27] INTO HARD MINERALIZED CORTICAL BONE,
+[0:25] aly
+[0:25 - 0:26] IN OSTEOBLAST ACTIVITY
+[0:25 - 0:27] toe
+[0:26] Yom
+[0:27] THAT MORE COLLAGEN
+[0:28] IS BEING PLACED
+[0:28 - 0:31] BONE MATRIX PRODUCTION
+[0:28 - 0:31] ACTIVE OSTEOBLASTS DEPOSIT TYPE-! COLLAGEN AND OTHER
+[0:28 - 0:31] PROTEINS FORMING NEW OSTEOID. ON THE OUTSIDE SURFACE OF
+[0:28 - 0:31] ‘CORTICAL BONE. THIS ISTHE ACTUAL MATERIAL THAT INCREASES
+[0:28 - 0:31] ‘OUTWARD BONE VOLUME,
+[0:29] ‘atlas est reate an unminralized organi rework (०9830) made mostly of
+[0:29] FORMATIONS
+[0:29 - 0:31] ‘Bone metre formation is a two-stp process wher bone-bulksingcalcaled
+[0:29 - 0:31] {ype collagen. Next, calcium and phosphete minerals depost into this ३८७७ and
+[0:30] TIO}
+[0:30] omer
+[0:30] ‘Bone metre ७7000 is a toate process wher ७००४-७५॥6५७७ 2७७ ८७॥७8
+[0:30] WHICH ARE RESPONSIBLE
+[0:31] 8४० OTHER
+[0:31] रात
+[0:31] FOR CREATING THE
+[0:32] ali >
+[0:32] STOP THERE
+[0:32 - 0:42] CHONDROCYTE EFFECT:
+[0:32 - 0:42] PTHIR SIGNALING KEEPS THOSE CELLS IN THE
+[0:32 - 0:42] PROLIFERATIVE STATE LONGER AND DELAYS THEIR.
+[0:32 - 0:42] ‘TRANSITION INTO HYPERTROPHIC CHONDROCYTES.
+[0:32 - 0:42] ‘THIS PRESERVES MORE IMMATURE CHONDROCYTES THAT CAN
+[0:32 - 0:42] ‘CONTINUE DIVIDING BEFORE THEY EVENTUALLY MATURE.
+[0:33] BECAUSE IT ALSO
+[0:34] vit
+[0:34] AFFECTS YOUR
+[0:34 - 0:35] CHONDROCYTES
+[0:35] aly
+[0:35] THIS DELAYS
+[0:36] git
+[0:36] mae
+[0:36] Sem
+[0:36] AS WELL AS
+[0:37] vit
+[0:37] MAINTAINING THE
+[0:37] PROLIFERATION
+[0:38] POOL
+[0:39] सजी
+[0:39] THIS CAUSES YOUR
+[0:40] ९५८
+[0:40] MORE
+[0:41] gli
+[0:41] fu 4
+[0:41] OF, THEIR LIFETIME
+[0:42] ili
+[0:42] CAUSING MORE
+[0:42] PERIOSTEAL
+[0:43] APPOSITION
+[0:44] ACTUALLY SHOWED A
+[0:45] 13 TIMES INCREASE
+[0:46] IN PEOPLE WITH
+[0:47] OSTEOPOROSIS
+[0:48] OF PERIOSTEAL SURFACE
+[0:49] THATS ACTIVELY
+[0:50] FORMING YOUR BONE
+[0:51] THIS WILL RESULT
+[0:52] wit
+[0:52] HEIGHT AND BONE
+[0:53] ASWELL AS

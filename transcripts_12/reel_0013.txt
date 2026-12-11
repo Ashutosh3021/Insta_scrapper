@@ -1,0 +1,37 @@
+# model: ggml-large-v3
+========================================================================
+[13] https://www.instagram.com/reel/DgilH6jg-DS/
+STATUS: OK
+DURATION: 0:17   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:08] If you're a looksmaxer and you found this video, I just saved you $100 because I have 50 free looksmax guides on my page that are better than any single influencer that will try to sell you something.
+[0:08 - 0:12] I make them completely free because looksmax changed my life and this is what I owe back to the community.
+[0:12 - 0:17] I'm tired of my community getting scammed for absolutely no reason by corrupt influencers that just seek a paycheck.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] i LOOKSMAXERVAND)Y OU}
+[0:00 - 0:01] BEFORE\Y.OU,
+[0:01] IFOUND)THIS}VIDEO)
+[0:02] 101 100|
+[0:03] BEGAUSE!IIHAVE:
+[0:04] FREE:
+[0:05] GUIDES ७0;
+[0:05] BETTER’
+[0:06] ITHANJANY(SINGLE}
+[0:06] wae
+[0:08] |IIMAKE;THEM|
+[0:09] (COMPLETELY) as
+[0:10] डक 1 |
+[0:10] ECAUSEILOOKSMA.
+[0:10] (CHANGED)
+[0:11] 2 a wnariiowe: 2
+[0:12] (COMMUNITY,
+[0:13] MY(COMMUNITV(GENTING
+[0:13] 7 ii
+[0:14] | प्र
+[0:14] IFORVABSOLUTELY|NO)
+[0:15] CORRUB IT
+[0:15] INFLUENCERS
+[0:16] UIHATRIUSTISEEK(

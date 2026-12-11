@@ -1,0 +1,129 @@
+# model: ggml-large-v3
+========================================================================
+[37] https://www.instagram.com/reel/DgWFhX-NLHy/
+STATUS: OK
+DURATION: 0:43   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] After seven years in the look smacks community, it's become pretty apparent to me that most
+[0:03 - 0:06] look smackers really don't know what to do when it comes to eye bags.
+[0:06 - 0:10] So here is everything that you can do to fix under eye bags as fast as possible.
+[0:10 - 0:12] Save this video because you're never going to need another one.
+[0:12 - 0:16] For discoloration, we want to do stuff like caffeine, vitamin K, vitamin C, niacinamide,
+[0:16 - 0:17] and glycolic acid peels.
+[0:17 - 0:20] These are what it's proven to make your under eye discoloration go away.
+[0:20 - 0:22] I also included lasering for an in-office treatment.
+[0:22 - 0:26] I've included retinoids as well for skin thickening as well as skin support.
+[0:26 - 0:29] Hyaluronic acid has been proven to push water into your under eye, making it look more plump.
+[0:30 - 0:32] I put PRP in here as well because PRP is tough.
+[0:32 - 0:36] For under eye bags, a lower blepharoplasty as well as hyaluronic acid filler are going
+[0:36 - 0:38] to mug super hard and are very efficient.
+[0:38 - 0:41] I've also included a three-step simple routine that you can do every single day.
+[0:41 - 0:43] Follow for more because I know more.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:03] WTHEIBES Ty
+[0:00 - 0:03] UNDEREYE BAG
+[0:00 - 0:03] GUIDE tia TIKTOK
+[0:01] GUIDE_ON 6:
+[0:01] LOOKS!
+[0:01] HEAD.
+[0:02] WTHE!BEST
+[0:02] ro ७छ'
+[0:02 - 0:04] LOOKSMAX.ORG
+[0:02 - 0:04] HEAD RATER @
+[0:03] ro “eo
+[0:04] bers)
+[0:07] ‘gah
+[0:07] EVERYTHING THAT YOU
+[0:07 - 0:11] STANDARD UNDER-EYE
+[0:07 - 0:11] DISCOLORATION FOUNDATION gy
+[0:08] TO FIX UNDER
+[0:09] EYE BAGS है
+[0:09] WwW
+[0:10] SAVE THIS VIDEO
+[0:10 - 0:12] Amal
+[0:11] CAUSE YOU'RE NEVER
+[0:12] MORTION |
+[0:13] TON हू.
+[0:13] Aah
+[0:13] WANT,TO DO
+[0:14] DISCOLORATION FOUNDATION हू
+[0:14] STUFF, LIKE CAFFEINE
+[0:14 - 0:18] ‘STANDARD UNDER-EYE
+[0:15] sta
+[0:15] Disc
+[0:15] IDER-E}
+[0:15] FOUNDATION हू
+[0:15] VITAMIN K VITAMIN
+[0:16] DISCOLORATION
+[0:16] Aaah
+[0:16] NIACINAMIDE AND
+[0:16] GLYCOLIC
+[0:17] DATION
+[0:17] ACID PEELS
+[0:18] Les
+[0:18] ७४ ROVEN
+[0:19] Aaa
+[0:19] UNDER EYE
+[0:19] DISCOLORATION
+[0:20] Ana
+[0:20] GO AWAY
+[0:21] LASERING FOR AN
+[0:22] IN OFFICE TREATMENT,
+[0:22] के. के
+[0:23] ory UNDER-EVE
+[0:23] I'VE INCLUDED RETINOIDS
+[0:23 - 0:25] STAND
+[0:23 - 0:25] BAG FC
+[0:24] STANDARD 12727
+[0:24] STA
+[0:24] dill
+[0:24] AS WELL FOR
+[0:25] FINE-LINE FOUNDATION
+[0:25] प्र
+[0:25] cre
+[0:25] oman
+[0:25 - 0:27] ‘STANDARD UNDER-EYE.
+[0:25 - 0:29] uli,
+[0:26] SKIN SUPPORT,
+[0:26] y HYALURONIC
+[0:28] pu! UNDER
+[0:29] STANDARD ad
+[0:29] MORE PLUMP
+[0:29] ल्प्क
+[0:30] | PUT PRP
+[0:30 - 0:31] FINE-LINE FOUNDATION
+[0:30 - 0:31] STAND
+[0:30 - 0:32] Hud,
+[0:30 - 0:39] STANDARD UNDER-EYE.
+[0:31] BAG ६
+[0:31] स्तर
+[0:31] a HERE AS
+[0:32] ye FOR UNDER
+[0:32] ail
+[0:33] Beats aan
+[0:33] ena
+[0:33] comer:
+[0:33] ee BAGS
+[0:34] AND LOWER
+[0:34] BLEPHAROPLASTY
+[0:34 - 0:39] BAG FOUNDATION
+[0:35] हब का +क००+ कक
+[0:35] HYALURONIC ACID FILLER
+[0:36] UNDA
+[0:36] ARE pet MOG
+[0:37] SUPER HARD AND
+[0:37] ६० ७
+[0:38] ARE VERY EFFICIENT,
+[0:39] श्र
+[0:40] 1. Momano - crFONe
+[0:40] 2. Mom - ra
+[0:40] et ROUTINE THAT;
+[0:40 - 0:42] ‘SIMPLE DAILY UNDER-EYE
+[0:40 - 0:42] ROUTINE (3 STEPS ONLY)
+[0:41] ome -carrone
+[0:41] EVERY SINGLE DAY,
+[0:42] ‘won caren
+[0:42] FOLLOW FOR MORE

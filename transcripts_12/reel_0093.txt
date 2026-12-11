@@ -1,0 +1,216 @@
+# model: ggml-large-v3
+========================================================================
+[93] https://www.instagram.com/reel/Dfntl9turmX/
+STATUS: OK
+DURATION: 1:01   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] - Erdofinidib will cause you to grow way taller,
+[0:02 - 0:04] but are the side effects really worth the risk?
+[0:04 - 0:06] Well, I did all the research, so you don't have to.
+[0:06 - 0:07] Let's jump into it.
+[0:07 - 0:09] Erdofinidib causes you to grow taller
+[0:09 - 0:11] by inhibiting your FGFR3.
+[0:11 - 0:13] You can think of FGFR3 as kind of a break
+[0:13 - 0:14] that tells your bones to stop growing.
+[0:14 - 0:16] This really just means that our bones
+[0:16 - 0:17] are gonna be able to grow way longer
+[0:17 - 0:18] before the end of puberty.
+[0:18 - 0:21] The issue with this is that there are two big side effects
+[0:21 - 0:22] that happen when you inhibit this.
+[0:22 - 0:24] Hyperphosphatemia becomes very common.
+[0:24 - 0:27] This is when your body has too high levels of phosphorus.
+[0:27 - 0:28] This can cause seizures,
+[0:28 - 0:29] your hands and feet becoming numb,
+[0:29 - 0:31] as well as calcium getting deposited into your skin.
+[0:31 - 0:34] Phosphate binders, a low phosphate diet,
+[0:34 - 0:35] or lowering the dose
+[0:35 - 0:36] are really the only ways to counteract this.
+[0:36 - 0:37] Based on the study here,
+[0:37 - 0:39] there's still around a 20% chance
+[0:39 - 0:41] that you get hyperphosphatemia
+[0:41 - 0:42] even when using phosphate binders.
+[0:42 - 0:45] The second side effect is even worse in my opinion,
+[0:45 - 0:46] and that is retinal toxicity.
+[0:46 - 0:48] This is almost completely unavoidable
+[0:48 - 0:49] even when using liquid tears.
+[0:49 - 0:51] So there's about a 20% chance
+[0:51 - 0:53] that you will get retinal damage if you choose to do ERDA.
+[0:53 - 0:55] Here are all the risks of side effects on screen,
+[0:55 - 0:56] as well as all of my sources,
+[0:56 - 0:58] because I know people are gonna tell me
+[0:58 - 1:01] that I'm wrong. Follow if you want to stop listening to cope and actually get smarter.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Sy WILL CAUSE
+[0:00 - 0:02] IS ERDA WORTH IT?
+[0:01] gy TO GROW
+[0:01 - 0:02] LOOKSMAX FORUMS
+[0:02] EAR:
+[0:02] op ARE THE
+[0:03] LOOKSM
+[0:03] Ax FORUMS
+[0:03] ap EFFECTS REALLY
+[0:04] SIDE EFFECTS WORTH IT?
+[0:04] “op THE RISK
+[0:05] op RESEARCH
+[0:06] J Salo,
+[0:06] DISCLAIMER:THIS VIDEO
+[0:06] IS EDUCATIONAL AND
+[0:06] NOT MEDICAL ADVICE
+[0:06] कि TOLET'S
+[0:07] tikes ...
+[0:07] oly
+[0:07] vig INTO IT
+[0:08] eye
+[0:08] ERDA CAUSES YOU
+[0:08 - 0:09] ONTAIN CARTIL
+[0:08 - 0:09] GEC
+[0:08 - 0:09] (०४०
+[0:08 - 0:09] NDR
+[0:08 - 0:09] evr
+[0:08 - 0:09] ‘BRAKE” ON THIS PR
+[0:08 - 0:10] THAT:
+[0:08 - 0:10] FGFRS,
+[0:08 - 0:12] TH PLATES
+[0:08 - 0:12] * PROLIFERATE (DIVIDE)
+[0:08 - 0:12] ‘+ ENLARGE (HYPERTROPHY)
+[0:08 - 0:12] ‘+ BECOME REPLACED BY BONE (ENDOCHONDRAL OSSIFICATION)
+[0:08 - 0:12] ‘+ SLOWING CHONDROCYTE PROLIFERATION
+[0:08 - 0:12] > PROMOTING EARLIER MATURATION
+[0:08 - 0:12] + LIMITING OVERALL LONGITUDINAL BONE GROWTH
+[0:09] STH
+[0:09] BY INHIBITING YOUR
+[0:10 - 0:12] ont
+[0:10 - 0:12] IN CARTILAGE ०
+[0:10 - 0:12] (CHONDR
+[0:10 - 0:12] FGFR3 ACTS.
+[0:10 - 0:12] THE "BRAKE"
+[0:10 - 0:12] ४ THIS 2
+[0:11] YOU CAN THINK
+[0:11 - 0:12] 0 THAT:
+[0:12] OF FGFR3 AS
+[0:13] THAT,TELLS YOUR
+[0:13 - 0:14] \S FGFRS i
+[0:13 - 0:14] NALING DEC
+[0:13 - 0:14] [MORE CELLS REMAIN IN THE PROLIFERATIVE ZONE
+[0:13 - 0:17] LESS INHIBITION OF CHONDROCYTE DIVISION
+[0:13 - 0:18] INCREASED HYPERTROPHY
+[0:13 - 0:18] MORE CARTILAGE TEMPLATE IS PRODUCED
+[0:13 - 0:18] 'MORE ENDOCHONDRAL OSSIFICATION OCCURS.
+[0:13 - 0:18] BONES CAN LENGTHEN FASTER IF GROWTH PLATES ARE STILL OPEN
+[0:14] GROWING
+[0:15] THIS REALLY JUST
+[0:15 - 0:18] LING DECREAS
+[0:15 - 0:18] MORE CELLS REMAN
+[0:15 - 0:18] IN THE PROLIFERATIVE ZONE.
+[0:16] ARE GOING TO
+[0:17] GROW WAY LONGER
+[0:18] Less INHIBITION
+[0:18] IN OF CHONDROCYTE DIMISION
+[0:18] (PLATE CLOSURE)
+[0:18] OF PUBERTY
+[0:19] Viz
+[0:19] py ISSUE WITH
+[0:20] ‘iy TWO BIG
+[0:21] “gp EFFECTS THAT
+[0:23] 2 HYPERPHOSPHATEMIA
+[0:23] BECOMES VERY
+[0:24] COMMON
+[0:25] HAS T00 HIGH
+[0:25] है. अर
+[0:26] “ LEVELS OF PHOSPHORUS
+[0:27] THIS CAN CAUSE
+[0:28] yperehosphatamia (gh beod phosphors)
+[0:28] Hower excess phospherus binds wth alum nthe bod, ecg tw
+[0:28] “op HANDS AND
+[0:29] perphoshstemia igh Blood phosphors) ०080 causes no irradia
+[0:29] inde wth alsmin he boy, ५७629 010७
+[0:29] ‘esses and gas, Somos
+[0:29] “Cp BECOMING NUMB
+[0:30] yperphosphateia (gh ७७००
+[0:30] symtomon
+[0:30] 1. However, excess phosphorus bind with cam nthe body ७५७०७ ७
+[0:30] tgp GETTING
+[0:30] DEPOSITED
+[0:30 - 0:31] ‘oss nd orp, Somes
+[0:31] yperehosphatamia (gh 8806 phosphors)
+[0:31] ith calcium nthe body ७१6०७ tow
+[0:31] ead
+[0:31] cp YOUR SKIN
+[0:32 - 0:36] LOW PHOSPHATE DIET
+[0:32 - 0:36] DOSE REDUCTION
+[0:32 - 0:36] PHOSPHATE BINDERS A
+[0:32 - 0:42] है अर
+[0:34] OR LOWERING THE
+[0:34 - 0:36] y अर
+[0:35] sly
+[0:35] ARE REALLY THE
+[0:36] COUNTERACT THIS
+[0:37] BASED ON THE
+[0:38] THERE IS STILL
+[0:39] tis
+[0:39] AROUND A 20%
+[0:40] é एकता
+[0:41] श्र
+[0:41] EVEN WHEN USING
+[0:41] y अं
+[0:42] PHOSPHATE BINDERS
+[0:43] Sip SECOND SIDE
+[0:45] CAIN THE RPE
+[0:45] 10 ०७१ OF HERETINA
+[0:45] ७8 00 8६000 RETNA BARKER
+[0:45] joronecerron cet
+[0:45] WHEN TAKING EROAPITINID RPE PUMP FUNCTION ७६
+[0:45] eae,
+[0:45] cteronreo i
+[0:45] ७५0८
+[0:45] WAVY LINES QIETAMORPHOPSI,
+[0:45] {SED VISUAL ACUTY,
+[0:45] 0600, BLIND SPO.
+[0:45] RETINAL
+[0:45] ANY RADE:
+[0:45] OES ORWORSE
+[0:45] 323४
+[0:46] THISIS 75
+[0:47] COMPLETELY —
+[0:47] UNAVOIDABLE
+[0:48] श्र
+[0:48] EVEN WHEN usine
+[0:48] है अर
+[0:49] LIQUID TES
+[0:49] मेक
+[0:50] A 20% CHANCE
+[0:50 - 0:52] THERE 1S NO PROVEN PREVENTIVE MED!
+[0:50 - 0:52] CATION,
+[0:50 - 0:52] MANAGEMENT:
+[0:50 - 0:52] ARTIFICIAL TEARS (FOR DRY EYES ०४७०.
+[0:50 - 0:52] REGULAR EYE EXAMS (OCT).
+[0:50 - 0:52] ‘DOSE INTERRUPTION.
+[0:50 - 0:52] ‘DOSE REDUCTION.
+[0:50 - 0:52] ARTIFICIAL TEARS.
+[0:50 - 0:52] 0० NOT RESTORE FGFR SIGNALING.
+[0:50 - 0:52] 0० NOT REPAIR RPE CELLS,
+[0:50 - 0:52] 0० NOT IMPROVE THE RPE FLUID PUMP,
+[0:50 - 0:52] 00 NOT REMOVE SUBRETINAL FLUID.
+[0:50 - 0:52] ‘00 NOT PREVENT RETINAL DETACHMENT,
+[0:50 - 0:52] Refresh
+[0:51] Retest
+[0:51] THAT YOU WILL
+[0:52] IF YOU CHOOSE
+[0:53] HERE ARE ALL
+[0:53 - 0:55] HYPERPHOS
+[0:54] THE RISKS OF
+[0:55] SCREEN
+[0:55] मेक
+[0:56] ALL OF MY
+[0:56] है और
+[0:56 - 1:00] SOURCES
+[0:57] ~ _ BECAUSE! KNOW
+[0:57] y अर
+[0:58] I'M WRONG
+[0:58] है ऑऔई
+[0:59] WANT TO STOP
+[0:59 - 1:00] है अर
+[1:00] TO COPE AND

@@ -1,0 +1,69 @@
+# model: ggml-large-v3
+========================================================================
+[40] https://www.instagram.com/reel/DgTnthLPIpz/
+STATUS: OK
+DURATION: 0:34   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] After rating thousands of faces and reading tens of thousands of forums, what are the top three facial flaws?
+[0:04 - 0:07] A lot of people think it's things like a short ramus or a bad gonial angle, but this is just not true.
+[0:07 - 0:09] The first one is going to be a bad eye area.
+[0:09 - 0:11] Scientifically, when people look at you, it's one of the first things they notice.
+[0:11 - 0:15] Things like a bad IPD, ESR, and cantaloupe can completely nuke your facial harmony.
+[0:15 - 0:16] The second one is going to be bad skin quality.
+[0:16 - 0:19] Things like bad acne and bad health markers in general are just going to nuke your appeal.
+[0:19 - 0:21] People are always going to think that a healthier look is better,
+[0:21 - 0:24] so when you have bad acne and bad health markers, it's going to be very undesirable for people.
+[0:24 - 0:26] The third one is unequal facial thirds.
+[0:26 - 0:30] Things like a long midface or a compact lower third can completely destroy the look of your face.
+[0:30 - 0:31] If you have any of these three, don't worry,
+[0:31 - 0:34] because I'm going to be making videos this week on how to fix every single one of them.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Enis
+[0:00] oe 6
+[0:00] omen
+[0:00] AFTEI
+[0:00] HOUSANDS
+[0:00 - 0:01] Trldemarcushnowsall
+[0:00 - 0:02] TORP BIGGEST
+[0:00 - 0:02] Veritied
+[0:01] oo ne
+[0:01] 99७०९,
+[0:01 - 0:02] ai OF
+[0:02] veo
+[0:02] one e
+[0:02] —o ona 5
+[0:02] onuoy,
+[0:05] MUS OR
+[0:06] auuoy
+[0:09] SCIENTIFICALLY, WHEN 4
+[0:10] v AT
+[0:11] re, NOTICE.
+[0:11 - 0:16] Asonvoy
+[0:12] wet
+[0:12 - 0:14] 0.45
+[0:13] A CANTAL TILT
+[0:14] CAN oa NUKE
+[0:14] x Onvoy
+[0:16] ‘tee SKIN QUALITY.
+[0:17] AND BAD
+[0:17] ney
+[0:17 - 0:18] ‘Thisis for educational
+[0:17 - 0:18] purposes only
+[0:18] EAL KEI
+[0:19] PEAL.
+[0:21] gil |
+[0:22] AND BAD HEALTH MARKERS,
+[0:23] 9४७०१,
+[0:25] e THIRDS.
+[0:25] ayonvoy
+[0:26] LIKE A
+[0:28] vad
+[0:29] Al. _4
+[0:32] दा THIS WEEK
+[0:32] A\ouvoy
+[0:32 - 0:33] Follow for the truth § के
+[0:33] end SINGLE
+[0:33] Ayonvoy

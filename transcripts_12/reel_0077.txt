@@ -1,0 +1,49 @@
+# model: ggml-large-v3
+========================================================================
+[77] https://www.instagram.com/reel/DfxlIOWv8B0/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] the faceless accounts that post looks max slideshows need to stop they are all 14 year
+[0:04 - 0:08] olds that use chat gpt and completely just steal from other people if you don't think that i am
+[0:08 - 0:13] right go to most of the slideshow accounts and just copy it and paste it into an ai checker
+[0:13 - 0:18] and most of the time it's going to be 100 ai and i'm not hating on all of these accounts there are
+[0:18 - 0:21] a few really good ones but it's hard to differentiate between the ones that are
+[0:21 - 0:26] just using ai and the ones that are actually learning and putting out useful information
+[0:26 - 0:27] I think it's hilarious. What do you guys think?
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] THE FACELESS ACCOUNTS .
+[0:00 - 0:02] UOQOKSMAX"ACCOUNTS
+[0:01] THAT POST दे
+[0:02] ribet
+[0:02] MAX SLIDE SHOWS
+[0:03] THEY ARE Al
+[0:04] 14 YEAR nn
+[0:05] GPT AND COMPLET!
+[0:06] JUST STEAL FROM ४
+[0:08] THINK N I
+[0:10] OF THE SLIDESHOW
+[0:11] AND JUST COPY
+[0:12] Le X
+[0:12] Fone
+[0:13] Al “s
+[0:14] ety oo ८ हल
+[0:14] THE TIME IT'S
+[0:15] GONNA BE पैक
+[0:15 - 0:19] Your Text is Al/GPT Generated
+[0:16] AND I'M NOT »
+[0:17] AI/GPT G
+[0:17] का GPT’
+[0:17] क्र है
+[0:17] OF THESE an
+[0:18] acer \
+[0:18] FEW REALLY GOOD! ७
+[0:20] TO DIFFERENTIATE
+[0:20] BETWEEN
+[0:21] THAT ARE JUST e
+[0:23] THAT ARE ACTUALLY,
+[0:24] AND PUTTING OUT’ ७
+[0:25] USEFUL nf

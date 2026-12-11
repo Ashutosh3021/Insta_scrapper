@@ -1,0 +1,39 @@
+# model: ggml-large-v3
+========================================================================
+[64] https://www.instagram.com/reel/Df26iO8hmYo/
+STATUS: OK
+DURATION: 0:22   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:01] We look like twins.
+[0:01 - 0:02] It makes sense, bro.
+[0:02 - 0:03] We're yin and yang, bro.
+[0:03 - 0:05] DeMarcus, LaMarcus, you know what I'm saying?
+[0:05 - 0:07] If you guys were in the same outfit, you'd be indistinguishable.
+[0:07 - 0:09] I've heard that before, actually.
+[0:09 - 0:10] I've been walking around and people are like,
+[0:10 - 0:13] dude, you look like Master from looksmax.org.
+[0:13 - 0:14] Really, really.
+[0:14 - 0:17] Master, you ever get that?
+[0:17 - 0:20] Does anyone go, dude, you look like DeMarcus there at all?
+[0:20 - 0:21] Never.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ANI
+[0:02] ANG
+[0:03] ell]
+[0:04] Demian
+[0:06] मै a
+[0:07] | हैक
+[0:09] | हुई
+[0:12] from
+[0:12] 1ooksmax.org.
+[0:19] dud
+[0:19] MOORING)
+[0:20] ARR
+[0:20] KNOWS Ants
+[0:20] Demarcus
+[0:20] war
+[0:21] waa
+[0:21] 2 aa
