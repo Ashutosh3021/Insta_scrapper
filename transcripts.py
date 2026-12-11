@@ -26,11 +26,16 @@ Run:
     python transcripts.py youtubelinks.txt
     python transcripts.py links.txt -o merged.txt --model ~/.cache/whisper/ggml-large-v3.bin
 
+On a cloud machine YouTube may answer "Sign in to confirm you're not a bot".
+Pass --cookies cookies.txt (Netscape format, from a YouTube session) or a
+--proxy to clear that block.
+
 The --model, --threads and --whisper options choose the model, the CPU threads
 and the whisper-cli program. --lang auto lets whisper detect the language.
 """
 import argparse
 import json
+import os
 import re
 import shutil
 import subprocess
@@ -67,6 +72,13 @@ BLOCKED_RE = re.compile(
 NO_AUDIO_RE = re.compile(
     r"requested format is not available|only images are available"
     r"|no video formats found|does not have any audio",
+    re.I,
+)
+UNAVAILABLE_RE = re.compile(
+    r"this content isn.t available|video unavailable|is not available"
+    r"|private video|video is private|members.only|join this channel"
+    r"|has been removed|no longer available|account.*terminated"
+    r"|was deleted|does not exist",
     re.I,
 )
 
@@ -192,7 +204,7 @@ def classify(error):
     text = str(error)
     if BLOCKED_RE.search(text):
         return Blocked(text)
-    if NO_AUDIO_RE.search(text):
+    if NO_AUDIO_RE.search(text) or UNAVAILABLE_RE.search(text):
         return Missing(text)
     return Failed(text)
 
@@ -200,7 +212,7 @@ def classify(error):
 # ----------------------------------------------------------------------------
 # step 1: download the audio
 # ----------------------------------------------------------------------------
-def download_audio(source, workdir, yt_dlp, proxy):
+def download_audio(source, workdir, yt_dlp, proxy, cookies=None):
     local = Path(source)
     if local.is_file():
         return local
@@ -214,6 +226,8 @@ def download_audio(source, workdir, yt_dlp, proxy):
     ]
     if proxy:
         cmd += ["--proxy", proxy]
+    if cookies:
+        cmd += ["--cookies", cookies]
     cmd.append(source)
 
     result = run(cmd)
@@ -441,6 +455,14 @@ def parse_args():
         help="HTTP(S) proxy URL used by yt-dlp (useful when your IP is blocked)",
     )
     parser.add_argument(
+        "--cookies",
+        help=(
+            "Netscape cookies.txt exported from a YouTube session; yt-dlp sends "
+            "it, which clears the 'Sign in to confirm you're not a bot' block on "
+            "cloud machines"
+        ),
+    )
+    parser.add_argument(
         "--cache-dir",
         help="cache directory for resuming (default: .transcript_cache next to the output)",
     )
@@ -538,6 +560,9 @@ def main():
     if not items:
         sys.exit(f"Error: no YouTube links found in {input_path}.")
 
+    if args.cookies and not Path(args.cookies).is_file():
+        sys.exit(f"Error: cookies file not found: {args.cookies}")
+
     if args.output:
         output_path = Path(args.output)
         if output_path.suffix.lower() != ".txt":
@@ -590,7 +615,9 @@ def main():
 
     def attempt(item, workdir):
         """Download and transcribe one video once."""
-        media = download_audio(item["url"], workdir, yt_dlp, args.proxy)
+        media = download_audio(
+            item["url"], workdir, yt_dlp, args.proxy, args.cookies
+        )
         wav = to_wav(media, workdir / "audio.wav")
         return transcribe(wav, whisper, model, args.lang, args.threads)
 
@@ -683,11 +710,19 @@ def main():
 
     if stopped:
         print(
-            "YouTube rate-limited this IP, so the run stopped early. "
-            "Finished transcripts are cached. Rerun the same command later "
-            "to continue where it stopped.",
+            "YouTube blocked this IP ('Sign in to confirm you're not a bot'), "
+            "so the run stopped early. Finished transcripts are cached. "
+            "Pass --cookies with a cookies.txt from a YouTube session, or use "
+            "--proxy, then rerun the same command to continue.",
             file=sys.stderr,
         )
+        if os.environ.get("GITHUB_ACTIONS"):
+            print(
+                "::error::YouTube blocked this runner's IP. Add the repository "
+                "secret YT_COOKIES (a cookies.txt from a YouTube session) or "
+                "YT_PROXY, then rerun."
+            )
+        sys.exit(2)
     elif counts["failed"]:
         print(
             "Some videos failed. Rerun the same command to retry them; "

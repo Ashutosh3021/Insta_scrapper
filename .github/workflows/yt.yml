@@ -24,8 +24,12 @@
 # so a rerun skips them. If YouTube rate-limits a runner, the job stops
 # cleanly, keeps its cache, and the next run continues from there.
 #
-# Optional secret YT_PROXY: an HTTP(S) proxy URL passed to --proxy when the
-# GitHub runner IPs are blocked by YouTube.
+# YouTube blocks most GitHub runner IPs with "Sign in to confirm you're not a
+# bot". Cookies clear that block. Add one of these repository secrets:
+#   YT_COOKIES  the text of a cookies.txt exported from a YouTube session, or
+#               the same file base64-encoded (use a throwaway account)
+#   YT_PROXY    an HTTP(S) proxy URL, passed to --proxy
+# Without one of them the run stops early and the job fails with an error.
 
 name: YouTube transcripts
 
@@ -284,6 +288,24 @@ jobs:
           restore-keys: |
             yt-cache-v1-chunk-${{ matrix.chunk }}-
 
+      - name: Write the YouTube cookies (from the YT_COOKIES secret)
+        env:
+          YT_COOKIES: ${{ secrets.YT_COOKIES }}
+        run: |
+          set -euo pipefail
+          if [ -z "${YT_COOKIES:-}" ]; then
+            echo "::warning::The YT_COOKIES secret is empty. YouTube blocks most runner IPs without cookies, so this run will probably stop early."
+            exit 0
+          fi
+          cookies="$RUNNER_TEMP/yt-cookies.txt"
+          printf '%s\n' "$YT_COOKIES" > "$cookies"
+          if ! grep -q "$(printf '\t')" "$cookies"; then
+            # no tab-separated columns: the secret is probably base64
+            base64 -d "$cookies" > "$cookies.dec" 2>/dev/null && mv "$cookies.dec" "$cookies" || true
+          fi
+          echo "COOKIES_FILE=$cookies" >> "$GITHUB_ENV"
+          echo "cookie file: $(wc -l < "$cookies") line(s)"
+
       - name: Transcribe this chunk
         env:
           CHUNK: ${{ matrix.chunk }}
@@ -298,6 +320,7 @@ jobs:
                 --status-file "out/chunk_${CHUNK}_status.json")
           if [ "$REFRESH" = "true" ]; then args+=(--refresh); fi
           if [ -n "${YT_PROXY:-}" ]; then args+=(--proxy "$YT_PROXY"); fi
+          if [ -f "${COOKIES_FILE:-}" ]; then args+=(--cookies "$COOKIES_FILE"); fi
           echo "chunk ${CHUNK}: $(wc -l < "plan/chunk_${CHUNK}_input.txt") video(s)"
           python "$SCRIPT" "plan/chunk_${CHUNK}_input.txt" -o "out/chunk_${CHUNK}.txt" "${args[@]}"
 
