@@ -1,0 +1,181 @@
+# model: ggml-large-v3
+========================================================================
+[75] https://www.instagram.com/reel/DbYHqEOsAkN/
+STATUS: OK
+DURATION: 0:18   SPOKEN LANGUAGE: ur
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] ایٹین فپٹی سیون میں مغلیہ سلطنت کی جگہ
+[0:02 - 0:03] برطانوی راج سلطنت عثمانیہ
+[0:03 - 0:04] سلطان عثمانیہ
+[0:04 - 0:06] غلط ایک میل میں کتنے فٹ
+[0:06 - 0:08] پانچ ہزار یا پانچ سو
+[0:08 - 0:08] پانچ سو
+[0:08 - 0:10] غلط باکسر محمد علی کا پرانو نام
+[0:10 - 0:12] مائٹ ٹیکسن یا ایڈورڈ ڈین
+[0:12 - 0:12] ایڈورڈ ڈین
+[0:12 - 0:15] غلط لینڈ آف گولڈن فائبر
+[0:15 - 0:16] یعنی بنگلہ دیش یا انڈیا
+[0:16 - 0:16] انڈیا
+[0:16 - 0:17] غلط
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] dekh
+[0:00] fas
+[0:00 - 0:01] liye
+[0:00 - 0:02] Ghar aakar MCQ’s
+[0:01] LLL
+[0:02] ne” SN
+[0:02] hom.
+[0:03] “hon ॥
+[0:03] tion
+[0:03] व्यापक
+[0:03] ‘5 mark
+[0:03] re (५ ८
+[0:03] all choice given
+[0:03] ee has by
+[0:03] provide
+[0:03] id in few au
+[0:03] Mdly note
+[0:03] isa
+[0:03] that 1
+[0:03] ndidate
+[0:03] Use of caleutator is not allo"
+[0:03] SRCTION 3
+[0:03] Ghar
+[0:03] SLL
+[0:03] +4 1 to 164.
+[0:03] (eres i
+[0:03] ॥ electricity ©
+[0:04] allowed.
+[0:04] Meg
+[0:05] 4% है
+[0:05] nek
+[0:05 - 0:06] liye
+[0:05 - 0:07] « Ghar aakar MCQ's
+[0:06] हनी
+[0:07] fal
+[0:07] Seen
+[0:07] ELL
+[0:07] ग्गाएँ
+[0:07] in Foray
+[0:08] Hthe peatrwctions
+[0:08] lining
+[0:08] ‘Gueation paper 0
+[0:08] ‘ueaton
+[0:08] red
+[0:08] any
+[0:08] ~ questions number 2
+[0:08] Satin ain
+[0:08] 1७1 0७०8
+[0:08] ln ah
+[0:08] कक क questions number 17 ७७
+[0:08] Sretio,
+[0:08] © — questions number 28 ७० 29
+[0:08] ताक 4 marks
+[0:08] B - questions number 31 t 88 ००९ ६
+[0:08] There is: no overall choice given
+[0:08] the question paper, He
+[0:08] ws been provid
+[0:08] in ew a
+[0:08] 0४५
+[0:08] Melb ctea
+[0:08] far MeG:sid
+[0:08] fekn
+[0:08] ety
+[0:08] SECTIONA
+[0:08] “Multiple Choice 07
+[0:08] loetrici
+[0:08] yin Barada, rst
+[0:08] and GP
+[0:08] etween Fat
+[0:08 - 0:09] ‘Question carries है marks,
+[0:08 - 0:09] questions
+[0:08 - 0:09] candidates.
+[0:08 - 0:09] Use of ealeulator ism
+[0:08 - 0:09] Questions cari 1%
+[0:09] Inetructions
+[0:09] hay,
+[0:09] n paper ०
+[0:09] ne 34,
+[0:09] Hon A questions number
+[0:09] Ion
+[0:09] ation carries 1
+[0:09] fom
+[0:09] Seether
+[0:09] tion B
+[0:09] ber 77 ६
+[0:09] ‘marke
+[0:09] Wha,
+[0:09] umber
+[0:09] Section D - quest
+[0:09] 28 ७३४७,
+[0:09] Uber 29 ७४ ३७ cae
+[0:09] Section — questions number 81 ७ 38 ००६७० ....... ००
+[0:09] | There ix no overall choice en in the question paper. Ho
+[0:09] choice
+[0:09] been provided in few question inal te ec
+[0:09] Kindl Gn
+[0:09] laa
+[0:09] MEGS:
+[0:09] [Multiple Choice type ९55०8
+[0:09] scar
+[0:09] von
+[0:09] ty: in Fara
+[0:09] Jay, हवा w rue
+[0:09] nie
+[0:09] betwee,
+[0:09] =F Fi
+[0:09] nF Baa)
+[0:10] ELL
+[0:10] 67120
+[0:10] 222
+[0:10 - 0:15] Ghar aaKar MCQ's dekh
+[0:11] LLL
+[0:11 - 0:14] liye
+[0:13] Sta
+[0:13] Which,
+[0:13] lowing elon
+[0:13] dium,
+[0:13] 9७७५.
+[0:13] aes foe
+[0:13] Vibes
+[0:14] 222
+[0:14] ELL
+[0:16] Whi
+[0:16] hate,
+[0:16] "Rich
+[0:16] Ne followin
+[0:16] Clemen,
+[0:16] dium,
+[0:16] ing
+[0:16] Manganese
+[0:16] 8 following Peactions is y,
+[0:16] On of eth
+[0:16] nolic NH
+[0:16] Gharia
+[0:16] ica’s dekh
+[0:16 - 0:17] Nitroben,
+[0:17] Was
+[0:17] tate 9 the ong
+[0:17] Scandi
+[0:17] ese
+[0:17] Coy,
+[0:17] : hich 06 felon,
+[0:17] Teaction,
+[0:17] “ction of ethan
+[0:17] action of
+[0:17] nolic NHs with ८
+[0:17] (0100 Nj
+[0:17] ne: with
+[0:17] nee
+[0:17] 2kh
+[0:17] not!
+[0:17] eae =
+[0:17] bbe following reaction
+[0:17] (Zan
+[0:17] ith
+[0:17] wis
+[0:18] ‘Mer! t alti hai
+[0:18] wae

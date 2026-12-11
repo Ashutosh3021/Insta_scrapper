@@ -1,0 +1,30 @@
+# model: ggml-large-v3
+========================================================================
+[67] https://www.instagram.com/reel/DctR1HwslCW/
+STATUS: OK
+DURATION: 0:12   SPOKEN LANGUAGE: pa
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:12] ਤੈ ਨੂ ਮੇਲ ਜਾ ਮਾਂਗੇ ਆਕੇ ਦੂਰ ਦੋ ਰਾਟੇ ਤੋ ਮੇਰੇ ਪੇਣਡ ਤੋ ਪੈਲਾ ਸ਼ੈਰ ਤੇਰਾ ਹੀ ਆਉਂਦਾ ਹੇ
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] kaise batau ki laaka
+[0:00] mein bhi fail ho En
+[0:01] Ab inhe kaise batau ki 14404
+[0:01 - 0:02] compart mein bhi fail ho gaya
+[0:02] inhe kaise batau ki ladke
+[0:02] pee?
+[0:02] aaa
+[0:03] be 2?
+[0:04] (1010/ 1415९ batau ki ladka
+[0:04 - 0:05] in bhi Fail ho gaya,
+[0:05 - 0:11] Ab inhe kaise batau ki ladka
+[0:07] pare
+[0:07] ein 2
+[0:07] tym
+[0:08] 0८27
+[0:08] aes
+[0:08 - 0:09] ‘ail ho gaya
+[0:09] Waabh
+[0:11] compart mein bhi fail ho gn

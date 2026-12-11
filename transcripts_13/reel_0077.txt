@@ -1,0 +1,48 @@
+# model: ggml-large-v3
+========================================================================
+[77] https://www.instagram.com/reel/DbTnN_TPYnD/
+STATUS: OK
+DURATION: 0:11   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] मेरा हाल बुरा है लेकिन तुम कैसी हो लिखना
+[0:05 - 0:11] मेरा छोड़ो जान मेरी अपना खयाल तुम रखना
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ‘oh sab
+[0:00] nye
+[0:00] @ kuch whi
+[0:00] hua
+[0:01] Padinta
+[0:01] b liye
+[0:01] ich fi
+[0:01] ४ 33,6
+[0:01 - 0:03] lekinyad
+[0:02] Sal
+[0:02] yaa
+[0:02] Dal
+[0:02] | \ lf के
+[0:04] J kuch
+[0:04] iya
+[0:04] श्र!
+[0:05] ons.
+[0:05] a ही दे
+[0:05] yaa a nfl
+[0:06] lekin yaaGane »
+[0:07] adh talmoau A
+[0:07] U kinive
+[0:07] uch
+[0:08] ton
+[0:08] jaa
+[0:08] Luck
+[0:09] yaaekueh
+[0:09] Ate |
+[0:09] id ey
+[0:10] है 5090 live
+[0:10] d kuch’ eh
+[0:10] 33\6
+[0:10 - 0:11] lekit
+[0:11] toh ‘Sab li;
+[0:11] (४ as
+[0:11] his

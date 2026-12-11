@@ -1,0 +1,67 @@
+# model: ggml-large-v3
+========================================================================
+[34] https://www.instagram.com/reel/DgBC-bhzIeH/
+STATUS: OK
+DURATION: 0:32   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Don't need the finish line on day one
+[0:02 - 0:05] It's about showing up till the work gets done
+[0:05 - 0:07] No quick fix, no magic plan
+[0:07 - 0:10] Just a daily fight to be a better man
+[0:10 - 0:12] Some days it's heavy, some days it's light
+[0:12 - 0:15] But I'll stack those bricks till I reach that height
+[0:15 - 0:18] 1% better, that's the way I grow
+[0:18 - 0:21] Slow burn fire, steady and low
+[0:21 - 0:23] Every sunrise is a brand new chance
+[0:23 - 0:26] To sharpen the blade, to take that stance
+[0:26 - 0:28] I'm not chasing perfect
+[0:28 - 0:30] I'm just chasing forever
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] DAY {3 : 0!
+[0:00] का एप
+[0:01] Rey
+[0:01] { aN M
+[0:01] “प्रा
+[0:02] DAY 19
+[0:02] Col.
+[0:03] eit
+[0:04] Mf fm ip
+[0:04 - 0:05] DAY 19: a MY
+[0:05] tae
+[0:05] BSB
+[0:06] eal
+[0:07] DA’ eae xi
+[0:08] SKIN
+[0:09] DAY 1
+[0:09] ost
+[0:12] BA ol
+[0:14] DAY “मन OF)
+[0:14] PN es
+[0:15] DAY 195 or: =
+[0:15] yess
+[0:16] OF FEL
+[0:17] (OF FIXING)
+[0:17] SKIN
+[0:17] bet
+[0:17] न्क्
+[0:19] DAY 19: OF = |
+[0:21] DA 6 = |
+[0:23] DAY OF FID
+[0:23] रह BS
+[0:23] चर ae
+[0:24] DAY IS: sew
+[0:25] DAY 19: oF rs
+[0:25] we 1
+[0:25] bo es
+[0:26] 7 ia Be
+[0:27] DAY 195 ori “ ‘
+[0:27] ४41:
+[0:27] AG ५!
+[0:28] 6। enc
+[0:29] S| 1c
+[0:30] DAY — :OF |
+[0:31] DAY 19: =a
+[0:31] segs tg

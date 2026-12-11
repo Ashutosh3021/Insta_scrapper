@@ -1,0 +1,24 @@
+# model: ggml-large-v3
+========================================================================
+[11] https://www.instagram.com/reel/Dgm3ivgskdM/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] Tretinoin is used for wrinkles, whiteheads, blackheads, enlarged pores, and fine lines.
+[0:05 - 0:09] Azelaic acid is used for pimples, post-acne marks, dark spots.
+[0:09 - 0:14] And benzoyl peroxide is used for red-pimple, acne, and pus-filled pimples.
+[0:14 - 0:16] And adapalene is used for mild acne.
+[0:16 - 0:21] And if you want bright skin and get rid of dullness and pigmentation, you can use vitamin C.
+[0:21 - 0:27] And niacinamide is used for enlarged pores, mild dark spots, and...
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] | cam (5) ७
+[0:01] ota!
+[0:03] an. a
+[0:03] pyr
+[0:11] care (3) @
+[0:16] care (3) &
+[0:22] Skinscare (3) @
+[0:24] ! i १ है

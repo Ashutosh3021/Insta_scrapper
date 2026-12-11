@@ -1,0 +1,38 @@
+# model: ggml-large-v3
+========================================================================
+[65] https://www.instagram.com/reel/Dc8-cMXMQiJ/
+STATUS: OK
+DURATION: 0:13   SPOKEN LANGUAGE: pa
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:13] ਬਦਲਾਚ ਦੀਕਜੇ ਹਾਂ ਜੁ ਆਕ ਮੇਰੀ ਫੇਰਵੀ ਨੋ ਇਨਾ ਆਈਸੀ ਪ੍ਰੀਤ ਲਾ ਲੇ ਰਪਾਚ ਆਈਸੀ ਹੋਰ ਕਦ ਹੋਰ
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] kK cb teh
+[0:00] fy 940४० 4०
+[0:01] (४००७ ५: Ge
+[0:02] ba, Da
+[0:02] ome
+[0:02] न्ज्ज्फे
+[0:02] हि. शो
+[0:02] SP ड़
+[0:02] 7८478 dO
+[0:04] Re ab teh alt ti 208) Lanwe ge
+[0:05] ask
+[0:05] afi
+[0:05] toh aisi hi BQ
+[0:05] banwa do
+[0:06] i ioe
+[0:06] pan
+[0:06] pees
+[0:07] Revab:to)
+[0:07] aISHRUEC
+[0:07] DOR WALCO,
+[0:08] Re ab toh aisi hi body banwa do
+[0:09] =. asi bi Logy eum
+[0:10] body; bani
+[0:11] wa do
+[0:12] Rie
+[0:12] REAR 6005 |
+[0:12] 401५८

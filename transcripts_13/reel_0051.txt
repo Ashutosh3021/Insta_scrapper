@@ -1,0 +1,35 @@
+# model: ggml-large-v3
+========================================================================
+[51] https://www.instagram.com/reel/DfkewCiPxtR/
+STATUS: OK
+DURATION: 0:17   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:12] ये मेरे से मैट्रो इस्टेशन पे मिला था, दिल्ली राजीब चोक मैट्रो इस्टेशन, वहाँ से हमारा सिल्सिला स्टार्ट हो गया, हम बातचीत करने लग गये, ये मेरे से रिस्ता बना लिया
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00 - 0:01] Day 8 : of 15 tretni
+[0:00 - 0:02] and azealic
+[0:01] So =e
+[0:02] Day 8 : of using tretnion
+[0:03] १0॥१72110॥
+[0:03] (2027 21
+[0:04] Day &
+[0:04] ING 11000
+[0:04] ehielercollc
+[0:05] INQ eRevH(Oh
+[0:05] Chelercelle
+[0:05] vas
+[0:06 - 0:12] Day 8 : of using “4
+[0:06 - 0:16] and azealic
+[0:07] Day 8: of a tretnion
+[0:09] Vig
+[0:11] aye
+[0:11 - 0:13] Day 8 : of using tretnion
+[0:13] ap oN
+[0:14] Day 8 : of "जी 12010
+[0:15] prose
+[0:15] ie hy
+[0:15 - 0:16] Day 8 : of = tretnio
+[0:16] pes.

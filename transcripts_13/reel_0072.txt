@@ -1,0 +1,51 @@
+# model: ggml-large-v3
+========================================================================
+[72] https://www.instagram.com/reel/Db8VNo6MKzG/
+STATUS: OK
+DURATION: 0:12   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:12] *Outro music plays*
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] sap cha raha
+[0:00] fir
+[0:01] Bab sahi chal range:
+[0:01] i ied
+[0:01] es to ie
+[0:02] Fol
+[0:03] l raha
+[0:03] if" ६72 ee
+[0:03] हि छ
+[0:03] ch aa
+[0:04] Ser
+[0:04] ck to *
+[0:04] 20000 0७॥॥
+[0:04 - 0:08] sf} saht chal raha they.
+[0:05] ce, to {
+[0:05] Baer ४४8४
+[0:06] प्र
+[0:06] श्डे
+[0:06] हैः
+[0:06] [005 to bac
+[0:06] Back aagy!
+[0:07] a as मर
+[0:07] श्र
+[0:07] 181: & 9
+[0:07] i 10 ba
+[0:07] arog
+[0:08] Pct & OM
+[0:08] Back
+[0:08] 246
+[0:08] Satine
+[0:09] whey
+[0:09] Dadk-to~bac,
+[0:09] ch mM
+[0:11] vn sani chal Tae
+[0:11] fir
+[0:11] Back to me हे
+[0:12] Sab saht chal raha the
+[0:12] aoe की
+[0:12] SMS, to 160 |
+[0:12] Packaagyt

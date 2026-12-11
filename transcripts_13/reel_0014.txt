@@ -1,0 +1,13 @@
+# model: ggml-large-v3
+========================================================================
+[14] https://www.instagram.com/reel/DgkKTaiMmuN/
+STATUS: OK
+DURATION: 0:08   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:05] I have been using Azelaic Acid and Tretinoin for more than a month now and I am posting
+[0:05 - 0:08] it everyday so you can check my account if you are interested.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[no on-screen text found]

@@ -1,0 +1,60 @@
+# model: ggml-large-v3
+========================================================================
+[74] https://www.instagram.com/reel/DbYeC31srix/
+STATUS: OK
+DURATION: 0:10   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:10] जुदा हम हो गए माना मगर ये जान लो जाना कभी मैं याद आना
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ayaltyohaanha
+[0:00] ibk
+[0:00] ko bata(aul
+[0:00] ABE |b)
+[0:00 - 0:01] 's Day
+[0:00 - 0:02] Saturdi
+[0:00 - 0:02] Apr
+[0:01] maya)
+[0:01] 10६
+[0:01] aii
+[0:01] जम है|
+[0:01 - 0:05] ityohaar hal
+[0:02] bko bata d "
+[0:02] Jena 6६
+[0:03] _(Socha sabko Hata dul
+[0:03] ‘Agpna kya lena dena
+[0:03 - 0:04] Girlfriend's Day
+[0:03 - 0:04] Saturday, August 1, 2026
+[0:04] Koil
+[0:04] GEV)
+[0:04] (Socha
+[0:04] id bate
+[0:05] ikoinayaltyohaanha
+[0:05] (०9०
+[0:05] (Soci
+[0:05] JN RR
+[0:05 - 0:06] 's Day
+[0:05 - 0:06] Saturday
+[0:05 - 0:09] ibKa bata du)
+[0:06] Kkoilnayal
+[0:06] 19५5६ 3, 2026
+[0:06] Ka) 0 वा (०)
+[0:06] j3) ०१
+[0:06 - 0:07] QOWEEP (1B)
+[0:07] ‘er a
+[0:07] koi
+[0:07] jend's Day
+[0:07] Saturday, Augu:
+[0:07] (Soe
+[0:07] 9) ० ४
+[0:07] o हि
+[0:08] (Socha'sabko bata
+[0:08] Apr
+[0:08 - 0:09] Girlfriend's Day
+[0:08 - 0:09] Saturday, August 2, 2026
+[0:09] ial
+[0:09] ityohaan hal
+[0:09] (Sacha
+[0:09] Apna kya lena dene

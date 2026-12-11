@@ -1,0 +1,36 @@
+# model: ggml-large-v3
+========================================================================
+[76] https://www.instagram.com/reel/DbTu35Tzh-5/
+STATUS: OK
+DURATION: 0:09   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:09] तुम जो कहतो तो चांद तारों को तोड़ लाऊंगा मैं इन हवाओं को इन घटकों को
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Is baar Se jy.
+[0:00] elt
+[0:00] boards ४ time
+[0:00 - 0:01] padha tha ©
+[0:01] aay
+[0:01] hy abaar se jyada t
+[0:01] idoards k time p
+[0:02] ime §
+[0:02] 10116
+[0:03] a se
+[0:03] 911
+[0:03] board:
+[0:03] ali “ape
+[0:04] ०६४
+[0:04 - 0:06] loards k time par’ ~
+[0:04 - 0:07] padha tha ©
+[0:05] Rnd
+[0:05] Is baar se jyada toh
+[0:06] Is baar se tals it
+[0:07] | जिस
+[0:07] ‘toh
+[0:08] baar se jyada toh. |
+[0:08] boards (पा te ie
+[0:08] hajthe
+[0:08] ett *्य७

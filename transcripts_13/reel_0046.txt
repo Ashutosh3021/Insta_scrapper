@@ -1,0 +1,24 @@
+# model: ggml-large-v3
+========================================================================
+[46] https://www.instagram.com/reel/DfxnX6Xzxuo/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: ur
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:27] جب چھوٹا تھا سمجھا نہیں کیوں اتنا سمجھا نہیں
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ars
+[0:00 - 0:23] Day 13 : of using tretnion
+[0:00 - 0:26] and azealie acid
+[0:02] y eX
+[0:04] ave
+[0:14 - 0:16] ave |
+[0:17] awe |
+[0:22] जाओ
+[0:24] ब्रज,
+[0:24] 5 स्क
+[0:24 - 0:25] 8७७३ : of Using tretnion
+[0:25] i. दक
+[0:26] aa 13: of using tretnion

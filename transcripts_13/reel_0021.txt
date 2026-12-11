@@ -1,0 +1,55 @@
+# model: ggml-large-v3
+========================================================================
+[21] https://www.instagram.com/reel/Dgeu8BPMySA/
+STATUS: OK
+DURATION: 0:13   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:06] वो सूटर रुके नहीं रोके में मारो जागो तू धोके में रहता चम्मेलो घाटी में
+[0:06 - 0:13] रहता चम्मेलो घाटी में सूटर रखे तो नाली लोड चला बे गोली चाती में
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] shoes >
+[0:00] fford akdndl hand
+[0:00] “hawai chappal’
+[0:00 - 0:01] (Wantfevery/comet
+[0:01] evenyattordrayznd/hand
+[0:01 - 0:04] (shoes butycan, thee
+[0:02] Wantevery,
+[0:02] even esto Fe
+[0:02] "hawail
+[0:02 - 0:03] doomsday :
+[0:03] tics every/comet}
+[0:03] even attol
+[0:03] 2nd hand
+[0:03] "hawai chappal!!
+[0:04] cometyx
+[0:05] even afford ay2ind hand
+[0:05] be hawail
+[0:05 - 0:06] doomsda: Ishoes|but, can't
+[0:05 - 0:08] »Want every comet x
+[0:06] evetet
+[0:06] affordfarandimand
+[0:06 - 0:13] “hawairchappaly
+[0:07] deomsday, r
+[0:07] Hawa
+[0:07 - 0:09] evenrattord|
+[0:08] sehoes buycan! ta
+[0:08] even attor dray2nd| hand
+[0:09] doomsday, shoes, .
+[0:09 - 0:11] comet}x
+[0:10] etx)
+[0:10] (shoes) 02.11
+[0:10] 12४८1 0/0002/00॥/1010
+[0:10 - 0:12] Want every comet
+[0:11] But can't
+[0:11] Shoes
+[0:11] कै. 21010 hand
+[0:11] “hawairch
+[0:11] appa’!
+[0:12] even afford hand
+[0:12] Sie -
+[0:12 - 0:13] loomsday shoes but can:t
+[0:13] Want every comet x
+[0:13] even aftordrak2ind hand

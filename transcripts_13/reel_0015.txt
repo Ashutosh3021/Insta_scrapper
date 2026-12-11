@@ -1,0 +1,18 @@
+# model: ggml-large-v3
+========================================================================
+[15] https://www.instagram.com/reel/DgkGyx9sAMw/
+STATUS: OK
+DURATION: 0:16   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] I have created my comfort corner and this is how it looks
+[0:02 - 0:04] वहाँ पर मेरी तीन books हैं जो जिनमेंसे मैंने
+[0:04 - 0:09] Alchemist नहीं पढ़ी है बाकि मेरी Metamorphosis और Why I am an Atheist complete कर दी है मैंने
+[0:09 - 0:12] और मेरे सर के ऊपर ही यहाँ पर एक charging board रहेगा जो की बहुत ज्यादा convenient है
+[0:12 - 0:14] और ये table पढ़ने के लिए है ये
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:09] cad
+[0:10] ail
+[0:14] (completed v i.

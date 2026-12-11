@@ -1,0 +1,18 @@
+# model: ggml-large-v3
+========================================================================
+[30] https://www.instagram.com/reel/DgKtAO-stEa/
+STATUS: OK
+DURATION: 0:10   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] Get hot and let no one sit.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:03] ss lis Fc न
+[0:04] SU ST
+[0:04] ae) 42:
+[0:05 - 0:08] aU 4! ज्गा ४2५७५ |
+[0:06] aU जगा ४2०2५ |
+[0:09] aU ज्गा ४०५७५ |
+[0:10] Ie Se

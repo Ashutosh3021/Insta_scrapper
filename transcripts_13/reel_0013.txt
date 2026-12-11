@@ -1,0 +1,63 @@
+# model: ggml-large-v3
+========================================================================
+[13] https://www.instagram.com/reel/DgmUl1NspdM/
+STATUS: OK
+DURATION: 0:35   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:03] Some pieces of advice if you want to use tretinoin and azelaic acid
+[0:03 - 0:07] सबसे पहला मैं सज़ेस्ट करूँगा कि आप डर्मेट से prescription ले उसके बाद ही स्टार्ट करें
+[0:07 - 0:11] और अगर आप खुद से स्टार्ट करना चाहते हैं तो आपके पता होना चाहिए कि आप क्या यूज़ कर रहे हो
+[0:11 - 0:11] और इसके side effects या consequences क्या क्या हो सक
+[0:11 - 0:14] और इसके side effects या consequences क्या क्या हो सकते हैं
+[0:14 - 0:19] number 3 आपको पहले माइने सिर्फ week में 2 या 3 बार tetanoin से start करना है
+[0:19 - 0:21] आप उसके बाद ही azelaic acid पर जा सकते हैं अगले month से
+[0:21 - 0:26] और आप azelaic acid को या तो दिन में या रात में अपनी मरजी से कभी भी use कर सकते हैं
+[0:26 - 0:27] और tetanoin तो रात को use होगी
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] a ७81४६ gy
+[0:02] Sihiscane gy
+[0:02] eer
+[0:02] FA TN
+[0:03] tok
+[0:04] 6 RA
+[0:04] 0६७1५ है
+[0:06] Slaiuscane 4
+[0:06] हि. a
+[0:07] 10111:
+[0:08] — क# कफ
+[0:08] 81111 ७0:81 ५: 4
+[0:08 - 0:10] gare
+[0:09] age
+[0:10 - 0:12] Sihiscare 4
+[0:11] hat sa
+[0:11 - 0:18] Slaiuscane 4
+[0:15] rary
+[0:17] wre
+[0:18] ids
+[0:18] reel
+[0:19] i. No
+[0:21] Sihiscare 4
+[0:22] Slaiscane 4
+[0:22] Harel
+[0:23 - 0:24] 81111 ७५५81 ५: 4
+[0:25] _— 6lUlU
+[0:25 - 0:28] Slaiscane &
+[0:26] Harel
+[0:26] “ IRD
+[0:27] nel
+[0:27 - 0:28] Fao कै)
+[0:27 - 0:29] 81111 ७५५७1 ५: 4
+[0:28] Saf
+[0:29] ire
+[0:30] (lll
+[0:30] 9१ ७
+[0:31] Shas
+[0:31] हि «७
+[0:32] Skiiscane
+[0:32] WN YS
+[0:33] Skiiscayy
+[0:33] rt. mi
+[0:34] skiiuscen

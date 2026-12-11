@@ -1,0 +1,31 @@
+# model: ggml-large-v3
+========================================================================
+[17] https://www.instagram.com/reel/DgsngVUTz0e/
+STATUS: OK
+DURATION: 0:24   SPOKEN LANGUAGE: ur
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:14] ایک حسینہ تھی ایک دیوانہ تھا کیا عمر کیا زمانہ تھا
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] rs ६
+[0:00 - 0:11] कि! OF FIXING MY
+[0:01] peo let ATL बह
+[0:02] DAY Ee
+[0:03] i उप: OF FIXING MY
+[0:03 - 0:04] SKIN
+[0:04] EEN
+[0:06] DAY 34: OF a
+[0:08] हे डीता। i
+[0:10] DAY अप CR ममता MY
+[0:10] be J
+[0:12] OF FIxI
+[0:13] ’ sun
+[0:14 - 0:15] OF FIXING MY
+[0:16] हक Or Cone MY
+[0:17] Fr MY
+[0:18] ४७ ९
+[0:19 - 0:23] DAY 344: OF FIXING MY
+[0:20] OF FIXING MY
+[0:22] 40०९

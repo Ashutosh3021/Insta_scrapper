@@ -1,0 +1,39 @@
+# model: ggml-large-v3
+========================================================================
+[2] https://www.instagram.com/reel/DgvAy_9sun-/
+STATUS: OK
+DURATION: 0:19   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] मेरे लिए एसिमिट्री तीसाई लोगों को ठीक करनी है
+[0:02 - 0:07] और अगर आपको सेवियर एसिमिट्री है तो मैं उसके लिए उसका इलाज लिया हूँ
+[0:07 - 0:10] और ये रिल मुझे इसलिए बनानी पड़ रही है क्योंकि मैं अब कली बनाता
+[0:10 - 0:13] और ये creator है जिसे मैं personally recommend करूँगा
+[0:13 - 0:13] औ
+[0:13 - 0:17] और मैं भी इसे देख रहा हूँ और मुझे लगता है ये आपको भी help कर सकता है
+[0:17 - 0:18] So, Bye!
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:08] ez 9 ५ CU
+[0:09] 4 (६2)
+[0:10] SYMI
+[0:10] Ji ०५ थे
+[0:11] Coach
+[0:11 - 0:13] amanratnaik
+[0:11 - 0:13] Breath | Posture | Movement Coach
+[0:11 - 0:13] 588
+[0:11 - 0:13] 82.9K
+[0:11 - 0:13] 425
+[0:11 - 0:13] followers
+[0:11 - 0:13] posts
+[0:11 - 0:13] following
+[0:11 - 0:13] thelp people who can't move freely
+[0:11 - 0:13] DM for consultation
+[0:11 - 0:13] @arc6_000 Shimla '*
+[0:11 - 0:13] YouTube Bil
+[0:11 - 0:13] @ youtu.be/SisBaqdPtvo?feature=shared
+[0:12 - 0:13] Coat
+[0:13] ASYMMETRWCo)
+[0:13] * Fats.
+[0:17] a AE

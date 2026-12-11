@@ -1,0 +1,39 @@
+# model: ggml-large-v3
+========================================================================
+[62] https://www.instagram.com/reel/DdRQBSostFP/
+STATUS: OK
+DURATION: 0:07   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] I don't know if I really feel it
+[0:04 - 0:07] I don't know if I really feel it
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] (4 teh
+[0:00] Ye ine \ alk ९६ [85189 KkelSe ete
+[0:00] lich (६
+[0:01] modak ka
+[0:01] ailSel hehe
+[0:02] Ve: 4 ka taste kaisa h
+[0:02] lakell
+[0:03] mecek
+[0:03] INC
+[0:03] StelKalSea fi
+[0:03] lel <
+[0:03] स्का
+[0:03] ५५७०
+[0:03] ४४0
+[0:04] Ha Kells
+[0:04] YE @etelk Kel
+[0:04] Red
+[0:04] ७ कि]
+[0:05] ai S “ae keleg Ote
+[0:06] Ye a)
+[0:06] NOG
+[0:07] ९५ 4
+[0:07] 5९ ६८
+[0:07] SUS
+[0:07] | weak
+[0:07] Sead
+[0:07] aia

@@ -1,0 +1,44 @@
+# model: ggml-large-v3
+========================================================================
+[44] https://www.instagram.com/reel/Df2hhO2zapD/
+STATUS: OK
+DURATION: 0:22   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] There are some people who are laughing about me to stop using Tretinoid and change it.
+[0:04 - 0:12] उसे चेंज कर दूँ। मैंने 1000 रुपए अपनी चेप से यूज़ करके ये सब कुछ खरीद है और मैं Tretinoid चेंज कर दूँ।
+[0:12 - 0:12] मैं चेंज कर देता। मतलब कर दूँगा अगर मुझे कोई side effects तो नहीं दिख रहे और अब तक सब कुछ सही ज
+[0:12 - 0:22] उसे चेंज कर दूँ। मैंने 1000 रुपए अपनी चेप से यूज़ करके ये सब कुछ खरीद है और मैं Tretinoid चेंज कर दूँ।
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] igee=—
+[0:00] ८44 15 OF EpaNamy
+[0:01 - 0:02] “pay 1S: a MY
+[0:03] ~ DAYIS: eae MY
+[0:04] 1S : OF FIXING
+[0:04] हि कर
+[0:05] DAY 15 :OF FIXING MY _
+[0:06] XING MY
+[0:07] <a MY
+[0:09] AY 1S: oF rrxna MY
+[0:10] .. चुम्मा
+[0:10] DAY IS: we My
+[0:11] Ser “SE
+[0:11] है: 1S: me
+[0:12] ard
+[0:12] 1६६
+[0:12] वन मन Mw
+[0:12] Ne 4
+[0:13] ४15: OF FIXING MY ~
+[0:14] ay जा
+[0:14] a. 1OF EPXING
+[0:17] of AY 1S: He oad MY
+[0:18] 1 हि
+[0:18] ४15: OF FIXING कर...
+[0:19] FS 3
+[0:19] AY 1S: Hee MY
+[0:20] DAY 1S: Sn MY
+[0:21] AY 1S: oarxma MY
+[0:22] ld) Fe.
+[0:22] XING M

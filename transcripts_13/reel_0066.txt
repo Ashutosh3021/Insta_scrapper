@@ -1,0 +1,62 @@
+# model: ggml-large-v3
+========================================================================
+[66] https://www.instagram.com/reel/DcyZLt3MomS/
+STATUS: OK
+DURATION: 0:11   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:11] नजलों में छुपा ले देर न कर ये दूरी मिटा ले देर न कर अब दिल में
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ५ When है ne
+[0:00] LOUS (11) ५) (2८ (॥5
+[0:00] ॥॥0९५५९७/५७
+[0:01] ie 8४ 2
+[0:01] Meu १ occ)
+[0:01] , fencions my COMmpare
+[0:01] aurea COVE
+[0:02] ः ७॥2/180/1९09॥९
+[0:02] mentions my con
+[0:02] In mia <0/५0
+[0:03] Me whe Nn a n 10 iG
+[0:03] j AcIONS MYyicOrMmpal
+[0:03] inmidcé
+[0:03] NO, a
+[0:04] his
+[0:04] हैः
+[0:04] ( है) ne
+[0:04] LiL
+[0:04] WACOM Pant
+[0:04] In wild! convo WAN
+[0:05] i Ny
+[0:05] ४47५ 4 ०॥६
+[0:05] जा compart
+[0:05] in rad convoy J
+[0:06] Lin
+[0:06] है yi ne msomieone \~
+[0:06] Ons iimy Compal
+[0:06] UA ‘midica 1५०
+[0:07] Me Whey Some
+[0:07] entions (५५
+[0:07] iy com
+[0:07] ~ iv midiconvo
+[0:07] nye
+[0:08] Me ‘Whe n
+[0:08] 509
+[0:08] : 1८10 pm
+[0:08] ny compart
+[0:08] in nia CONVO
+[0:08] hal
+[0:09] 4 t SOLUCOL j
+[0:09] Ald (9
+[0:09] : (11) 4 compa
+[0:09] Mm nid ०४५०
+[0:10] Melt ५३22 ;
+[0:10] US [ay COL 2g
+[0:10] NIMIGICOnVO
+[0:10] Rin
+[0:11] aig
+[0:11] cresomeon
+[0:11] isimyicornpa
+[0:11] | TRGCONVO

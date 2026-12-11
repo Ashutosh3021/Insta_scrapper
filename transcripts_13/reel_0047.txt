@@ -1,0 +1,96 @@
+# model: ggml-large-v3
+========================================================================
+[47] https://www.instagram.com/reel/Dfu1CL7ztkv/
+STATUS: OK
+DURATION: 0:34   SPOKEN LANGUAGE: ur
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:07] عورت کو اگر تنہائی کی عادت پڑ جائے تو وہ پھر کسی کے سہارے کی طلبگار نہیں رہتی
+[0:07 - 0:13] نہ وہ انتظار کرتی ہے اور نہ ہی پھر کسی سے وہ شکایت کرتی ہے
+[0:13 - 0:18] پھر وہ کسی کی مصروفیات کا بھی حساب نہیں رکھتی کہ کون کہاں کتنا بیزی ہے
+[0:18 - 0:21] وہ کسی کے وعدوں کا بوجھ بھی نہیں اٹھاتی
+[0:21 - 0:27] اور پھر نہ ہی کسی سے خفا ہوتی ہے اور نہ ہی وہ پھر وضاحتیں مانتی ہے
+[0:29 - 0:32] کیونکہ وہ خاموشی سے جینا سیکھ لیتی ہے
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] get
+[0:00 - 0:10] Day 12 : of using trethion
+[0:00 - 0:10] andlazealiaiacid i
+[0:02] है 7
+[0:03] दि का
+[0:04] 2.: of using tretnigh
+[0:04] Day
+[0:04] अन्न कि
+[0:06] and azea
+[0:06] acid
+[0:07] ny aut ©
+[0:07] OU आओ
+[0:08] and 54६20 acid
+[0:09] " : of using tretni
+[0:10] nae '
+[0:11] Cvialle}
+[0:11] COLL
+[0:11] os ae
+[0:11 - 0:12] Day 12 : of usitt
+[0:12] 140 ०३
+[0:12] and ०7८6१ बुध
+[0:13] a. कै.
+[0:13 - 0:15] Day 12 : of using tretnion
+[0:13 - 0:15] and azealic acid
+[0:14] and azeali
+[0:16] Day 12 : of using t
+[0:16] and a:
+[0:16] lic acte
+[0:16] 2% ' जा
+[0:16] नं अर ee mith A
+[0:17] 2 orus
+[0:17] Chielercelle cele!
+[0:17] (11५५
+[0:18] Day 12 : of using tretnion
+[0:18] ००७
+[0:18] andazea
+[0:19] Day!
+[0:19] OF USING ereunOn
+[0:19] Perko ali@acid
+[0:19] aot
+[0:20] ay 12 : of
+[0:20] ne iacvialel
+[0:20] adcia
+[0:20] ped
+[0:21] Day 12
+[0:21] 9 tetas
+[0:21] nd azeal
+[0:21] १७|६
+[0:21] कं अ
+[0:21] श्प
+[0:21] i we a j
+[0:22] +o USING
+[0:22] Day |
+[0:22] 066६
+[0:22] 0227
+[0:23] Day 12 : of using t
+[0:23] INO
+[0:23] ealic acid
+[0:24] Day 12:1
+[0:24] d Seale acid
+[0:25] tretnion
+[0:25] (12 Jot Using
+[0:25] andazealicacid
+[0:26] re Using tretnIo
+[0:26 - 0:27] and azee
+[0:27] Day 12 ot
+[0:28] oTus
+[0:28] acvialela
+[0:28] है Day!
+[0:28 - 0:31] and azealic ald,
+[0:29 - 0:32] Day 12: of using en
+[0:30] है 91
+[0:30] Bp Ae
+[0:30] if tt |
+[0:31] Ber Uetae) wis
+[0:32] and a
+[0:33] Day 12
+[0:33] Lae
+[0:33] lac
+[0:33] an *. 5 ६७६

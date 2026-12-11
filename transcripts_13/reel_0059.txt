@@ -1,0 +1,29 @@
+# model: ggml-large-v3
+========================================================================
+[59] https://www.instagram.com/reel/DeR2Jussvf6/
+STATUS: OK
+DURATION: 0:09   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:08] हर पल मेरी आयाता, याता मुझे तू, दिल दी गल मैं दसा
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] a sho
+[0:00] n. per 20+ €
+[0:00] to you
+[0:01 - 0:02] What a show with7.
+[0:01 - 0:04] does to you
+[0:01 - 0:05] season per 20+ episode
+[0:03] 880५ 4
+[0:03] ason per 20+
+[0:03] 2:22
+[0:03] 22222
+[0:03] 3 आऋ
+[0:04 - 0:05] at a show wit
+[0:05] oe y
+[0:06] sode
+[0:07] D1SO
+[0:08] What a show with 7..
+[0:08] ‘season per 20+ episo
+[0:08] does E pou

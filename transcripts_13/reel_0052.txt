@@ -1,0 +1,40 @@
+# model: ggml-large-v3
+========================================================================
+[52] https://www.instagram.com/reel/Dfh6tavvMLG/
+STATUS: OK
+DURATION: 0:17   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] मेरा बेटा गे है, अगर भगवान ने उसे ऐसा बनाया है, तो इसमें गलत क्या है?
+[0:04 - 0:07] मुझे बस एक ही डर था, कहीं वो अकेला न रह जाए.
+[0:07 - 0:13] तभी हमें Polo App मिला, आजकल वो डेट पर भी जा रहा है, और मेरा बेटा खुश है, और वही मेरी खुशी है.
+[0:13 - 0:15] Thank you Polo App.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Day 7: of tretnion
+[0:00] and azealie acid
+[0:01] ele
+[0:01] Dey 7? “aN ए९७॥0४
+[0:01] ene ezeelic ७०९
+[0:02] Dey 7 जल हि:
+[0:02] ene ७८९०॥( ७७७
+[0:02 - 0:04] rnich
+[0:03] Dey 7 लए
+[0:03] che
+[0:03] excclie ccle
+[0:04] 0०४ 7 जल हे
+[0:04] ene ezcelifecic
+[0:05 - 0:06] and azealic’Gckt
+[0:05 - 0:12] Day 7: of using sewed
+[0:06] गर्म
+[0:07] and azealic as
+[0:07] =F Hi
+[0:08 - 0:16] and azealie acid |
+[0:10] Pies
+[0:14] Day 7: as Fetn
+[0:15] Day 7 “J of using tret
+[0:15] and azealicracte
+[0:16] OrUSINg trenton
+[0:16 - 0:17] Day, 7
+[0:17] and azeali

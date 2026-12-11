@@ -1,0 +1,42 @@
+# model: ggml-large-v3
+========================================================================
+[49] https://www.instagram.com/reel/DfpofioPltG/
+STATUS: OK
+DURATION: 0:36   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:29] अगर आप लेस्पियन हो या आप लेस्पियन को डेट करना चाहते हो तो इन पांच एप्लीकेशन पर जाकर के आप उनको अप्रोज कर सकते हैं
+[0:30 - 0:36] अगर आप लेस्पियन को डेट करना चाहते हो तो इन पांच एप्लीकेशन पर जाकर के आप उनको अप्रोज कर सकते हैं
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] all
+[0:00] Bay OVor Using
+[0:00] and azi
+[0:01] Day 10»;
+[0:01] LS IEG,
+[0:01 - 0:16] and azealic acid
+[0:02] ०1० १०0 8
+[0:02] tretnio
+[0:02] dazealicacia
+[0:02 - 0:04] Day |
+[0:03 - 0:22] Day 10 : of using tretnion|
+[0:05] fem 5
+[0:06] and men acid
+[0:09] LAA
+[0:15] Day 10 : of using tir
+[0:15] ACh
+[0:17] and azealic ogc
+[0:18] and azedllic deid
+[0:19 - 0:36] and azealic acid ॥
+[0:22] rep =
+[0:23 - 0:24] Day 10 : of using ee |
+[0:25] Day 10: ‘La =e |
+[0:25] 5 एल
+[0:27 - 0:36] Day 10 : of using tr _
+[0:29] Day 10: of 1
+[0:29] Wrereace
+[0:31] Lames
+[0:34] ras
+[0:35] चैट है
+[0:36] हि, vty

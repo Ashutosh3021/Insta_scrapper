@@ -1,0 +1,62 @@
+# model: ggml-large-v3
+========================================================================
+[70] https://www.instagram.com/reel/Db_FnPkMvVe/
+STATUS: OK
+DURATION: 0:30   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:07] आज मैंने सरोजनी से ये सब खरीद आया और वो अपने घरवालों को अभी तक नहीं बताया कि मैं कमपार्टमेंट में फिर से फेल हो चुका हूँ
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 9४98 eee
+[0:00] Parana
+[0:01] cia
+[0:01] Sls,
+[0:01 - 0:02] ompartment
+[0:01 - 0:04] Sarojini after 9
+[0:02] LT. WV
+[0:02] 011 ie
+[0:03] ०७४ “men
+[0:04] ent
+[0:04 - 0:06] ompartmen
+[0:05] partme
+[0:05 - 0:06] Sarojin
+[0:06] ni ay |
+[0:07] sone 'दा07ड
+[0:07 - 0:11] Sarofini after
+[0:08 - 0:10] compa
+[0:09] Lie
+[0:09] ental '
+[0:11 - 0:16] cCompartme!
+[0:12] ini afte
+[0:13] Saroffint exter
+[0:14] rofiniertear |
+[0:15] compa
+[0:16] Saroffint |
+[0:17] Sarofini a
+[0:17] somparamnan
+[0:17] 7) OF sh
+[0:18] oe, aifjter
+[0:18] compa nt
+[0:20] Sarofint ars 1
+[0:20 - 0:22] compartment
+[0:21] Sarofini arc
+[0:21] eon pe) Palate)
+[0:23] nikafiter,
+[0:23] ayaa
+[0:23 - 0:26] Sarojiniva
+[0:23 - 0:27] ompart
+[0:24] ften 4५
+[0:25] Sarojini 41097 हू#
+[0:25] elnit
+[0:26] nit
+[0:27] aro jinifaeerme ay
+[0:27] meni
+[0:27] arse
+[0:27] Null
+[0:28] Highatver es
+[0:28] 1111121
+[0:28] comp
+[0:29] Saroyiini afterde आ
+[0:29] ompartm

@@ -1,0 +1,31 @@
+# model: ggml-large-v3
+========================================================================
+[32] https://www.instagram.com/reel/DgF3wOhzlgG/
+STATUS: OK
+DURATION: 0:15   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:04] The seasons change and thoughts arrange
+[0:04 - 0:08] Our feelings match and we find it strange
+[0:08 - 0:11] Repeating actions that cannot change
+[0:11 - 0:15] Our attitudes are all upon the range
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] DAY 7 OF FIXING M)
+[0:00] SKIN
+[0:00] है 3
+[0:01] yan \<
+[0:03] “सन OF
+[0:03] ees
+[0:04 - 0:06] DAY 21: OF FIXING 4 ;
+[0:05] OF FIXING M)
+[0:06] bed
+[0:06] बे हि
+[0:08] ०२४
+[0:09] DAY 21: Kal Lith. a |
+[0:09] jee
+[0:10] DAY 21: OF FIXING MY ॥
+[0:13] है॥ : OF FIXING M)
+[0:14] DAY = OF FIXII
+[0:14] SKIN

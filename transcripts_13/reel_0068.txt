@@ -1,0 +1,73 @@
+# model: ggml-large-v3
+========================================================================
+[68] https://www.instagram.com/reel/DcHAekxP0w6/
+STATUS: OK
+DURATION: 0:13   SPOKEN LANGUAGE: ur
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:14] موسیقی
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Dima ar io
+[0:00] badhiy
+[0:00] tine > (olny.
+[0:00] pare
+[0:00] vatane
+[0:00 - 0:01] esult
+[0:01] a AP hoguya
+[0:01] Jigs
+[0:01] TUE > Wi
+[0:01] Dart
+[0:02] i ae)
+[0:02] oe या
+[0:02] To,qya iss
+[0:02] compa,
+[0:02] yaian
+[0:02] ANS
+[0:03] badhiy
+[0:03] Ge be ca i
+[0:04] ~ hogy
+[0:04] agi
+[0:04] bad
+[0:04] kava
+[0:04] 1000 haga (compa
+[0:04 - 0:05] rt result vavane
+[0:05] Mis bedhiy
+[0:05] tin
+[0:05] aga 10.
+[0:06] smal
+[0:06] agua Ts se Daan
+[0:06] 080 compart’
+[0:06] ult batal
+[0:07] Pn naa) lig a 19
+[0:07] guniy Wy
+[0:07] pares Mil 0
+[0:07] Iie
+[0:07] ७ oW
+[0:08] A | BB
+[0:08] TA NO 000
+[0:08] lic 4
+[0:08] Rye
+[0:08] ॥( atl
+[0:09] \ ae भ
+[0:09] aig
+[0:09] Puli!
+[0:09] 10 YY lA IS,
+[0:09] WIG
+[0:09] alata
+[0:10] 11 0/ bo ya is Se ba
+[0:10] 1014 compart res
+[0:10] rel
+[0:11] iP Noga is Se badl
+[0:11] ime noga com
+[0:11] Gaia 1
+[0:11 - 0:13] [part resul
+[0:12] Mar Tiorgya is se badge
+[0:12] WUC
+[0:12] Noga compar
+[0:12] 46 ना
+[0:13] aia
+[0:13] ali ya is se bad!
+[0:13] ga com
+[0:13] baiane

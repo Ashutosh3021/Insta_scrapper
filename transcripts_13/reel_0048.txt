@@ -1,0 +1,18 @@
+# model: ggml-large-v3
+========================================================================
+[48] https://www.instagram.com/reel/DfsQ_AjzM27/
+STATUS: OK
+DURATION: 0:09   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:09] चार चवनी घोड़े पे मेरा दोस्त मेरे जो तुमने सोचा उसी पे घोप घोप कर
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Day Il
+[0:00] cea
+[0:03] bey il
+[0:04] | जून
+[0:04] Wig
+[0:05] Vall
+[0:08] y Il

@@ -1,0 +1,51 @@
+# model: ggml-large-v3
+========================================================================
+[60] https://www.instagram.com/reel/DdrENK-ML9E/
+STATUS: OK
+DURATION: 0:27   SPOKEN LANGUAGE: en
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:02] I am also going to try this challenge.
+[0:02 - 0:10] A calculator calculated a complicated calculation while another calculator was calculating the calculation the first calculator had calculated.
+[0:10 - 0:17] Then a calculating calculator calculated the calculated calculation again but the first calculator couldn't calculate whether the calculation was calculated correctly.
+[0:17 - 0:26] So both calculators kept calculating, recalculating and checking each calculation until nobody knew which calculator had calculated the correct calculation first.
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] held
+[0:00] eur
+[0:04 - 0:05] a complicated
+[0:04 - 0:06] while another
+[0:04 - 0:13] | first calculator
+[0:06 - 0:09] the calculation
+[0:06 - 0:11] Then a calculating
+[0:07] - another
+[0:07] wae
+[0:08 - 0:10] the first calculator
+[0:08 - 0:10] had calculated.
+[0:09] u WY ty Cerne aie ty
+[0:10] aala "1० 4८08
+[0:10 - 0:16] calculate whether
+[0:11] } nad Carcurated.
+[0:11 - 0:14] calculation again, |
+[0:12 - 0:15] but the first
+[0:13] FS the
+[0:13] calculate AGU a
+[0:13 - 0:14] calculator couldn't
+[0:14 - 0:22] each calculation,
+[0:15] ; couldn't
+[0:15 - 0:18] was calculated
+[0:15 - 0:18] carrectly!
+[0:16 - 0:19] So both
+[0:17 - 0:19] calculators
+[0:18 - 0:19] kept calculating,
+[0:19 - 0:22] | and checking
+[0:20 - 0:23] until nobody knew §
+[0:21 - 0:23] which calculator
+[0:22] tha 4७ ४७ 8० 8० ८७ ४७ +
+[0:22 - 0:25] had calculated
+[0:23] Cah CaICuravtion,
+[0:23 - 0:25] the correct
+[0:23 - 0:25] calculation first!
+[0:24] us calculator
+[0:26] A first!
