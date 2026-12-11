@@ -1,0 +1,346 @@
+# Save this file in your repo as:  .github/workflows/yt.yaml
+# The repo root also needs:        transcripts.py  and  yt_state_tool.py
+#
+# Start it from the Actions tab -> "YouTube transcripts" -> "Run workflow".
+#
+#   New scrape ON  : reads the links file (default youtubelinks.txt), creates
+#                    yt_state_<id>.txt, pushes it to the branch, and fetches
+#                    every transcript.
+#   New scrape OFF : continues from the state file you type (e.g. yt_state_12.txt).
+#
+# The run has 3 parts:
+#   1. start       creates/loads the state file, pushes it, splits the videos
+#                  into chunks
+#   2. transcribe  one job per chunk, all in parallel, each writes its own
+#                  chunk_<n>.txt and chunk_<n>_status.json
+#   3. end         merges every chunk into one labelled .txt, updates + pushes
+#                  the state and the merged file, returns an artifact, and
+#                  starts the next run by itself if videos are left
+#
+# Finished transcripts (and videos that have no transcript at all) are cached,
+# so a rerun skips them. If YouTube rate-limits a runner, the job stops
+# cleanly, keeps its cache, and the next run continues from there.
+#
+# Optional secret YT_PROXY: an HTTP(S) proxy URL passed to --proxy when the
+# GitHub runner IPs are blocked by YouTube.
+
+name: YouTube transcripts
+
+on:
+  workflow_dispatch:
+    inputs:
+      chunks:
+        description: Number of parallel chunk jobs
+        type: string
+        default: "10"
+      new_scrape:
+        description: "ON = start from the links file. OFF = continue from a state file"
+        type: boolean
+        default: true
+      links_file:
+        description: "New scrape ON: the links file in the repo"
+        type: string
+        default: youtubelinks.txt
+      state_file:
+        description: "New scrape OFF: the state file to continue from, e.g. yt_state_12.txt"
+        type: string
+        default: ""
+      script_path:
+        description: Path to transcripts.py in the repo
+        type: string
+        default: transcripts.py
+      lang:
+        description: Preferred transcript language
+        type: string
+        default: en
+      delay:
+        description: Seconds to wait between videos
+        type: string
+        default: "2"
+      retries:
+        description: Attempts per video for transient errors
+        type: string
+        default: "4"
+      refresh:
+        description: Ignore cached transcripts and fetch everything again
+        type: boolean
+        default: false
+      continuation:
+        description: "Leave at 0 (the automatic restarts use it to count themselves)"
+        type: string
+        default: "0"
+
+permissions:
+  contents: write
+
+# one run at a time, so two runs never fight over the same state file
+concurrency:
+  group: yt-transcripts
+  cancel-in-progress: false
+
+env:
+  CHUNKS: ${{ inputs.chunks || '10' }}
+  CONTINUATION: ${{ inputs.continuation || '0' }}
+  LINKS_FILE: ${{ inputs.links_file || 'youtubelinks.txt' }}
+  SCRIPT: ${{ inputs.script_path || 'transcripts.py' }}
+  LANG: ${{ inputs.lang || 'en' }}
+  DELAY: ${{ inputs.delay || '2' }}
+  RETRIES: ${{ inputs.retries || '4' }}
+  REFRESH: ${{ inputs.refresh || 'false' }}
+
+jobs:
+  # ======================================================== 1. START
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      id: ${{ steps.pick.outputs.id }}
+      state_file: ${{ steps.pick.outputs.state_file }}
+      matrix: ${{ steps.plan.outputs.matrix }}
+      todo: ${{ steps.plan.outputs.todo }}
+      total: ${{ steps.plan.outputs.total }}
+      done: ${{ steps.plan.outputs.done }}
+      links_file: ${{ steps.plan.outputs.links_file }}
+      output: ${{ steps.plan.outputs.output }}
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Create or load the state file
+        id: pick
+        env:
+          NEW_SCRAPE: ${{ inputs.new_scrape }}
+          STATE_IN: ${{ inputs.state_file }}
+          RUN_NUMBER: ${{ github.run_number }}
+        run: |
+          set -euo pipefail
+          if [ "$NEW_SCRAPE" = "true" ]; then
+            links="${LINKS_FILE:-youtubelinks.txt}"
+            [ -f "$links" ] || { echo "::error::New scrape is ON but '$links' was not found in the repo."; exit 1; }
+            id="$RUN_NUMBER"
+            state="yt_state_${id}.txt"
+            if [ -f "$state" ]; then
+              echo "::notice::$state already exists (this is a re-run) - continuing from it"
+            else
+              python3 yt_state_tool.py init --links "$links" --state "$state"
+              echo "created=true" >> "$GITHUB_OUTPUT"
+            fi
+          else
+            state="$STATE_IN"
+            if ! [[ "$state" =~ ^yt_state_[A-Za-z0-9_.-]+\.txt$ ]]; then
+              echo "::error::New scrape is OFF: type the state file name, like yt_state_12.txt"; exit 1
+            fi
+            [ -f "$state" ] || { echo "::error::$state was not found in the repo"; exit 1; }
+            id="${state#yt_state_}"
+            id="${id%.txt}"
+          fi
+          echo "id=$id" >> "$GITHUB_OUTPUT"
+          echo "state_file=$state" >> "$GITHUB_OUTPUT"
+
+      # the state file is on the branch BEFORE any chunk starts
+      - name: Push the new state file to the branch
+        if: steps.pick.outputs.created == 'true'
+        env:
+          STATE: ${{ steps.pick.outputs.state_file }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$STATE"
+          git commit -m "Create $STATE"
+          git pull --rebase origin "$GITHUB_REF_NAME"
+          git push origin "HEAD:$GITHUB_REF_NAME"
+
+      - name: Split the videos into chunks
+        id: plan
+        env:
+          STATE: ${{ steps.pick.outputs.state_file }}
+        run: |
+          python3 yt_state_tool.py plan --state "$STATE" --chunks "$CHUNKS" --out-dir plan >> "$GITHUB_OUTPUT"
+          cat "$GITHUB_OUTPUT"
+
+      - name: Keep the chunk lists for the chunk jobs
+        if: steps.plan.outputs.todo != '0'
+        uses: actions/upload-artifact@v4
+        with:
+          name: plan-inputs
+          path: plan/
+          retention-days: 3
+          if-no-files-found: ignore
+
+  # ======================================================== 2. CHUNKS (parallel)
+  transcribe:
+    needs: start
+    if: needs.start.outputs.todo != '0'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false                      # one bad chunk never stops the others
+      matrix: ${{ fromJSON(needs.start.outputs.matrix) }}
+    env:
+      YT_PROXY: ${{ secrets.YT_PROXY }}
+    steps:
+      - name: Check out the repo
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install transcript dependencies
+        run: |
+          python -m pip install -U "youtube-transcript-api>=1.2,<2" yt-dlp
+          python -c "import youtube_transcript_api; print('youtube-transcript-api ready')"
+
+      - name: Get this run's chunk lists
+        uses: actions/download-artifact@v4
+        with:
+          name: plan-inputs
+          path: plan
+
+      - name: Restore this chunk's transcript cache
+        if: ${{ inputs.refresh != true }}
+        continue-on-error: true
+        uses: actions/cache/restore@v4
+        with:
+          path: .yt-cache/chunk_${{ matrix.chunk }}
+          key: yt-cache-v1-chunk-${{ matrix.chunk }}-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: |
+            yt-cache-v1-chunk-${{ matrix.chunk }}-
+
+      - name: Transcribe this chunk
+        env:
+          CHUNK: ${{ matrix.chunk }}
+        run: |
+          set -euo pipefail
+          mkdir -p out ".yt-cache/chunk_${CHUNK}"
+          args=(--auto --lang "$LANG" --delay "$DELAY" --retries "$RETRIES"
+                --cache-dir ".yt-cache/chunk_${CHUNK}"
+                --status-file "out/chunk_${CHUNK}_status.json")
+          if [ "$REFRESH" = "true" ]; then args+=(--refresh); fi
+          if [ -n "${YT_PROXY:-}" ]; then args+=(--proxy "$YT_PROXY"); fi
+          echo "chunk ${CHUNK}: $(wc -l < "plan/chunk_${CHUNK}_input.txt") video(s)"
+          python "$SCRIPT" "plan/chunk_${CHUNK}_input.txt" -o "out/chunk_${CHUNK}.txt" "${args[@]}"
+
+      # runs even if the chunk was rate-limited or cancelled, so finished
+      # transcripts are never lost
+      - name: Make sure the cache directory exists
+        if: always()
+        env:
+          CHUNK: ${{ matrix.chunk }}
+        run: mkdir -p ".yt-cache/chunk_${CHUNK}"
+
+      - name: Save this chunk's transcript cache
+        if: always()
+        continue-on-error: true
+        uses: actions/cache/save@v4
+        with:
+          path: .yt-cache/chunk_${{ matrix.chunk }}
+          key: yt-cache-v1-chunk-${{ matrix.chunk }}-${{ github.run_id }}-${{ github.run_attempt }}
+
+      - name: Upload this chunk's transcripts and status
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: chunk-${{ matrix.chunk }}
+          path: out/
+          retention-days: 3
+          if-no-files-found: ignore
+
+  # ======================================================== 3. END
+  end:
+    needs: [start, transcribe]
+    if: ${{ !cancelled() && needs.start.result == 'success' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write
+      actions: write                        # needed to start the next run
+    env:
+      STATE: ${{ needs.start.outputs.state_file }}
+      OUTPUT: ${{ needs.start.outputs.output }}
+      LINKS: ${{ needs.start.outputs.links_file }}
+    steps:
+      - name: Check out the repo (latest branch, with the state file)
+        uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+
+      - name: Download all chunk files
+        if: needs.start.outputs.todo != '0'
+        continue-on-error: true
+        uses: actions/download-artifact@v4
+        with:
+          pattern: chunk-*
+          merge-multiple: true
+          path: chunks
+
+      - name: Update the state and merge the labelled transcripts
+        id: apply
+        run: |
+          mkdir -p chunks results
+          python3 yt_state_tool.py apply --state "$STATE" --chunks-dir chunks \
+            --previous-done "${{ needs.start.outputs.done }}" \
+            --summary results/summary.md >> "$GITHUB_OUTPUT"
+          python3 yt_state_tool.py build --state "$STATE" --chunks-dir chunks \
+            --out "$OUTPUT"
+          cat results/summary.md >> "$GITHUB_STEP_SUMMARY"
+          cat "$GITHUB_OUTPUT"
+
+      - name: Push the merged transcripts and the state to the branch
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "$STATE"
+          if [ -f "$OUTPUT" ]; then git add "$OUTPUT"; fi
+          if git diff --cached --quiet; then
+            echo "nothing changed - nothing to push"
+          else
+            git commit -m "Update $OUTPUT and $STATE"
+            for attempt in 1 2 3; do
+              git pull --rebase origin "$GITHUB_REF_NAME" && git push origin "HEAD:$GITHUB_REF_NAME" && break
+              echo "push failed (attempt $attempt), trying again"; sleep 5
+            done
+          fi
+
+      - name: Prepare the results artifact
+        run: |
+          mkdir -p results
+          if [ -f "$OUTPUT" ]; then cp "$OUTPUT" results/; fi
+          cp "$STATE" results/
+          ls -R results
+
+      - name: Return the merged transcripts
+        uses: actions/upload-artifact@v4
+        with:
+          name: yt-transcripts-${{ needs.start.outputs.id }}-run${{ github.run_number }}
+          path: results/
+          retention-days: 30
+
+      - name: Start the next run automatically (if videos are left)
+        if: steps.apply.outputs.remaining != '0'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          REMAINING: ${{ steps.apply.outputs.remaining }}
+          PROGRESS: ${{ steps.apply.outputs.progress }}
+        run: |
+          if [ "$PROGRESS" != "true" ]; then
+            echo "::warning::$REMAINING video(s) are left, but this run made no progress, so it will not restart by itself. Start it by hand: New scrape OFF, state file = $STATE"
+            exit 0
+          fi
+          next=$((CONTINUATION + 1))
+          if [ "$next" -gt 5 ]; then
+            echo "::warning::Reached the limit of 5 automatic restarts. $REMAINING video(s) are left. Start it by hand: New scrape OFF, state file = $STATE"
+            exit 0
+          fi
+          gh workflow run "$GITHUB_WORKFLOW" --ref "$GITHUB_REF_NAME" \
+            -f chunks="$CHUNKS" -f new_scrape=false -f state_file="$STATE" \
+            -f links_file="$LINKS" -f script_path="$SCRIPT" \
+            -f lang="$LANG" -f delay="$DELAY" -f retries="$RETRIES" \
+            -f refresh=false -f continuation="$next" \
+            && echo "Started automatic restart $next of 5 for $STATE" \
+            || echo "::warning::Could not start the next run automatically. Start it by hand: New scrape OFF, state file = $STATE"
