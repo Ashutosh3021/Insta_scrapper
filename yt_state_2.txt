@@ -1,0 +1,17 @@
+# yt state
+# links_file: ZetaLooksmaxxing.txt
+# id	status	url	title
+E4gWqvspcXg	2	https://www.youtube.com/watch?v=E4gWqvspcXg	
+D6-j74LWZrQ	2	https://www.youtube.com/watch?v=D6-j74LWZrQ	
+AMsepkLrLc0	2	https://www.youtube.com/watch?v=AMsepkLrLc0	
+TmwUaujS-mw	2	https://www.youtube.com/watch?v=TmwUaujS-mw	
+6zVcxvuyFws	2	https://www.youtube.com/watch?v=6zVcxvuyFws	
+u2NDGJesfOs	2	https://www.youtube.com/watch?v=u2NDGJesfOs	
+1z5p0eJSkKw	2	https://www.youtube.com/watch?v=1z5p0eJSkKw	
+YpJmhDuOp4U	2	https://www.youtube.com/watch?v=YpJmhDuOp4U	
+u32AmbLXPr0	2	https://www.youtube.com/watch?v=u32AmbLXPr0	
+SGSaW9WZyF4	2	https://www.youtube.com/watch?v=SGSaW9WZyF4	
+pS9dM7vCdNo	2	https://www.youtube.com/watch?v=pS9dM7vCdNo	
+ypTUHH9CPt8	2	https://www.youtube.com/watch?v=ypTUHH9CPt8	
+chfvVYiyRbc	2	https://www.youtube.com/watch?v=chfvVYiyRbc	
+1nBciU6M80M	2	https://www.youtube.com/watch?v=1nBciU6M80M	
