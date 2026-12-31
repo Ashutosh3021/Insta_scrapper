@@ -1,0 +1,170 @@
+# model: ggml-large-v3
+========================================================================
+[7] https://www.instagram.com/reel/DhQafNLS1CJ/
+STATUS: OK
+DURATION: 1:48   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:30] सुनो, traveling करते टाइम ये तुम्हें पसंद आ जाते हैं, और तुम सोचते हो कि बात आगे बढ़ाई जाये, अब तुम क्या करते हो कि कैसे भी करके इनसे बात करते हो, और तुम मांगते क्या हो number, कई लड़के तो flooding भी करने लगते हैं, इनको लगता है कि लड़की हस रह
+[0:30 - 0:36] सचना टाइम है और वह लड़की इस बस में इस आटो में या फिर ट्रेन में या फिर तुम ट्रिप पर गए हो तो तुम्हारे
+[0:36 - 0:42] साथ कितने टाइम तक रहने वाली है कितने टाइम तक रहने वाली है अब टाइम को ध्यान में रखते हुए तुम्हें बस
+[0:42 - 0:42] बातें करनी ह
+[0:42 - 0:47] बातें करनी है कमफर्ट फिल्ड कराना क्या करना है कमफर्ट फिल्ड कराना बात करना है और बातों ही बातों
+[0:47 - 0:56] इसमें इंस्टा का जिक्र करना है या करना इंस्टा का जिक्र करना मांगना कुछ भी नहीं हां और इनके जाने से पहले
+[0:57 - 1:01] इनके जाने से ठीक एक घंटा पहले तुम्हें इंस्टा आईडी मांगना है
+[1:01 - 1:05] समझ में रहा है कि तुमने इंस्टा के बारे में इतना बात कर लिया न
+[1:05 - 1:08] वो आटोमेटिक दे देगी कमफर्ट फिल कर चुके है वो दे देगी
+[1:08 - 1:08] क्योंकि दिमाग में वो चीज़े नॉर्म
+[1:08 - 1:09] क्योंकि दिमाग में वो चीज़े नॉर्मल हो जाती है
+[1:09 - 1:11] लेकिन अगर तुम नंबर माँगोगे
+[1:11 - 1:12] तो नहीं देगी
+[1:12 - 1:15] और अगर बात बढ़नी रहेगी तो इंस्टा के थ्रू भी बात बढ़ जाएगी
+[1:15 - 1:17] नहीं बढ़नी रहेगी तो नहीं बढ़ेगी
+[1:17 - 1:17] लेकिन अगर व
+[1:17 - 1:47] इंस्टा के थ्रू भी बात बढ़नी रहेगी
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:02] Remiopesend
+[0:03] है र
+[0:04] ind aaye
+[0:04] fumheypasand aa
+[0:05] ur tu
+[0:06] (Aur tum soc!
+[0:06] at aage
+[0:08] ioe
+[0:08] ‘tum kya karté)
+[0:08] i kaise bhi
+[0:10] a छः
+[0:10] tum maariate
+[0:12] int
+[0:12] Kay
+[0:12] flirting Bhi
+[0:14] lagtalhailki
+[0:14] ladk
+[0:15] हैः ५
+[0:17] nye
+[0:17] no chet)
+[0:22] 0336
+[0:25] Koi koi baati
+[0:25] hailtog
+[0:25] Baaty
+[0:27] daa
+[0:27] mhi
+[0:27] sab:
+[0:27] BAe,
+[0:28] aye
+[0:28] Tumhe sat
+[0:28] ‘dekhna
+[0:30] tumh
+[0:30] tna
+[0:31] 4७५
+[0:31] rae
+[0:31] ‘Aur wo ladki]
+[0:32 - 0:33] ‘Aur wo ladkilisibus/meiny,
+[0:33] ‘isaut
+[0:35] jaye
+[0:35] Nis
+[0:35] rain meiniyaphi
+[0:35] tum trip 7
+[0:36 - 0:37] daaye
+[0:36 - 0:37] to tumhare |
+[0:37] atl
+[0:37] kitne time tal
+[0:41] LAS
+[0:41] tumhe)
+[0:42] ‘tumhe bas[baatein
+[0:44] Kya karna hai?
+[0:45] ५ Bi
+[0:45] Comfort feel
+[0:46] ree
+[0:46] ‘Comfort:
+[0:46] sel|kara
+[0:47] aton
+[0:48] imeinjtumhellnstalk-a
+[0:49] zikejkarnalhal
+[0:49] कै lie
+[0:51] नजर
+[0:55] हैः
+[0:56] _Aurinkejaane se
+[0:57] 13916 6
+[0:57] penile:
+[0:58] Aurink
+[0:58] 1६5६
+[0:58] else!
+[0:59] theekeki
+[1:00] theekekghanta
+[1:00] Pehile\tumhelinsta
+[1:02] pie
+[1:02] Samajh m
+[1:02] hat
+[1:03] Sis
+[1:03] SS FN
+[1:03] junki tum
+[1:04] baat
+[1:05] baat kar li
+[1:05] nal
+[1:05] automatic
+[1:07] ताक
+[1:07] Comfor
+[1:07] el kal
+[1:07] chuki hai
+[1:08] Ray
+[1:08] Kyunki dimag, Z
+[1:08] है 1
+[1:09] Werte
+[1:10] and
+[1:10 - 1:11] Lekin agar
+[1:11] ‘num a
+[1:11] gegen
+[1:12] ahi deg
+[1:14] Tie a
+[1:15] aye
+[1:15] through hi baat bad! v A
+[1:16] ait
+[1:16] Nahi badhni?
+[1:17] री लि
+[1:17] Nahi ०१41
+[1:17] to nahi bad!
+[1:18] Wekin agar
+[1:19] श्र
+[1:20] ste
+[1:20] fBumberide detihal
+[1:21] rent
+[1:21] Jnummber de détifall
+[1:21] to yahan pedo cli
+[1:23] oan
+[1:23] pie
+[1:23] a to tum 9भ5ट 1]
+[1:23] ‘tumhare
+[1:26] हैँ
+[1:26] dekarjtumhari
+[1:26] flattract]
+[1:27] if d
+[1:27] eae
+[1:27] mber
+[1:30] Sis
+[1:30] halkar
+[1:31] ban jaye,
+[1:31] ho sakta
+[1:34] he block.
+[1:34] Ses
+[1:35] Number to di
+[1:36] Sand j
+[1:36] ioc
+[1:36] Nui
+[1:36] ‘dil
+[1:36] ikyuni
+[1:37] Lait
+[1:37] cox
+[1:37] Nahi ho
+[1:38] Nahi hotalhai
+[1:38] mana!
+[1:39] To chalo theek:
+[1:40] baad mein‘to
+[1:44] Beh
+[1:45] Vay
+[1:45] To 1D maangni hai,
+[1:45] comfort feel k
+[1:45] teu
+[1:47] ty SN

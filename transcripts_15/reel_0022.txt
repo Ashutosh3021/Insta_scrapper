@@ -1,0 +1,127 @@
+# model: ggml-large-v3
+========================================================================
+[22] https://www.instagram.com/reel/DY-AxHBt7Xj/
+STATUS: OK
+DURATION: 1:33   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:30] सुनो, अगर तुम relationship चाहते हो, अगर तुम किसी लड़की को पसंद करते हो, और तुम ये चाहते हो कि वो लड़की तुम्हारे साथ आ जाए, तो सबसे पहली बात, दिमाग में ये रखो ही नहीं, कि तुम्हें relationship चाहे, बस दिमाग में ये रखो कि बस ठीक है, मिली ठी
+[0:30 - 1:00] तुम कहीं न कहीं डिस्प्रेट दिखते हो और वो इनरजी फील होती है, हम इनसान ऐसे न जो फ्रिक्वेंसी महसूस कर सकते हैं, तो तुम्हारे दिमाग में क्या चल रहा, क्या खिचड़ी पक रही है, इतना डिस्प्रेट हो, इस चीज़ को लेकर वो चीज़े समझ मे
+[1:00 - 1:09] रिएल में हो हां ऑथेंटिक दिखते हो अगर तुम इधर-उधर के पैत्रे आजमा कर उसको इंप्रेस कर लेते हो तब भी
+[1:09 - 1:20] वह चीजें लॉन्ग टाइम तक नहीं चलेगी बहुत कम समय तक यह सब काम करेंगे कि ऑथेंटिक होना जरूरी है फिर वह
+[1:20 - 1:25] बहुत ज्यादा कैल्कुलेटिव होते हैं कि क्या करूं क्या ना करूं दिमाग में यह रखो ही नहीं कि तुमको
+[1:25 - 1:33] रिलेशनशिप चाहिए अपने आप सारी चीजें ठीक हो गई है अजमा की देख लो हुआ है
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] Rel
+[0:00 - 0:01] hahiye to ye nkre...
+[0:01] Relationships c
+[0:02] Relationships chahiye to ye n kre...
+[0:03] ee A
+[0:03] ps chahiye to ५७॥ kre
+[0:04] oeeees
+[0:04 - 0:06] Relationships ch
+[0:05] coe
+[0:05] hips
+[0:05 - 0:09] ye to yenkre
+[0:06] “eF ret
+[0:06] (5 SS
+[0:08] nships chahiye to ye nkre...
+[0:09] Low
+[0:09] age
+[0:10] F hi
+[0:11] “ (6 ie
+[0:11 - 0:13] Relationships chahiye to ye n kre...
+[0:12] “oe छा
+[0:12] nee
+[0:12] lage
+[0:12 - 0:38] Relationships chahiye to ye n kre
+[0:14] 5 a ms
+[0:16] e toyenkre
+[0:17] lage
+[0:19] Kea
+[0:20] ४७३ ७
+[0:20] : जकः
+[0:21] Ps y
+[0:22] sean
+[0:24] nage
+[0:26] 122९
+[0:26 - 0:27] lage
+[0:28] ec Cs
+[0:29] toyenkre...
+[0:30] “eC Te
+[0:32] (5 29
+[0:34] 1४४
+[0:36] as Ow
+[0:38] saneae.
+[0:40] aay)
+[0:40 - 0:42] etoyenkre
+[0:41] eS CW
+[0:41] bind
+[0:41] ef0 ye nkre
+[0:43 - 0:48] tionships chahiye to ye n kre...
+[0:45] SS a
+[0:45] e toyenkre
+[0:48] lage)
+[0:49] Janeen
+[0:49] ps chan
+[0:49 - 0:51] toyenkre
+[0:52] eC CH
+[0:52] sens:
+[0:52 - 0:56] Relationships chahiye to ye n kre...
+[0:53] किन |
+[0:54] eee
+[0:56] क्र
+[0:56] दर्ज़ Za)
+[0:56] की. शक
+[0:58] sanenen,
+[0:58] ips
+[0:58] etoyenkre
+[0:59] ame
+[0:59 - 1:00] ships chahiye to ye n kre
+[1:00] cee
+[1:00] sais
+[1:01] baie.
+[1:01 - 1:17] _ Relationships chahiye to ye n kre...
+[1:03] e toyenkre
+[1:04] ie ys
+[1:05] Ay 2७
+[1:05] A Teeth
+[1:06] रुक te
+[1:06] ०९९००.
+[1:06] hiye to yenkre
+[1:07] Feil
+[1:07] Vaud |
+[1:08] बडे
+[1:09] कीं
+[1:09] ogee
+[1:10] ewe
+[1:11] oes
+[1:11] ape
+[1:12] Wie
+[1:13] Gas
+[1:14] नशा
+[1:14] hahiye to ye nkre
+[1:17 - 1:19] “eC ee
+[1:18] kre
+[1:19] Relationships chahi
+[1:19] oye nkre...
+[1:19] > <a 2९
+[1:20 - 1:32] Relationships chahiye to ye n kre...
+[1:21] Rel
+[1:21] hahiye to ye nkre
+[1:22] mam
+[1:23] coe
+[1:24] “eC Tee
+[1:25] (३९३९०
+[1:25] tes
+[1:25] Sis) |
+[1:26] cane
+[1:26] ae ४
+[1:29] ote
+[1:29] eee
+[1:29] 4५७६
+[1:30] — toa
+[1:31] lee
+[1:32] tee

@@ -1,0 +1,41 @@
+# model: ggml-large-v3
+========================================================================
+[224] https://www.instagram.com/reel/C3_5fI8yGUI/
+STATUS: OK
+DURATION: 0:35   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:30] एक बार तो लड़का पसंद आया था, मम्मी पापा को, इसके बाद लेकिन वो हमसे एक बार भी बात नहीं गया, तो हम पापा से बोलें कि पापा कैसा लड़का है, फोन नंबर तक नहीं माँगा, तो फोन नंबर पापा माँगों के उसको दिये, तो हमको फोन करके कह �
+[0:30 - 0:33] आप कराया जा रहा है। ऐसी साधी भी हाँ होता है।
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:01] Ig:aarchi
+[0:01] haanaaBviog
+[0:02] 19:297९#893288909
+[0:03] है 23831: 432.
+[0:04] 880०५ |
+[0:05] ee ०
+[0:05 - 0:12] ऐ Igraarchaanaa8viog |
+[0:06] Bvlog
+[0:08] Ig:aarchaai
+[0:08] 889०4.
+[0:10] 88५०५ |
+[0:12] vane
+[0:14] igcearchannsadtviog | is
+[0:15 - 0:18] Ig:aarchaanaa88vlog
+[0:16] lgaarchaanaa89vlog
+[0:19] Ig:aarchi 88viog
+[0:20] [ताल
+[0:21] Ig:aarchaani
+[0:21] log
+[0:22 - 0:23] Ig:aarchaanaa88vlog
+[0:26] giaarchaanaa@8viog ,
+[0:27] जय 7
+[0:28] Ig:aarchaan:
+[0:28] i — अप
+[0:30] Igiuarchasnaaasvicg >
+[0:33] है. aay) lor
+[0:33] amet
+[0:34] 4 rch: 88vlog
+[0:35] Ig:aarchaanaa88viog

@@ -1,0 +1,27 @@
+# model: ggml-large-v3
+========================================================================
+[159] https://www.instagram.com/reel/DGXdheaoYCa/
+STATUS: OK
+DURATION: 1:29   SPOKEN LANGUAGE: -
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[no audio track in this video]
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:21] ope
+[0:32] क्र,
+[0:38] w टर
+[0:45] fod
+[0:45] all
+[0:46] KS a
+[0:57] 25 li
+[0:57] rire
+[0:58] rrr
+[0:59] Peel
+[1:00] Bees
+[1:00] yey
+[1:01] Piel .
+[1:21] प्र
+[1:23] p24
+[1:24] mn A

@@ -1,0 +1,74 @@
+# model: ggml-large-v3
+========================================================================
+[202] https://www.instagram.com/reel/DCJsIGgIr1v/
+STATUS: OK
+DURATION: 0:39   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:08] देखो मुझे इतना पता है कि लड़के जो लोग दोस्ती बनाते हैं लड़के उसे बस इसलिए बनाते हैं क्योंकि वो चाहते हैं अपनी emotions को transfer करना
+[0:08 - 0:11] वो चाहते हैं कोई लड़की मेरा emotional support करें
+[0:11 - 0:15] हाँ सच में उनको और कुछ नहीं चाहिए होता है
+[0:15 - 0:39] हाँ सच में उनको और कुछ नहीं चाहिए होता है
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] ayy
+[0:00] ४४७
+[0:00 - 0:19] Emotional support 4
+[0:00 - 0:20] chahiye...
+[0:02] 2९0
+[0:02] Boe
+[0:02] 1250
+[0:03] apa
+[0:06] aed
+[0:09] किक
+[0:10] eee
+[0:11] nal support
+[0:11] wie? »
+[0:11] opt
+[0:12] sould Te
+[0:16] pitts
+[0:16] wg ae,
+[0:16] ORY
+[0:17] 5 ७६
+[0:17] Sana
+[0:17] Fog
+[0:17] pre
+[0:18] ous
+[0:19] cod
+[0:20] nal support
+[0:20] oat
+[0:22] दे केक
+[0:23] Emotional support
+[0:23] chahiye.
+[0:23] viet
+[0:23] webs
+[0:23 - 0:24] ghee
+[0:24] ace -
+[0:25] ae bh
+[0:25] Bed
+[0:25] ४:५१
+[0:25] eae
+[0:26] nal support
+[0:26 - 0:27] chahiy
+[0:27] Emotional support
+[0:27] axe ls
+[0:27] oe a
+[0:30] Emotional support
+[0:30] chahiye.
+[0:30] ite
+[0:30] che?
+[0:30] pears
+[0:30] 2 .f5%
+[0:31] heey
+[0:31] aes
+[0:33] ० १२
+[0:33] tee
+[0:33] 34०
+[0:36] nal support
+[0:36] chahi
+[0:36] * 5 बे
+[0:36] hie
+[0:36] "set he
+[0:36] Roe
+[0:36] Te ft

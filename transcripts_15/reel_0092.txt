@@ -1,0 +1,16 @@
+# model: ggml-large-v3
+========================================================================
+[92] https://www.instagram.com/reel/DK97QqToKhs/
+STATUS: OK
+DURATION: 0:59   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:00] सुनो तुम्हारे पास best friend है और तुम किसी और लड़की को कभी girlfriend नहीं बनाए ना ही बना रहे हो ये सोच कर कि ये जो best friend है कभी मेरी girlfriend बन जाएगी तो ये गलती मत करना कभी नहीं बनेगी वो तुम्हे best friend इसलिए बनाए है क्योंकि तुम best friend हो ना कि boyfriend हो ना कि boyfriend कभी बनो
+[0:00 - 0:30] सुनो तुम्हारे पास best friend है और तुम किसी और लड़की को कभी girlfriend नहीं बनाए ना ही बना रहे हो ये सोच कर कि ये जो best friend है कभी मेरी girlfriend बन जाएगी तो ये गलती मत करना कभी नहीं बनेगी वो तुम्हे best friend इसलिए बनाए है क्योंकि तुम best friend हो ना कि boyfriend हो ना कि boyfriend कभी बनो
+[0:30 - 1:00] देख लो, तुम्हें rejection ही मिलेगा, तो best friend के चक्कर में अपनी मत लगाओ, try करो, बात करो, लेकिन अपनी career पे ध्यान देते हुए, खुद को improve करते हुए, समझ में आ रहा है, हाँ, best friend को propose किये, reject नहीं करेगी, मत पैटो उसके इंतिजार में, सच्चा वाला तुम्हें प
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:45] भरे
+[0:52] vba
+[0:54] 53 २

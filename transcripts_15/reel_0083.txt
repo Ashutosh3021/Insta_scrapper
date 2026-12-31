@@ -1,0 +1,151 @@
+# model: ggml-large-v3
+========================================================================
+[83] https://www.instagram.com/reel/DMcNqZPNWrP/
+STATUS: OK
+DURATION: 1:44   SPOKEN LANGUAGE: hi
+========================================================================
+
+--- SPOKEN TRANSCRIPT ---
+[0:00 - 0:07] सुनो जो 25 प्लस एज वाले लड़के हैं वो क्या सोचते हैं कि अब तो मेरी एज हो चुकी है शाली व्याह की
+[0:07 - 0:15] अब मैं किसी लड़की में क्यों इन्वेस्ट करूँ तो तुम्हें बता रही है मत करो इन्वेस्ट और अगर कर भी रहे हो ना
+[0:15 - 0:45] तो यह दिमाग में सोच लो कि तुम्हें सीखना है लड़कियां क्या सोचती है कैसे लड़कियों से बात की जाती है कैसे उनकी साइकोलॉजी काम करते हैं यह सोचकर तुम्हें बात करना है और दूसरी बात 25 प्लस हो जाना अगर आप 30 के बीच में हो 32 के बीच में हो तो
+[0:45 - 0:52] तुम्हारे लिए ही फायदा होगा ना तुम्हारे आने वाली लाइफ में वह काम देगा ना और इसका क्या है कि लड़की तुमसे बात
+[0:52 - 0:58] करेगी तो तुम्हारे साथ उसकी शारी नहीं हो सकती हो सकती है क्यों नहीं हो सकती है यह पहले से ही क्यों सोच रहे हैं
+[1:00 - 1:06] कि इनवेस्ट करूंगा तो रिजल्ट चीजों आएगा कि यह शेयर मार्किट नहीं है यह कुछ ना कुछ रिजल्ट आएगा ही आएगा
+[1:06 - 1:16] और जो 25 प्लस लड़के होते हैं उनकी तरफ ज्यादा ट्रक्शन रहता है कि उनका लुट उनकी समस्तारी दुमियादारी हां
+[1:16 - 1:19] वो जो होते होंगे ऐसे वैसे उनसे तो कोई नहीं बात करेगा
+[1:19 - 1:21] और जो तुम्हारी समस्तारी कम होगी लड़कियों के matter में
+[1:21 - 1:25] वो तुम यहां से सीख रहे हो न यह सोचो न
+[1:25 - 1:28] फिर क्यों ऐसा सोच रहे हो कि मैं invest क्यों करूँ
+[1:28 - 1:31] देखो कोई भी चीज सीखो लाइफ में
+
+--- ON-SCREEN TEXT (OCR, approximate) ---
+[0:00] 25+ agr'vale A
+[0:00] chte’h ki
+[0:00] a py
+[0:01] 25+ agr vale ladke oy hki
+[0:02] th hki
+[0:02] 25+ age vale ladke
+[0:03] oa hiki.
+[0:03] (° agree
+[0:04] 25+ agr
+[0:04] chte है i
+[0:04] है A
+[0:05] 25+ agr vale! A 00118 h ki
+[0:06] 25+ agr-va A ladkelsochte h ki
+[0:07] 25+ agr-v
+[0:07] A chte h ki
+[0:08] 25+ सह
+[0:08] 4 id
+[0:09] rik
+[0:09 - 0:12] 25+ agr vale ladke sochte h ki
+[0:11] 25+ agr,
+[0:11] iladkejso
+[0:11] hki
+[0:13] J, ladkejsocht ४
+[0:13] हैं ft
+[0:14] 25+8|
+[0:14] ६019७ ro
+[0:15] 25+ agrvaleldeke gfe “Y
+[0:15] है 7 py
+[0:16] ae ladk I |
+[0:16] हैं ०
+[0:17] 25+ oa |
+[0:18 - 0:20] 25+ agr vale ladke sochte h ki
+[0:19] ; 4a (४
+[0:20] हैं. 4)
+[0:21] 25+ agr va Fy [80108
+[0:21] sochte ihe
+[0:22] 25+ a
+[0:22] dke,sochte, hi
+[0:22] है ae
+[0:23] Ven
+[0:23] 25+ agr-vale ladke socht
+[0:24] ochtelhiki
+[0:24 - 0:25] 25+ agrva A ladk
+[0:25] chte
+[0:26] 25+ ay le ladke'sochte h 4
+[0:27] । 25+ é ladkéls ay Ki..
+[0:28] 25+ agr-vale |901९६ँ
+[0:28] ochte है! ki
+[0:29] 25+ १६५४;
+[0:30] 25+ V4
+[0:31] w 4 ki
+[0:31] = ane ladk
+[0:32] 25+ agr v J cht
+[0:33] 25+ V4 dk
+[0:33] chte h ki.
+[0:33] है ee
+[0:34 - 0:38] 25+ agr-vale ladkelsochte yy) ki
+[0:37] é la
+[0:37] हैं
+[0:39] 25+ ay fale ladke iy ki..
+[0:40] 25+ agr
+[0:40] [8 ladke socht
+[0:41] eae agr Aan ladke soohte h i
+[0:42] Vee
+[0:42 - 0:48] 25+ agr vale ladke sochte yi ki.
+[0:43] 25+ agr-vale "शा ४0 A
+[0:46] 25+ hel ladke sochte nki.
+[0:48] हैँ
+[0:49] t amr vale lake sothteh ki
+[0:50] 25+ agr-vale ladke 75
+[0:51 - 0:57] 25+ agr vale ladke sochte NY ki
+[0:52] क्र
+[0:52] 25+ agr fe I
+[0:52] adke १0 Aki.
+[0:52] ail
+[0:56] क्र
+[0:58] 25+ agr vale ladke १2) / F
+[0:59] 25+ agr vale ladke sacha hk
+[1:00] at सेंट? die ladke'sochte |
+[1:01] 25+ agr de ladke 72
+[1:02 - 1:06] 25+ agr vale ladke sochte h न
+[1:04] b Sf
+[1:08] 25+ agr coe sochte by
+[1:09] 25+ Vr vale ladke sochte hk
+[1:10] 25+ in vald |
+[1:10] chte हु ki
+[1:11] क्र
+[1:11] 25+ agr >
+[1:11] ke si
+[1:11] ite h ki
+[1:12] 25+ agr है है. yy) a
+[1:13] 25+ agr vale ladke sochte y)
+[1:14] स्व
+[1:14] 25+ agr हे adke ae ४ ki
+[1:15] 25+ agr vale fadke Bolts 9 ki
+[1:16 - 1:17] 25+ agr vale ladke sochte h ki
+[1:18] 25+ agr TF 4 ladke sochte hki
+[1:18] ot A
+[1:19] 25+ agr ie ladke,
+[1:19] Iniki
+[1:20] Mm Aki
+[1:20] 4 agr fale ladk
+[1:21] A ki
+[1:21] 2 caval ladk
+[1:22] 5+ agr vale ladke 4 hki
+[1:22] JS py
+[1:23] 25+agr vale a hte y) हे
+[1:24 - 1:25] 25+ eet ladke| ¢ y)
+[1:26] ee agente lage
+[1:26] sochte i) ki.
+[1:27] 25+ sorte ladke sochteh है
+[1:28] Vis
+[1:28] 25+ agr vale ladke sochte
+[1:29] 25+ V4 ladke cool) pki
+[1:30] 25+ V4 jadkelsochte i,
+[1:30] wo is
+[1:31] 25+ agr PF, ladke sochte h y
+[1:32] है 2
+[1:32 - 1:37] 25+ agr vale ladke sochte h ki
+[1:34] 25+ agr ae ladke aie y)
+[1:35] of, yp
+[1:37] हां
+[1:38] क्र
+[1:38] 25+ agr vale ७27 ki
+[1:39 - 1:40] 25+ agr vale ladke 23
+[1:41] रह, हर.
+[1:41 - 1:42] 25+ agr Vile ladke sochte hki
+[1:43] 25+ ef cht
+[1:44] 25+ age Ve chte है ki
